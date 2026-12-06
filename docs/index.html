@@ -1,1 +1,220 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bairros de São Paulo — Mapa Interativo</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#f5f7f4; --surface:#fff; --fg:#1a1f1c; --muted:#5a6560; --line:#d8ddd8; --accent:#0f6b5c; --accent-light:#e6f4f1; --sel:#d9480f; --sel-light:#fff1eb; --shadow:0 4px 20px rgba(0,0,0,.08); }
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){ --bg:#121614;--surface:#1c2320;--fg:#e8ede9;--muted:#8f9c95;--line:#2e3833;--accent:#4fc1a9;--accent-light:#1a2e2a;--sel:#ff8a4c;--sel-light:#2e2018;--shadow:0 4px 20px rgba(0,0,0,.4);color-scheme:dark }}
+[data-theme=dark]{ --bg:#121614;--surface:#1c2320;--fg:#e8ede9;--muted:#8f9c95;--line:#2e3833;--accent:#4fc1a9;--accent-light:#1a2e2a;--sel:#ff8a4c;--sel-light:#2e2018;--shadow:0 4px 20px rgba(0,0,0,.4);color-scheme:dark }
+*{box-sizing:border-box} html,body{height:100%;margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--fg);display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:var(--surface);border-bottom:1px solid var(--line);flex-wrap:wrap;z-index:1000}
+h1{font-size:18px;font-weight:700;margin:0}
+.sub{color:var(--muted);font-size:13px}
+.search-wrap{flex:1;max-width:420px;position:relative;margin-left:auto}
+#q{width:100%;padding:10px 14px;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+#q:focus{outline:2px solid var(--accent);outline-offset:1px}
+#sugg{position:absolute;top:calc(100% + 4px);left:0;right:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);max-height:320px;overflow:auto;z-index:2000;display:none}
+#sugg.show{display:block}
+#sugg li{padding:10px 14px;cursor:pointer;display:flex;justify-content:space-between;border-bottom:1px solid var(--line)}
+#sugg li:last-child{border-bottom:none}
+#sugg li:hover,#sugg li.active{background:var(--accent-light)}
+#sugg .kind{color:var(--muted);font-size:12px}
+main{flex:1;display:flex;min-height:0;position:relative}
+#map{flex:1;min-width:0}
+aside{width:340px;background:var(--surface);border-left:1px solid var(--line);padding:20px;overflow:auto;display:flex;flex-direction:column;gap:16px}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
+#name{font-size:24px;font-weight:700;margin:0;line-height:1.2}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:14px}
+.kv dt{color:var(--muted)}.kv dd{margin:0;font-family:"JetBrains Mono",monospace;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:inherit;font-size:12.5px;padding:4px 10px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--fg);cursor:pointer}
+.chips button:hover{border-color:var(--accent)}
+.chips button.on{background:var(--sel-light);border-color:var(--sel);color:var(--sel)}
+.note{font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.stats{display:flex;gap:20px}
+.stats div b{display:block;font-size:22px;font-weight:600;font-family:"JetBrains Mono",monospace}
+.stats div span{font-size:12px;color:var(--muted)}
+.toolbar{position:absolute;top:12px;right:12px;z-index:500;display:flex;flex-direction:column;gap:8px}
+.toolbar button{width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;font-size:16px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center}
+.toolbar button:hover,.toolbar button.active{background:var(--accent-light)}
+.layers{position:absolute;bottom:12px;left:12px;z-index:500;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;box-shadow:var(--shadow);font-size:13px}
+.layers label{display:flex;align-items:center;gap:8px;cursor:pointer;margin:4px 0}
+@media(max-width:900px){main{flex-direction:column}aside{width:100%;max-height:42vh;border-left:none;border-top:1px solid var(--line)}.search-wrap{margin-left:0;max-width:none;width:100%}header{padding:10px 12px}}
+.leaflet-popup-content{font-family:Inter,sans-serif;margin:8px 12px}
+.leaflet-popup-content b{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Bairros de São Paulo</h1>
+    <div class="sub">1.854 polígonos dos Correios · CNEFE 2022</div>
+  </div>
+  <div class="search-wrap">
+    <input id="q" type="search" placeholder="Buscar bairro ou distrito..." autocomplete="off" aria-label="Buscar">
+    <ul id="sugg" role="listbox"></ul>
+  </div>
+</header>
+<main>
+  <div id="map"></div>
+  <aside>
+    <div class="eyebrow" id="kind">Cidade de São Paulo</div>
+    <h2 id="name">Selecione um bairro</h2>
+    <dl class="kv" id="kv"></dl>
+    <div id="listwrap" hidden>
+      <div class="eyebrow" id="listtitle"></div>
+      <div class="chips" id="list"></div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="note">Limites reconstruídos a partir dos endereços do Censo 2022 e da divisão postal dos Correios. Não são oficiais. Precisão no nível da face de quadra.<br><br>Camadas OSM e validação no canto inferior esquerdo.</div>
+  </aside>
+</main>
+<div class="toolbar">
+  <button id="theme" title="Tema">◐</button>
+  <button id="locate" title="Minha localização">📍</button>
+  <button id="reset" title="Ver cidade toda">⌂</button>
+  <button id="validate" title="Modo validação">✓</button>
+</div>
+<div class="layers">
+  <label><input type="checkbox" id="lyr-osm" checked> Polígonos OSM</label>
+  <label><input type="checkbox" id="lyr-pts" checked> Pontos OSM</label>
+  <label><input type="checkbox" id="lyr-val" checked> Pontos de validação</label>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const VALIDATION = [
+  {name:"Vila Madalena",lat:-23.5514,lon:-46.6976,source:"Google/Wikipedia"},
+  {name:"Higienópolis",lat:-23.5450,lon:-46.6570,source:"múltiplas fontes"},
+  {name:"Moema",lat:-23.6010,lon:-46.6650,source:"região conhecida"},
+  {name:"Pinheiros",lat:-23.5660,lon:-46.6900,source:"região conhecida"},
+  {name:"Itaim Bibi",lat:-23.5850,lon:-46.6780,source:"região conhecida"},
+  {name:"Brooklin Paulista",lat:-23.6170,lon:-46.6810,source:"região conhecida"},
+  {name:"Vila Mariana",lat:-23.5880,lon:-46.6380,source:"região conhecida"},
+  {name:"Jardim Paulista",lat:-23.5730,lon:-46.6620,source:"região conhecida"},
+  {name:"Estação Vila Madalena",lat:-23.5465,lon:-46.6908,source:"Metrô"},
+  {name:"Av. Paulista (centro)",lat:-23.5614,lon:-46.6558,source:"referência"}
+];
+let map, bairrosLayer, distritosLayer, osmPolyLayer, osmPtsLayer, valLayer, selectedLayer;
+let byDist = new Map(), validateMode = false;
+
+async function init() {
+  map = L.map('map', {zoomControl:false}).setView([-23.55,-46.63],11);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OSM &copy; CARTO',maxZoom:19}).addTo(map);
+  L.control.zoom({position:'bottomright'}).addTo(map);
+
+  const [bairros, distritos, osm] = await Promise.all([
+    fetch('bairros.geojson').then(r=>r.json()),
+    fetch('distritos.geojson').then(r=>r.json()),
+    fetch('osm.geojson').then(r=>r.json())
+  ]);
+
+  bairros.features.forEach(f => {
+    const d = f.properties.distrito || '—';
+    if (!byDist.has(d)) byDist.set(d, []);
+    byDist.get(d).push(f);
+  });
+  byDist.forEach(arr => arr.forEach((f,i) => f.properties.ci = i % 6));
+
+  const colors = ['#cfdcc4','#e6d8b8','#c3d5d9','#dccbd3','#d6d9b0','#c9c6de'];
+  bairrosLayer = L.geoJSON(bairros, {
+    style: f => ({fillColor:colors[f.properties.ci||0],weight:0.6,opacity:0.9,color:'#fff',fillOpacity:0.5}),
+    onEachFeature(feature, layer) {
+      layer.on({
+        mouseover: () => { if (layer !== selectedLayer) layer.setStyle({weight:2,fillOpacity:0.7}); },
+        mouseout: () => { if (layer !== selectedLayer) bairrosLayer.resetStyle(layer); },
+        click: e => { L.DomEvent.stopPropagation(e); select(feature, layer); }
+      });
+      layer.bindTooltip(feature.properties.bairro, {sticky:true});
+    }
+  }).addTo(map);
+
+  distritosLayer = L.geoJSON(distritos, {style:{color:'#27302b',weight:1.4,fill:false,opacity:0.55},interactive:false}).addTo(map);
+
+  const osmPolys = osm.features.filter(f => f.properties.layer === 'bairro_poligono');
+  osmPolyLayer = L.geoJSON(osmPolys, {style:{color:'#1a73e8',weight:1.5,fillColor:'#1a73e8',fillOpacity:0.15}, onEachFeature:(f,l)=>l.bindTooltip('OSM: '+f.properties.name)}).addTo(map);
+
+  const osmPts = osm.features.filter(f => f.properties.layer === 'bairro_ponto');
+  osmPtsLayer = L.geoJSON(osmPts, {
+    pointToLayer: (f,ll) => L.circleMarker(ll,{radius:4,fillColor:'#1a73e8',color:'#fff',weight:1,fillOpacity:0.8}),
+    onEachFeature: (f,l) => l.bindTooltip('OSM ponto: '+f.properties.name)
+  }).addTo(map);
+
+  valLayer = L.layerGroup();
+  VALIDATION.forEach(p => {
+    L.circleMarker([p.lat,p.lon],{radius:7,fillColor:'#d9480f',color:'#fff',weight:2,fillOpacity:0.9})
+      .bindPopup(`<b>${p.name}</b><br>${p.source}<br>${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`)
+      .addTo(valLayer);
+  });
+  valLayer.addTo(map);
+
+  document.getElementById('stats').innerHTML = `<div><b>${bairros.features.length}</b><span>bairros</span></div><div><b>${distritos.features.length}</b><span>distritos</span></div><div><b>1.521</b><span>km²</span></div>`;
+  setupSearch(bairros, distritos);
+  setupLayers();
+  document.getElementById('reset').onclick = () => { clearSelection(); map.fitBounds(bairrosLayer.getBounds(),{padding:[20,20]}); };
+  document.getElementById('theme').onclick = () => { const c=document.documentElement.getAttribute('data-theme'); document.documentElement.setAttribute('data-theme', c==='dark'?'light':'dark'); };
+  document.getElementById('locate').onclick = locate;
+  document.getElementById('validate').onclick = () => {
+    validateMode = !validateMode;
+    document.getElementById('validate').classList.toggle('active', validateMode);
+    if (validateMode) map.fitBounds(valLayer.getBounds().pad(0.2));
+  };
+}
+
+function select(feature, layer) {
+  if (selectedLayer) bairrosLayer.resetStyle(selectedLayer);
+  selectedLayer = layer;
+  layer.setStyle({fillColor:'#d9480f',fillOpacity:0.75,weight:2.5,color:'#d9480f'});
+  layer.bringToFront();
+  const p = feature.properties;
+  const sibs = (byDist.get(p.distrito)||[]).slice().sort((a,b)=>a.properties.bairro.localeCompare(b.properties.bairro,'pt'));
+  document.getElementById('kind').textContent = 'Bairro';
+  document.getElementById('name').textContent = p.bairro;
+  document.getElementById('kv').innerHTML = `<dt>Distrito</dt><dd>${p.distrito||'—'}</dd><dt>Área</dt><dd>${(+p.area_km2).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})} km²</dd><dt>Endereços</dt><dd>${(+p.enderecos).toLocaleString('pt-BR')}</dd><dt>Partes</dt><dd>${p.partes||1}</dd>`;
+  const list = document.getElementById('list'); list.innerHTML='';
+  sibs.forEach(s => {
+    const btn = document.createElement('button');
+    btn.textContent = s.properties.bairro;
+    if (s===feature) btn.classList.add('on');
+    btn.onclick = () => { const lyr=bairrosLayer.getLayers().find(l=>l.feature===s); if(lyr) select(s,lyr); };
+    list.appendChild(btn);
+  });
+  document.getElementById('listtitle').textContent = `Bairros em ${p.distrito}`;
+  document.getElementById('listwrap').hidden = false;
+  map.fitBounds(layer.getBounds(), {padding:[40,40], maxZoom:15});
+}
+function clearSelection() {
+  if (selectedLayer) { bairrosLayer.resetStyle(selectedLayer); selectedLayer=null; }
+  document.getElementById('kind').textContent='Cidade de São Paulo';
+  document.getElementById('name').textContent='Selecione um bairro';
+  document.getElementById('kv').innerHTML='';
+  document.getElementById('listwrap').hidden=true;
+}
+function setupSearch(bairros, distritos) {
+  const q=document.getElementById('q'), sugg=document.getElementById('sugg');
+  const idx=[...bairros.features.map(f=>({t:'b',n:f.properties.bairro,s:f.properties.distrito,f})), ...distritos.features.map(f=>({t:'d',n:f.properties.distrito,s:'distrito',f}))].map(o=>({...o,k:norm(o.n)}));
+  function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+  let hits=[], cur=-1;
+  function render(){sugg.innerHTML=''; if(!hits.length){sugg.classList.remove('show');return;} sugg.classList.add('show'); hits.forEach((h,i)=>{const li=document.createElement('li'); li.innerHTML=`<span>${h.n}</span><span class="kind">${h.s}</span>`; if(i===cur)li.classList.add('active'); li.onmousedown=e=>{e.preventDefault();pick(h);}; sugg.appendChild(li);});}
+  function pick(h){q.value=h.n;hits=[];render(); if(h.t==='b'){const lyr=bairrosLayer.getLayers().find(l=>l.feature===h.f); if(lyr)select(h.f,lyr);} else {const lyr=distritosLayer.getLayers().find(l=>l.feature.properties.distrito===h.n); if(lyr){map.fitBounds(lyr.getBounds(),{padding:[30,30]});clearSelection();document.getElementById('name').textContent=h.n;document.getElementById('kind').textContent='Distrito';}}}
+  q.addEventListener('input',()=>{const v=norm(q.value.trim());cur=-1; hits=v.length<2?[]:idx.filter(o=>o.k.includes(v)).sort((a,b)=>(b.k.startsWith(v)-a.k.startsWith(v))||a.n.localeCompare(b.n,'pt')).slice(0,10); render();});
+  q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){cur=Math.min(cur+1,hits.length-1);render();e.preventDefault();}else if(e.key==='ArrowUp'){cur=Math.max(cur-1,0);render();e.preventDefault();}else if(e.key==='Enter'&&hits.length)pick(hits[Math.max(cur,0)]);else if(e.key==='Escape'){hits=[];render();}});
+  document.addEventListener('click',e=>{if(!e.target.closest('.search-wrap')){hits=[];render();}});
+}
+function setupLayers(){
+  document.getElementById('lyr-osm').onchange=e=>osmPolyLayer[e.target.checked?'addTo':'remove'](map);
+  document.getElementById('lyr-pts').onchange=e=>osmPtsLayer[e.target.checked?'addTo':'remove'](map);
+  document.getElementById('lyr-val').onchange=e=>valLayer[e.target.checked?'addTo':'remove'](map);
+}
+function locate(){
+  if(!navigator.geolocation)return alert('Geolocalização não disponível');
+  navigator.geolocation.getCurrentPosition(pos=>{const lat=pos.coords.latitude,lon=pos.coords.longitude; map.setView([lat,lon],15); L.marker([lat,lon]).addTo(map).bindPopup('Você está aqui').openPopup();},()=>alert('Não foi possível obter a localização'));
+}
+init();
+</script>
+</body>
+</html>

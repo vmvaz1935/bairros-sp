@@ -87,7 +87,7 @@ async function aplicar(u, inicio) {
   E.aba = E.comparar.length && !s ? 'comparar' : 'explorar'; E.vista = null;
   if (s) selecionar(s, { ponto: u.ponto, voar: !u.camera, historico: false });
   else if (u.ponto) clicarPonto(u.ponto, { voar: !u.camera, historico: false });
-  else { E.sel = null; E.ponto = null; mapa.selecionar(null); mapa.marcador('toque', null); pintar(); if (E.comparar.length && !u.camera) enquadrarVarios(E.comparar); gav.ir(E.comparar.length ? 'meio' : 'baixo'); }
+  else { E.sel = null; E.ponto = null; mapa.selecionar(null); mapa.marcador('toque', null); pintar(); gav.ir(E.comparar.length ? 'meio' : 'baixo'); if (E.comparar.length && !u.camera) enquadrarVarios(E.comparar); }
   if (u.tres && mapa.temTres) tres(true, u.camera);
   parado = false; legenda();
 }

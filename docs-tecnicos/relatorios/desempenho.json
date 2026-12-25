@@ -1,51 +1,51 @@
 {
- "ambiente": "Chromium sem GPU, 2 núcleos; mediana de 5 execuções (3 na rede lenta). Servidor local sem gzip para o mapa atual.",
+ "ambiente": "Chromium sem GPU, 2 núcleos; mediana de 5 execuções (3 na rede lenta). Servidor local com gzip, como o GitHub Pages. O mapa original busca os dados no raw.githubusercontent.com.",
  "local": {
   "original": {
    "computador": {
-    "interativo_ms": 629.4,
+    "interativo_ms": 632.3,
     "heap_mb": 35.1,
-    "transferido_kb": 2397.5,
+    "transferido_kb": 2388.0,
     "requisicoes": 29,
-    "busca_ms": 11
+    "busca_ms": 9.1
    },
    "celular": {
-    "interativo_ms": 595.2,
+    "interativo_ms": 553.4,
     "heap_mb": 35.1,
-    "transferido_kb": 2370.3,
+    "transferido_kb": 2360.8,
     "requisicoes": 18,
-    "busca_ms": 10.7
+    "busca_ms": 9.9
    }
   },
   "atual": {
    "computador": {
-    "interativo_ms": 483.6,
+    "interativo_ms": 449.3,
     "heap_mb": 37.3,
-    "transferido_kb": 3384.5,
+    "transferido_kb": 1012.5,
     "requisicoes": 28,
-    "busca_ms": 9.1
+    "busca_ms": 8.8
    },
    "celular": {
-    "interativo_ms": 446.6,
+    "interativo_ms": 454.8,
     "heap_mb": 39.6,
-    "transferido_kb": 3384.5,
+    "transferido_kb": 1012.5,
     "requisicoes": 28,
-    "busca_ms": 9.6
+    "busca_ms": 9.8
    }
   }
  },
  "rede_lenta_1_6_mbps": {
   "original": {
-   "interativo_ms": 12554.6,
+   "interativo_ms": 12531.7,
    "heap_mb": 35.1,
-   "transferido_kb": 2370.3,
+   "transferido_kb": 2360.8,
    "requisicoes": 18
   },
   "atual": {
-   "interativo_ms": 15038.3,
-   "heap_mb": 14.3,
-   "transferido_kb": 2930.2,
-   "requisicoes": 25
+   "interativo_ms": 5254.9,
+   "heap_mb": 39.6,
+   "transferido_kb": 998.4,
+   "requisicoes": 27
   }
  }
 }

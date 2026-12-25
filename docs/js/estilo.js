@@ -10,7 +10,7 @@ export const TEMAS = {
     fundo: '#141a18', fora: '#0e1312', agua: '#12303a', rio: '#1b4350', verde: '#1f3a2a', rua: '#4a5652', ruaBorda: '#161d1b', via: '#6a7873', viaBorda: '#141a18',
     trilho: '#7d8b86', predio: '#26302c', predio3d: '#38443f', texto: '#eef3f0', halo: '#0e1312d9', textoRua: '#b3beb9', textoAgua: '#7fb6c6',
     divisa: '#92a49c', distrito: '#d6e4dd', sub: '#d6e4dd', sel: '#ffb13d', selFundo: '#ff9f1a', comp: '#4fd0b5', luz: '#9fb0a9',
-    tons: h => [25, 30, 21, 34].map((l, i) => `hsl(${h[0]},${Math.max(8, h[1] - 8 - i)}%,${l}%)`), opacidade: [.95, .85, .55, .4],
+    tons: h => [24, 29, 20, 33].map((l, i) => `hsl(${h[0]},${Math.round(h[1] * .52) - i}%,${l}%)`), opacidade: [.95, .85, .55, .4],
   },
 };
 // petróleo, musgo, areia, barro, malva, ardósia

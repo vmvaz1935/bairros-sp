@@ -1,9 +1,11 @@
+import gzip
 import http.server
 import pathlib
 import threading
 
 import pytest
 
+COMPRIME, CACHE = {".js", ".mjs", ".css", ".json", ".geojson", ".html", ".svg"}, {}
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 sync = pytest.importorskip("playwright.sync_api")
 ARGS = ["--use-angle=swiftshader", "--ignore-gpu-blocklist", "--enable-unsafe-swiftshader"]
@@ -19,6 +21,23 @@ class Servidor(http.server.SimpleHTTPRequestHandler):
 
     def translate_path(self, p):
         return super().translate_path(p.replace("/bairros-sp/", "/docs/", 1))
+
+    def do_GET(self):  # comprime texto, como o GitHub Pages
+        p = pathlib.Path(self.translate_path(self.path.split("?")[0]))
+        if p.is_dir():
+            p = p / "index.html"
+        if p.suffix in COMPRIME and p.is_file() and "gzip" in self.headers.get("Accept-Encoding", ""):
+            if p not in CACHE:
+                CACHE[p] = (p.stat().st_mtime, gzip.compress(p.read_bytes(), 6))
+            corpo = CACHE[p][1]
+            self.send_response(200)
+            self.send_header("Content-Type", self.guess_type(str(p)))
+            self.send_header("Content-Encoding", "gzip")
+            self.send_header("Content-Length", str(len(corpo)))
+            self.end_headers()
+            self.wfile.write(corpo)
+        else:
+            super().do_GET()
 
     def log_message(self, *a):
         pass

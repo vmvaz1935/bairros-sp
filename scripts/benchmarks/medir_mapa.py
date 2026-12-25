@@ -50,7 +50,7 @@ def medir(b, base, qual, tela, rede=None, n=5):
     return {k: round(st.median(v), 1) for k, v in r.items() if v}
 
 
-CENAS = [("inicio", ""), ("bairro", "#bairro=b0780"), ("escuro", "#tema=escuro&mapa=-23.56,-46.66,12.6"), ("evidencia", "#camadas=distritos,incerteza"), ("comparar", "#comparar=b0780,b0229,b1095&tema=claro"),
+CENAS = [("inicio", ""), ("bairro", "#bairro=b0780"), ("escuro", "#tema=escuro&mapa=-23.56,-46.66,12.6"), ("evidencia", "#camadas=distritos,incerteza"), ("comparar", "#comparar=b0780,b0060,b1095&tema=claro"),
          ("3d", "#bairro=b0780&v=3d"), ("foto-aerea", "#bairro=b0780&base=foto"), ("densidade", "#cor=densidade"), ("conferencia", "#camadas=distritos,validacao&mapa=-23.56,-46.65,12")]
 
 
@@ -76,7 +76,7 @@ def principal():
         if "--capturas" in sys.argv:
             return capturas(b, base)
         lenta = {"offline": False, "latency": 150, "downloadThroughput": 1.6e6 / 8, "uploadThroughput": 750e3 / 8}
-        r = {"ambiente": "Chromium sem GPU, 2 núcleos; mediana de 5 execuções (3 na rede lenta). Servidor local sem gzip para o mapa atual.",
+        r = {"ambiente": "Chromium sem GPU, 2 núcleos; mediana de 5 execuções (3 na rede lenta). Servidor local com gzip, como o GitHub Pages. O mapa original busca os dados no raw.githubusercontent.com.",
              "local": {q: {t: medir(b, base, q, t) for t in TELAS} for q in PRONTO},
              "rede_lenta_1_6_mbps": {q: medir(b, base, q, "celular", lenta, 3) for q in PRONTO}}
         SAIDA.write_text(json.dumps(r, indent=1, ensure_ascii=False))

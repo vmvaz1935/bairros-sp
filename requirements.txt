@@ -1,5 +1,5 @@
-pandas
-numpy
-scipy
-shapely>=2.0
-pyproj
+numpy>=2.0,<3
+pandas>=2.2,<4
+scipy>=1.14,<2
+shapely>=2.2,<3
+pyproj>=3.7,<4

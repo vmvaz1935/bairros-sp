@@ -1,0 +1,156 @@
+{
+ "distritos": {
+  "titulo": "Distritos municipais",
+  "camadas_wfs": [
+   "distrito_municipal"
+  ],
+  "feicoes_na_origem": 96,
+  "feicoes": 96,
+  "simplificacao_m": 0,
+  "sha256_origem": {
+   "distrito_municipal": "4d5aaa854fb99a0e4a51b8c270ca1592eed79a6135a011c01c6e34925d23154e"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "subprefeituras": {
+  "titulo": "Subprefeituras",
+  "camadas_wfs": [
+   "subprefeitura"
+  ],
+  "feicoes_na_origem": 32,
+  "feicoes": 32,
+  "simplificacao_m": 0,
+  "sha256_origem": {
+   "subprefeitura": "d19b2d79fd89c077c097d40e85bc3155c94785b7453457c3cd677e19d03b7364"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "estacoes": {
+  "titulo": "Estações de metrô e trem",
+  "camadas_wfs": [
+   "estacao_metro",
+   "estacao_trem"
+  ],
+  "feicoes_na_origem": 212,
+  "feicoes": 191,
+  "simplificacao_m": 0,
+  "sha256_origem": {
+   "estacao_metro": "a6b48120b269c92699f47fbbce695fd1cfc9affc05e13dc7db6a8f6c8fec40a4",
+   "estacao_trem": "6248ac8aa281a5b5ddc00a4cc5e946522bc08d46c9d9656862c7f6390169c1e0"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "linhas": {
+  "titulo": "Linhas de metrô e trem",
+  "camadas_wfs": [
+   "linha_metro",
+   "linha_trem"
+  ],
+  "feicoes_na_origem": 34,
+  "feicoes": 34,
+  "simplificacao_m": 4,
+  "sha256_origem": {
+   "linha_metro": "448949fddea5330951e542a9d197e6837c3390cd16070e42f5a02471de3fa8ea",
+   "linha_trem": "989b9021faeafd41ec8d5dcb718b238ca9a98c881cb4693f09367ca055a5467f"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "terminais": {
+  "titulo": "Terminais de ônibus",
+  "camadas_wfs": [
+   "terminal_onibus"
+  ],
+  "feicoes_na_origem": 50,
+  "feicoes": 50,
+  "simplificacao_m": 0,
+  "sha256_origem": {
+   "terminal_onibus": "429d44edb61895ce2f4ed61ae964a25e51cc46c855749a4052c4347a1d1d1024"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "corredores": {
+  "titulo": "Corredores de ônibus",
+  "camadas_wfs": [
+   "corredor_onibus"
+  ],
+  "feicoes_na_origem": 45,
+  "feicoes": 40,
+  "simplificacao_m": 4,
+  "sha256_origem": {
+   "corredor_onibus": "170a78aab1100a512c3f377a58cbfa494c8554b8f278caf87f7ed50e16da1c7d"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "ciclovias": {
+  "titulo": "Vias de bicicleta",
+  "camadas_wfs": [
+   "via_bicicleta"
+  ],
+  "feicoes_na_origem": 2135,
+  "feicoes": 2135,
+  "simplificacao_m": 4,
+  "sha256_origem": {
+   "via_bicicleta": "95573f3a1296a524bbfe8642288bd293ad7e9c4d07f6f561f234c387db73e983"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "parques": {
+  "titulo": "Parques e unidades de conservação",
+  "camadas_wfs": [
+   "GEOSAMPA_cadparcs_parque_unidade_conservacao"
+  ],
+  "feicoes_na_origem": 376,
+  "feicoes": 158,
+  "simplificacao_m": 4,
+  "sha256_origem": {
+   "GEOSAMPA_cadparcs_parque_unidade_conservacao": "72a71d9e30fce449e151f4bbcc17a70632ba5cd6d8d936f39764ddfbe9895ac7"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "represas": {
+  "titulo": "Represas (nível máximo)",
+  "camadas_wfs": [
+   "represa_nivel_maximo"
+  ],
+  "feicoes_na_origem": 12,
+  "feicoes": 12,
+  "simplificacao_m": 12,
+  "sha256_origem": {
+   "represa_nivel_maximo": "0ea81fd6bd1d8d54dca1defffb7e28aa683b91e7153cd630f33e89e4dd0ab0e4"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ },
+ "apas": {
+  "titulo": "Áreas de proteção ambiental",
+  "camadas_wfs": [
+   "GEOSAMPA_cadparcs_area_protecao_apa"
+  ],
+  "feicoes_na_origem": 6,
+  "feicoes": 6,
+  "simplificacao_m": 15,
+  "sha256_origem": {
+   "GEOSAMPA_cadparcs_area_protecao_apa": "efb2f844d9d98e43ff2c07892a9ff573e58064d62102f1cfc6bc44f68212c2fa"
+  },
+  "baixado_em": "2026-12-25",
+  "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+  "licenca": "CC BY-SA 4.0"
+ }
+}

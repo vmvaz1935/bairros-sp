@@ -1,0 +1,259 @@
+{
+ "versao_metodo": "V1",
+ "gerado_em": "2026-12-25",
+ "cidade": {
+  "bairros": 1854,
+  "componentes": 2233,
+  "distritos": 96,
+  "subprefeituras": 32,
+  "area_municipal_km2": 1522.5,
+  "area_somada_km2": 1524.1,
+  "area_coberta_pct": 99.74,
+  "enderecos": 5613332
+ },
+ "validacao_texto": "454 pontos do OpenStreetMap têm um nome que também existe nos Correios. Desses, 67% caem dentro do bairro de mesmo nome e 88% ficam a até 500 m. Sem contar os 89 rótulos de distrito, são 73% e 92%. Isso mede concordância com outra fonte, não acerto.",
+ "faces_no_proprio_bairro_pct": 86,
+ "camadas": {
+  "distritos": {
+   "titulo": "Distritos municipais",
+   "camadas_wfs": [
+    "distrito_municipal"
+   ],
+   "feicoes_na_origem": 96,
+   "feicoes": 96,
+   "simplificacao_m": 0,
+   "sha256_origem": {
+    "distrito_municipal": "aa78815ca8cf7d9bb3ed915d3b559037df4e04c3e5226a3a208fc67ab0faad8f"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "subprefeituras": {
+   "titulo": "Subprefeituras",
+   "camadas_wfs": [
+    "subprefeitura"
+   ],
+   "feicoes_na_origem": 32,
+   "feicoes": 32,
+   "simplificacao_m": 0,
+   "sha256_origem": {
+    "subprefeitura": "5b69a953d98091d1b37e748173e1fdd7cad304d8ee51502a48f130991e519970"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "estacoes": {
+   "titulo": "Estações de metrô e trem",
+   "camadas_wfs": [
+    "estacao_metro",
+    "estacao_trem"
+   ],
+   "feicoes_na_origem": 212,
+   "feicoes": 191,
+   "simplificacao_m": 0,
+   "sha256_origem": {
+    "estacao_metro": "1edb1f3043a363931f851c3f24934d67b134ea78276b1d88dc43a5a41ad2fc50",
+    "estacao_trem": "7d5b3e4eea76a2fa41cd857a8e7accdc14c3cf590cac9c45c7e5e8c845866bd7"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "linhas": {
+   "titulo": "Linhas de metrô e trem",
+   "camadas_wfs": [
+    "linha_metro",
+    "linha_trem"
+   ],
+   "feicoes_na_origem": 34,
+   "feicoes": 34,
+   "simplificacao_m": 4,
+   "sha256_origem": {
+    "linha_metro": "0be9a2443f899a047eec5df00f980496a7d89f78709a35a92ab898089b0f5433",
+    "linha_trem": "67e6d42bf20741fb250bc8ecdbf9b27425e89481baa56ae20cb7f92d718b1526"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "terminais": {
+   "titulo": "Terminais de ônibus",
+   "camadas_wfs": [
+    "terminal_onibus"
+   ],
+   "feicoes_na_origem": 50,
+   "feicoes": 50,
+   "simplificacao_m": 0,
+   "sha256_origem": {
+    "terminal_onibus": "d783f357ae7416935996c63f0584bbaca0c66ba508cadab28d75694b901e6d23"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "corredores": {
+   "titulo": "Corredores de ônibus",
+   "camadas_wfs": [
+    "corredor_onibus"
+   ],
+   "feicoes_na_origem": 45,
+   "feicoes": 40,
+   "simplificacao_m": 4,
+   "sha256_origem": {
+    "corredor_onibus": "81fc494a6b4c6139aa5311e62f7caee7a1e38c885f28e6e0b57f92f6f0885bd3"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "ciclovias": {
+   "titulo": "Vias de bicicleta",
+   "camadas_wfs": [
+    "via_bicicleta"
+   ],
+   "feicoes_na_origem": 2135,
+   "feicoes": 2135,
+   "simplificacao_m": 4,
+   "sha256_origem": {
+    "via_bicicleta": "38848622faca58792935448a14886754cffa98596c85a55f920ab3d2a293b5cb"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "parques": {
+   "titulo": "Parques e unidades de conservação",
+   "camadas_wfs": [
+    "GEOSAMPA_cadparcs_parque_unidade_conservacao"
+   ],
+   "feicoes_na_origem": 376,
+   "feicoes": 158,
+   "simplificacao_m": 4,
+   "sha256_origem": {
+    "GEOSAMPA_cadparcs_parque_unidade_conservacao": "821266a8d8dec6d4d1b1aa38040463b1b70bbe5fc1e688a4c8befca404f41977"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "represas": {
+   "titulo": "Represas (nível máximo)",
+   "camadas_wfs": [
+    "represa_nivel_maximo"
+   ],
+   "feicoes_na_origem": 12,
+   "feicoes": 12,
+   "simplificacao_m": 12,
+   "sha256_origem": {
+    "represa_nivel_maximo": "b68124f7df5b15f82b39c63d3472c4eab342e5ed8b5ae99b6eb3b802a3722d36"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  },
+  "apas": {
+   "titulo": "Áreas de proteção ambiental",
+   "camadas_wfs": [
+    "GEOSAMPA_cadparcs_area_protecao_apa"
+   ],
+   "feicoes_na_origem": 6,
+   "feicoes": 6,
+   "simplificacao_m": 15,
+   "sha256_origem": {
+    "GEOSAMPA_cadparcs_area_protecao_apa": "4a19d6504f641ed1a95315af60dddd76c5b017810515316c8f2f791c0f477fd4"
+   },
+   "baixado_em": "2026-12-25",
+   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
+   "licenca": "CC BY-SA 4.0"
+  }
+ },
+ "arquivos": {
+  "bairros.json": {
+   "bytes": 617536,
+   "gzip": 143624,
+   "sha256": "e1bc5ec1ac1963bf"
+  },
+  "bairros.topo.json": {
+   "bytes": 890518,
+   "gzip": 293814,
+   "sha256": "e79b1c5fb5aaf1b0"
+  },
+  "camadas/apas.geojson": {
+   "bytes": 37216,
+   "gzip": 9703,
+   "sha256": "181824b7962bdd1b"
+  },
+  "camadas/ciclovias.geojson": {
+   "bytes": 512418,
+   "gzip": 82764,
+   "sha256": "a47f3c6cda84f840"
+  },
+  "camadas/corredores.geojson": {
+   "bytes": 32956,
+   "gzip": 8306,
+   "sha256": "eaa1e8cb494ddbeb"
+  },
+  "camadas/estacoes.geojson": {
+   "bytes": 30432,
+   "gzip": 3949,
+   "sha256": "4ae8fcd9056ef3c0"
+  },
+  "camadas/incerteza.geojson": {
+   "bytes": 916694,
+   "gzip": 210199,
+   "sha256": "3daa9d8853fdd140"
+  },
+  "camadas/linhas.geojson": {
+   "bytes": 77177,
+   "gzip": 20143,
+   "sha256": "713e12d1484eb6f2"
+  },
+  "camadas/osm.geojson": {
+   "bytes": 127621,
+   "gzip": 23089,
+   "sha256": "e6e98455f4015df7"
+  },
+  "camadas/parques.geojson": {
+   "bytes": 250151,
+   "gzip": 62090,
+   "sha256": "f2ae9d835d825a00"
+  },
+  "camadas/represas.geojson": {
+   "bytes": 210294,
+   "gzip": 51605,
+   "sha256": "72baa32ececaf4d4"
+  },
+  "camadas/terminais.geojson": {
+   "bytes": 7136,
+   "gzip": 1120,
+   "sha256": "144d785414f5207c"
+  },
+  "camadas/v2.topo.json": {
+   "bytes": 1626884,
+   "gzip": 505265,
+   "sha256": "8b063df440c7761d"
+  },
+  "camadas/validacao.geojson": {
+   "bytes": 126620,
+   "gzip": 13912,
+   "sha256": "91efab617a9d474a"
+  },
+  "limites.topo.json": {
+   "bytes": 200277,
+   "gzip": 65359,
+   "sha256": "3bce0d53a57a54a3"
+  },
+  "nomes.json": {
+   "bytes": 74548,
+   "gzip": 9676,
+   "sha256": "5aa8fae24f893890"
+  },
+  "ruas.json": {
+   "bytes": 3110044,
+   "gzip": 931797,
+   "sha256": "f237445f05506d8c"
+  }
+ }
+}

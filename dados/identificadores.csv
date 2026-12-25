@@ -1,0 +1,1855 @@
+id,bairro,slug,lon,lat
+b0001,Aclimação,aclimacao,-46.63071,-23.57009
+b0002,Água Branca,agua-branca,-46.68555,-23.51750
+b0003,Água Fria,agua-fria,-46.62371,-23.48459
+b0004,Água Funda,agua-funda,-46.62214,-23.63133
+b0005,Água Rasa,agua-rasa,-46.58134,-23.55437
+b0006,Alto da Boa Vista,alto-da-boa-vista,-46.69369,-23.63599
+b0007,Alto da Lapa,alto-da-lapa,-46.71531,-23.53163
+b0008,Alto da Mooca,alto-da-mooca,-46.58786,-23.56259
+b0009,Alto da Riviera,alto-da-riviera,-46.76405,-23.70267
+b0010,Alto de Pinheiros,alto-de-pinheiros,-46.71486,-23.55230
+b0011,Alto do Pari,alto-do-pari,-46.60481,-23.52459
+b0012,Altos de Vila Prudente,altos-de-vila-prudente,-46.49936,-23.62238
+b0013,Americanópolis,americanopolis,-46.65053,-23.67844
+b0014,Anhangüera,anhanguera,-46.78475,-23.42263
+b0015,Aricanduva,aricanduva,-46.54356,-23.53640
+b0016,Artur Alvim,artur-alvim,-46.48794,-23.53970
+b0017,Associação Sobradinho,associacao-sobradinho,-46.58180,-23.43698
+b0018,Balneário Dom Carlos,balneario-dom-carlos,-46.74937,-23.72917
+b0019,Balneário Mar Paulista,balneario-mar-paulista,-46.65913,-23.69849
+b0020,Balneário São Francisco,balneario-sao-francisco,-46.65073,-23.70039
+b0021,Balneário São José,balneario-sao-jose,-46.76949,-23.77432
+b0022,Barra Funda,barra-funda,-46.65658,-23.52699
+b0023,Barragem,barragem,-46.68611,-23.90005
+b0024,Barro Branco (Zona Norte),barro-branco-zona-norte,-46.61371,-23.47046
+b0025,Bela Aliança,bela-alianca,-46.72077,-23.52452
+b0026,Bela Vista,bela-vista,-46.64278,-23.55516
+b0027,Belenzinho,belenzinho,-46.59848,-23.54546
+b0028,Boaçava,boacava,-46.72386,-23.54070
+b0029,Bom Retiro,bom-retiro,-46.63921,-23.52386
+b0030,Bororé,borore,-46.63262,-23.77903
+b0031,Bortolândia,bortolandia,-46.59639,-23.45505
+b0032,Bosque da Saúde,bosque-da-saude,-46.62346,-23.61143
+b0033,Brás,bras,-46.61459,-23.54029
+b0034,Brasilândia,brasilandia,-46.68905,-23.46974
+b0035,Brooklin Novo,brooklin-novo,-46.68155,-23.61029
+b0036,Brooklin Paulista,brooklin-paulista,-46.68690,-23.60183
+b0037,Burgo Paulista,burgo-paulista,-46.48412,-23.51957
+b0038,Butantã,butanta,-46.72790,-23.55974
+b0039,Cachoeirinha,cachoeirinha,-46.65670,-23.47496
+b0040,Cambuci,cambuci,-46.61782,-23.56367
+b0041,Campininha,campininha,-46.67993,-23.67099
+b0042,Campo Belo,campo-belo,-46.67313,-23.62078
+b0043,Campo Grande,campo-grande,-46.68107,-23.66163
+b0044,Campo Limpo,campo-limpo,-46.75595,-23.61445
+b0045,Campos Elíseos,campos-eliseos,-46.64667,-23.53336
+b0046,Cangaíba,cangaiba,-46.52572,-23.50298
+b0047,Canindé,caninde,-46.61973,-23.52249
+b0048,Cantinho do Céu,cantinho-do-ceu,-46.65512,-23.74195
+b0049,Capão do Embira,capao-do-embira,-46.53165,-23.57878
+b0050,Capão Redondo,capao-redondo,-46.76953,-23.66693
+b0051,Capela do Socorro,capela-do-socorro,-46.70456,-23.68866
+b0052,Carandiru,carandiru,-46.61374,-23.50455
+b0053,Casa Verde,casa-verde,-46.65804,-23.51344
+b0054,Casa Verde Alta,casa-verde-alta,-46.66409,-23.49122
+b0055,Casa Verde Baixa,casa-verde-baixa,-46.71154,-23.50916
+b0056,Casa Verde Média,casa-verde-media,-46.66046,-23.50139
+b0057,Catumbi,catumbi,-46.60304,-23.53150
+b0058,Caxingui,caxingui,-46.71801,-23.58215
+b0059,Centro,centro,-46.63341,-23.54309
+b0060,Cerqueira César,cerqueira-cesar,-46.66967,-23.55832
+b0061,Chácara Bandeirantes,chacara-bandeirantes,-46.77219,-23.73225
+b0062,Chácara Belenzinho,chacara-belenzinho,-46.54444,-23.57584
+b0063,Chácara Bosque do Sol,chacara-bosque-do-sol,-46.74350,-23.82838
+b0064,Chácara Califórnia,chacara-california,-46.54690,-23.54127
+b0065,Chácara Cocaia,chacara-cocaia,-46.69208,-23.76955
+b0066,Chácara Cruzeiro do Sul,chacara-cruzeiro-do-sul,-46.53419,-23.51320
+b0067,Chácara da Enseada,chacara-da-enseada,-46.77097,-23.75132
+b0068,Chácara das Corujas,chacara-das-corujas,-46.67897,-23.73328
+b0069,Chácara do Conde,chacara-do-conde,-46.70171,-23.76912
+b0070,Chácara do Sol,chacara-do-sol,-46.67589,-23.78090
+b0071,Chácara Dona Olívia,chacara-dona-olivia,-46.39171,-23.51194
+b0072,Chácara Figueira Grande,chacara-figueira-grande,-46.42761,-23.50628
+b0073,Chácara Flora,chacara-flora,-46.68495,-23.64694
+b0074,Chácara Flórida,chacara-florida,-46.77282,-23.72826
+b0075,Chácara Gaivotas,chacara-gaivotas,-46.65584,-23.73183
+b0076,Chácara Inglesa,chacara-inglesa,-46.72854,-23.49256
+b0077,Chácara Itaim,chacara-itaim,-46.68890,-23.58646
+b0078,Chácara Japonesa,chacara-japonesa,-46.71074,-23.63655
+b0079,Chácara Jaraguá,chacara-jaragua,-46.76396,-23.42886
+b0080,Chácara Mafalda,chacara-mafalda,-46.55711,-23.57048
+b0081,Chácara Maria Trindade,chacara-maria-trindade,-46.80877,-23.41114
+b0082,Chácara Meyer,chacara-meyer,-46.70831,-23.71195
+b0083,Chácara Monte Alegre,chacara-monte-alegre,-46.67684,-23.64460
+b0084,Chácara Monte Sol,chacara-monte-sol,-46.71697,-23.75175
+b0085,Chácara Morro Alto,chacara-morro-alto,-46.67207,-23.48642
+b0086,Chácara Nani,chacara-nani,-46.79013,-23.70385
+b0087,Chácara Nossa Senhora Aparecida,chacara-nossa-senhora-aparecida,-46.70037,-23.48692
+b0088,Chácara Nossa Senhora do Bom Conselho,chacara-nossa-senhora-do-bom-conselho,-46.75842,-23.64238
+b0089,Chácara Pirajussara,chacara-pirajussara,-46.43380,-23.52211
+b0090,Chácara Santa Etelvina,chacara-santa-etelvina,-46.40470,-23.58705
+b0091,Chácara Santa Maria,chacara-santa-maria,-46.79724,-23.68854
+b0092,Chácara Santana,chacara-santana,-46.74740,-23.67101
+b0093,Chácara Santo Antônio (Zona Leste),chacara-santo-antonio-zona-leste,-46.54845,-23.54677
+b0094,Chácara Santo Antônio (Zona Sul),chacara-santo-antonio-zona-sul,-46.70724,-23.63026
+b0095,Chácara Santo Hubertus,chacara-santo-hubertus,-46.73468,-23.77275
+b0096,Chácara São João,chacara-sao-joao,-46.75823,-23.50122
+b0097,Chácara São Silvestre,chacara-sao-silvestre,-46.73845,-23.83248
+b0098,Chácara Seis de Outubro,chacara-seis-de-outubro,-46.53317,-23.53342
+b0099,Chácara Tatuapé,chacara-tatuape,-46.58667,-23.53759
+b0100,Chácara Três Meninas,chacara-tres-meninas,-46.42662,-23.47418
+b0101,Chácara Vista Alegre,chacara-vista-alegre,-46.73761,-23.69415
+b0102,Chora Menino,chora-menino,-46.64178,-23.49195
+b0103,Cidade Ademar,cidade-ademar,-46.65766,-23.66743
+b0104,Cidade Antônio Estevão de Carvalho,cidade-antonio-estevao-de-carvalho,-46.46882,-23.53160
+b0105,Cidade Auxiliadora,cidade-auxiliadora,-46.77229,-23.66274
+b0106,Cidade Centenário,cidade-centenario,-46.50173,-23.58339
+b0107,Cidade Continental,cidade-continental,-46.54244,-23.59843
+b0108,Cidade D'Abril,cidade-d-abril,-46.74523,-23.44996
+b0109,Cidade de Deus,cidade-de-deus,-46.41173,-23.47308
+b0110,Cidade Domitila,cidade-domitila,-46.64982,-23.66333
+b0111,Cidade dos Bandeirantes,cidade-dos-bandeirantes,-46.74830,-23.58012
+b0112,Cidade Dutra,cidade-dutra,-46.70193,-23.71213
+b0113,Cidade Ipava,cidade-ipava,-46.76116,-23.73122
+b0114,Cidade Jardim,cidade-jardim,-46.69800,-23.59210
+b0115,Cidade Júlia,cidade-julia,-46.64271,-23.68679
+b0116,Cidade Kemel,cidade-kemel,-46.36938,-23.50826
+b0117,Cidade Líder,cidade-lider,-46.47419,-23.55713
+b0118,Cidade Luz,cidade-luz,-46.64807,-23.89905
+b0119,Cidade Mãe do Céu,cidade-mae-do-ceu,-46.57710,-23.54690
+b0120,Cidade Monções,cidade-moncoes,-46.68985,-23.61152
+b0121,Cidade Nitro Operária,cidade-nitro-operaria,-46.43713,-23.49258
+b0122,Cidade Nitro Química,cidade-nitro-quimica,-46.43382,-23.48052
+b0123,Cidade Nova América,cidade-nova-america,-46.68426,-23.87803
+b0124,Cidade Nova Heliópolis,cidade-nova-heliopolis,-46.58934,-23.61133
+b0125,Cidade Nova São Miguel,cidade-nova-sao-miguel,-46.43530,-23.50803
+b0126,Cidade Patriarca,cidade-patriarca,-46.50251,-23.53510
+b0127,Cidade Popular,cidade-popular,-46.40258,-23.55566
+b0128,Cidade São Francisco,cidade-sao-francisco,-46.75268,-23.56006
+b0129,Cidade São Mateus,cidade-sao-mateus,-46.48050,-23.60015
+b0130,Cidade São Miguel,cidade-sao-miguel,-46.44448,-23.50339
+b0131,Cidade Satélite Santa Bárbara,cidade-satelite-santa-barbara,-46.46517,-23.61163
+b0132,Cidade Tiradentes,cidade-tiradentes,-46.39546,-23.59697
+b0133,Cidade Vargas,cidade-vargas,-46.63060,-23.65118
+b0134,Cipó do Meio,cipo-do-meio,-46.62435,-23.92358
+b0135,City América,city-america,-46.72906,-23.50273
+b0136,Cohab Monet,cohab-monet,-46.79030,-23.64860
+b0137,Colônia (Zona Leste),colonia-zona-leste,-46.43548,-23.56570
+b0138,Colônia (Zona Sul),colonia-zona-sul,-46.67800,-23.83326
+b0139,Condomínio Jequirituba,condominio-jequirituba,-46.66316,-23.75050
+b0140,Conjunto City Jaraguá,conjunto-city-jaragua,-46.73500,-23.43749
+b0141,Conjunto Habitacional A E Carvalho,conjunto-habitacional-a-e-carvalho,-46.46097,-23.52652
+b0142,Conjunto Habitacional Águia de Haia,conjunto-habitacional-aguia-de-haia,-46.46856,-23.52233
+b0143,Conjunto Habitacional Barreira Grande,conjunto-habitacional-barreira-grande,-46.50745,-23.58719
+b0144,Conjunto Habitacional Barro Branco I,conjunto-habitacional-barro-branco-i,-46.40086,-23.58263
+b0145,Conjunto Habitacional Barro Branco II,conjunto-habitacional-barro-branco-ii,-46.39137,-23.58587
+b0146,Conjunto Habitacional Brigadeiro Eduardo Gomes,conjunto-habitacional-brigadeiro-eduardo-gomes,-46.71606,-23.44440
+b0147,Conjunto Habitacional Brigadeiro Faria Lima,conjunto-habitacional-brigadeiro-faria-lima,-46.75971,-23.81371
+b0148,Conjunto Habitacional Castro Alves,conjunto-habitacional-castro-alves,-46.40375,-23.58135
+b0149,Conjunto Habitacional Fazenda do Carmo,conjunto-habitacional-fazenda-do-carmo,-46.41920,-23.57074
+b0150,Conjunto Habitacional Inácio Monteiro,conjunto-habitacional-inacio-monteiro,-46.40168,-23.57199
+b0151,Conjunto Habitacional Instituto Adventista,conjunto-habitacional-instituto-adventista,-46.77766,-23.66530
+b0152,Conjunto Habitacional Jardim São Bento,conjunto-habitacional-jardim-sao-bento,-46.78836,-23.67814
+b0153,Conjunto Habitacional Jova Rural,conjunto-habitacional-jova-rural,-46.58051,-23.45454
+b0154,Conjunto Habitacional Juscelino Kubitschek,conjunto-habitacional-juscelino-kubitschek,-46.39610,-23.56735
+b0155,Conjunto Habitacional Marechal Mascarenhas de Morais,conjunto-habitacional-marechal-mascarenhas-de-morais,-46.49604,-23.61638
+b0156,Conjunto Habitacional Padre José de Anchieta,conjunto-habitacional-padre-jose-de-anchieta,-46.48663,-23.55142
+b0157,Conjunto Habitacional Padre Manoel da Nóbrega,conjunto-habitacional-padre-manoel-da-nobrega,-46.48378,-23.54700
+b0158,Conjunto Habitacional Padre Manoel de Paiva,conjunto-habitacional-padre-manoel-de-paiva,-46.47973,-23.54943
+b0159,Conjunto Habitacional Parque Valo Velho II,conjunto-habitacional-parque-valo-velho-ii,-46.79156,-23.67803
+b0160,Conjunto Habitacional Pirajussara,conjunto-habitacional-pirajussara,-46.79418,-23.66615
+b0161,Conjunto Habitacional Recanto dos Humildes,conjunto-habitacional-recanto-dos-humildes,-46.74853,-23.42371
+b0162,Conjunto Habitacional Santa Etelvina II,conjunto-habitacional-santa-etelvina-ii,-46.40156,-23.61458
+b0163,Conjunto Habitacional Santa Etelvina III,conjunto-habitacional-santa-etelvina-iii,-46.41310,-23.57794
+b0164,Conjunto Habitacional Sitio Conceição,conjunto-habitacional-sitio-conceicao,-46.39284,-23.57831
+b0165,Conjunto Habitacional Teotonio Vilela,conjunto-habitacional-teotonio-vilela,-46.50390,-23.60577
+b0166,Conjunto Habitacional Turística,conjunto-habitacional-turistica,-46.76169,-23.47153
+b0167,Conjunto Habitacional Vila Nova Cachoeirinha,conjunto-habitacional-vila-nova-cachoeirinha,-46.66913,-23.47980
+b0168,Conjunto Promorar Estrada da Parada,conjunto-promorar-estrada-da-parada,-46.68613,-23.45758
+b0169,Conjunto Promorar Raposo Tavares,conjunto-promorar-raposo-tavares,-46.80330,-23.58821
+b0170,Conjunto Promorar Rio Claro,conjunto-promorar-rio-claro,-46.45473,-23.62591
+b0171,Conjunto Promorar São Luis,conjunto-promorar-sao-luis,-46.74499,-23.65808
+b0172,Conjunto Promorar Sapopemba,conjunto-promorar-sapopemba,-46.49898,-23.60191
+b0173,Conjunto Promorar Vila Maria III,conjunto-promorar-vila-maria-iii,-46.58061,-23.52171
+b0174,Conjunto Residencial Alpes do Jaraguá,conjunto-residencial-alpes-do-jaragua,-46.75374,-23.44721
+b0175,Conjunto Residencial Bandeirantes,conjunto-residencial-bandeirantes,-46.76069,-23.43817
+b0176,Conjunto Residencial Butantã,conjunto-residencial-butanta,-46.72312,-23.57473
+b0177,Conjunto Residencial Elisio Teixeira Leite,conjunto-residencial-elisio-teixeira-leite,-46.71553,-23.44702
+b0178,Conjunto Residencial Ingai,conjunto-residencial-ingai,-46.65569,-23.69261
+b0179,Conjunto Residencial Jardim Canaã,conjunto-residencial-jardim-canaa,-46.79513,-23.43450
+b0180,Conjunto Residencial José Bonifácio,conjunto-residencial-jose-bonifacio,-46.43645,-23.55290
+b0181,Conjunto Residencial Morada do Sol,conjunto-residencial-morada-do-sol,-46.77390,-23.42052
+b0182,Conjunto Residencial Novo Pacaembu,conjunto-residencial-novo-pacaembu,-46.67665,-23.49837
+b0183,Conjunto Residencial Paraíso,conjunto-residencial-paraiso,-46.79373,-23.44298
+b0184,Conjunto Residencial Prestes Maia,conjunto-residencial-prestes-maia,-46.40819,-23.56867
+b0185,Conjunto Residencial Sabará - Campo Grande,conjunto-residencial-sabara-campo-grande,-46.69450,-23.67122
+b0186,Conjunto Residencial Salvador Tolezani,conjunto-residencial-salvador-tolezani,-46.70060,-23.71617
+b0187,Conjunto Residencial Santa Terezinha,conjunto-residencial-santa-terezinha,-46.64004,-23.47753
+b0188,Conjunto Residencial Sitio Oratório,conjunto-residencial-sitio-oratorio,-46.50765,-23.62317
+b0189,Conjunto Residencial Vista Verde,conjunto-residencial-vista-verde,-46.75085,-23.47343
+b0190,Consolação,consolacao,-46.65746,-23.55191
+b0191,Copacabana,copacabana,-46.72893,-23.71452
+b0192,Cupecê,cupece,-46.66829,-23.66421
+b0193,Cursino,cursino,-46.62825,-23.64283
+b0194,Educandário,educandario,-46.76606,-23.58995
+b0195,Eldorado,eldorado,-46.62422,-23.71119
+b0196,Embura,embura,-46.68688,-23.96537
+b0197,Engenheiro Goulart,engenheiro-goulart,-46.51708,-23.49568
+b0198,Engenheiro Marsilac,engenheiro-marsilac,-46.72483,-23.96424
+b0199,Ermelino Matarazzo,ermelino-matarazzo,-46.50597,-23.48801
+b0200,Estância Jaraguá,estancia-jaragua,-46.70218,-23.42981
+b0201,Estância Mirim,estancia-mirim,-46.78977,-23.70623
+b0202,Estância Tangara,estancia-tangara,-46.76257,-23.68258
+b0203,Fazenda Aricanduva,fazenda-aricanduva,-46.47824,-23.56730
+b0204,Fazenda da Juta,fazenda-da-juta,-46.48893,-23.61780
+b0205,Fazenda Itaim,fazenda-itaim,-46.37833,-23.50772
+b0206,Fazenda Morumbi,fazenda-morumbi,-46.71709,-23.61441
+b0207,Ferreira,ferreira,-46.74394,-23.59726
+b0208,Flor da Cantareira,flor-da-cantareira,-46.58255,-23.41833
+b0209,Freguesia do Ó,freguesia-do-o,-46.69783,-23.50507
+b0210,Furnas,furnas,-46.58705,-23.44193
+b0211,Gleba do Pêssego,gleba-do-pessego,-46.44969,-23.58559
+b0212,Granja Julieta,granja-julieta,-46.70208,-23.64026
+b0213,Granja Nossa Senhora Aparecida,granja-nossa-senhora-aparecida,-46.71296,-23.75861
+b0214,Guacuri,guacuri,-46.63410,-23.69885
+b0215,Guaianazes,guaianazes,-46.41475,-23.56851
+b0216,Guaiaúna,guaiauna,-46.55047,-23.53253
+b0217,Guapira,guapira,-46.58347,-23.45794
+b0218,Guarapiranga,guarapiranga,-46.72861,-23.68842
+b0219,Higienópolis,higienopolis,-46.65848,-23.54442
+b0220,Horto,horto,-46.40040,-23.58850
+b0221,Horto Florestal,horto-florestal,-46.63301,-23.44624
+b0222,Ibirapuera,ibirapuera,-46.65959,-23.58766
+b0223,Imirim,imirim,-46.64607,-23.49245
+b0224,Indianópolis,indianopolis,-46.66276,-23.61208
+b0225,Instituto de Previdência,instituto-de-previdencia,-46.72113,-23.57842
+b0226,Interlagos,interlagos,-46.71202,-23.70558
+b0227,Ipiranga,ipiranga,-46.60383,-23.59100
+b0228,Itaberaba,itaberaba,-46.68997,-23.48654
+b0229,Itaim Bibi,itaim-bibi,-46.67485,-23.58302
+b0230,Itaim Paulista,itaim-paulista,-46.39519,-23.50073
+b0231,Itaquera,itaquera,-46.44918,-23.53886
+b0232,Jabaquara,jabaquara,-46.64785,-23.63493
+b0233,Jaçanã,jacana,-46.58526,-23.46429
+b0234,Jaguaré,jaguare,-46.74883,-23.54136
+b0235,Jaraguá,jaragua,-46.74297,-23.45717
+b0236,Jardim Adelaide,jardim-adelaide,-46.46293,-23.53514
+b0237,Jardim Adelfiore,jardim-adelfiore,-46.73167,-23.41225
+b0238,Jardim Adélia,jardim-adelia,-46.68219,-23.47885
+b0239,Jardim Adhemar de Barros,jardim-adhemar-de-barros,-46.77687,-23.58488
+b0240,Jardim Adutora,jardim-adutora,-46.50384,-23.61553
+b0241,Jardim Aeroporto,jardim-aeroporto,-46.66434,-23.63298
+b0242,Jardim Aida,jardim-aida,-46.66782,-23.49031
+b0243,Jardim Aimoré,jardim-aimore,-46.40082,-23.49539
+b0244,Jardim Aladim,jardim-aladim,-46.73240,-23.80655
+b0245,Jardim Alfredo,jardim-alfredo,-46.73520,-23.67822
+b0246,Jardim Almanara,jardim-almanara,-46.67567,-23.47257
+b0247,Jardim Almeida,jardim-almeida,-46.73007,-23.80136
+b0248,Jardim Almeida Prado,jardim-almeida-prado,-46.68904,-23.77576
+b0249,Jardim Alpino,jardim-alpino,-46.71017,-23.74516
+b0250,Jardim Alto Alegre (São Rafael),jardim-alto-alegre-sao-rafael,-46.43027,-23.61832
+b0251,Jardim Alto Alegre (Zona Leste),jardim-alto-alegre-zona-leste,-46.52259,-23.58593
+b0252,Jardim Alto Paulistano,jardim-alto-paulistano,-46.44373,-23.61589
+b0253,Jardim Alto Pedroso,jardim-alto-pedroso,-46.44767,-23.49689
+b0254,Jardim Alvina,jardim-alvina,-46.72413,-23.43555
+b0255,Jardim Alviverde,jardim-alviverde,-46.76252,-23.76303
+b0256,Jardim Alvorada (Zona Norte),jardim-alvorada-zona-norte,-46.67961,-23.47424
+b0257,Jardim Alvorada (Zona Oeste),jardim-alvorada-zona-oeste,-46.75653,-23.59526
+b0258,Jardim Alvorada (Zona Sul),jardim-alvorada-zona-sul,-46.70948,-23.76845
+b0259,Jardim Alzira,jardim-alzira,-46.67110,-23.66159
+b0260,Jardim Amália,jardim-amalia,-46.78556,-23.66345
+b0261,Jardim Amaralina,jardim-amaralina,-46.79970,-23.60432
+b0262,Jardim América,jardim-america,-46.67186,-23.56932
+b0263,Jardim América da Penha,jardim-america-da-penha,-46.55387,-23.51896
+b0264,Jardim Ampliação,jardim-ampliacao,-46.72829,-23.62810
+b0265,Jardim Ana Lúcia,jardim-ana-lucia,-46.69030,-23.71646
+b0266,Jardim Ana Maria,jardim-ana-maria,-46.75962,-23.62567
+b0267,Jardim Ana Rosa,jardim-ana-rosa,-46.53335,-23.59548
+b0268,Jardim Anália Franco,jardim-analia-franco,-46.56040,-23.55746
+b0269,Jardim Andaraí,jardim-andarai,-46.58349,-23.52509
+b0270,Jardim Ângela (Zona Leste),jardim-angela-zona-leste,-46.51779,-23.60616
+b0271,Jardim Ângela (Zona Sul),jardim-angela-zona-sul,-46.75342,-23.68931
+b0272,Jardim Angelina,jardim-angelina,-46.70531,-23.73582
+b0273,Jardim Anhangüera,jardim-anhanguera,-46.79101,-23.44045
+b0274,Jardim Antártica,jardim-antartica,-46.65737,-23.45592
+b0275,Jardim Aparecida,jardim-aparecida,-46.66785,-23.69218
+b0276,Jardim Apuana,jardim-apuana,-46.58840,-23.45372
+b0277,Jardim Apurá,jardim-apura,-46.65847,-23.71705
+b0278,Jardim Aracati,jardim-aracati,-46.77283,-23.72121
+b0279,Jardim Arantes,jardim-arantes,-46.41872,-23.62591
+b0280,Jardim Arco-Iris,jardim-arco-iris,-46.70167,-23.76571
+b0281,Jardim Aricanduva,jardim-aricanduva,-46.50609,-23.56796
+b0282,Jardim Aristocrata,jardim-aristocrata,-46.67279,-23.75625
+b0283,Jardim Arize,jardim-arize,-46.50997,-23.56039
+b0284,Jardim Arizona,jardim-arizona,-46.52010,-23.51079
+b0285,Jardim Arpoador,jardim-arpoador,-46.79201,-23.59298
+b0286,Jardim Artur Alvim,jardim-artur-alvim,-46.48561,-23.52613
+b0287,Jardim Ataliba Leonel,jardim-ataliba-leonel,-46.58621,-23.44641
+b0288,Jardim Atlântico,jardim-atlantico,-46.76090,-23.65224
+b0289,Jardim Augusta,jardim-augusta,-46.39523,-23.53271
+b0290,Jardim Augusto,jardim-augusto,-46.44772,-23.59751
+b0291,Jardim Áurea,jardim-aurea,-46.41754,-23.56423
+b0292,Jardim Aurélia,jardim-aurelia,-46.62318,-23.59588
+b0293,Jardim Aurélio,jardim-aurelio,-46.78109,-23.65930
+b0294,Jardim Aurora (Zona Leste),jardim-aurora-zona-leste,-46.42142,-23.53663
+b0295,Jardim Avelino,jardim-avelino,-46.56697,-23.58868
+b0296,Jardim Avenida,jardim-avenida,-46.76772,-23.65733
+b0297,Jardim Azano I,jardim-azano-i,-46.69271,-23.77658
+b0298,Jardim Azano II,jardim-azano-ii,-46.69398,-23.77492
+b0299,Jardim Bandeirante (São Rafael),jardim-bandeirante-sao-rafael,-46.43610,-23.60169
+b0300,Jardim Bandeirantes,jardim-bandeirantes,-46.66516,-23.70995
+b0301,Jardim Bandeirantes (Zona Norte),jardim-bandeirantes-zona-norte,-46.73356,-23.46090
+b0302,Jardim Bartira,jardim-bartira,-46.40337,-23.51271
+b0303,Jardim Batalha,jardim-batalha,-46.77164,-23.58773
+b0304,Jardim Beatriz,jardim-beatriz,-46.70431,-23.73899
+b0305,Jardim Beatriz (Zona Leste),jardim-beatriz-zona-leste,-46.43064,-23.52169
+b0306,Jardim Bela Vista (Zona Norte),jardim-bela-vista-zona-norte,-46.70629,-23.49241
+b0307,Jardim Bela Vista (Zona Sul),jardim-bela-vista-zona-sul,-46.70815,-23.72428
+b0308,Jardim Belaura,jardim-belaura,-46.75075,-23.51782
+b0309,Jardim Belcito,jardim-belcito,-46.68407,-23.76470
+b0310,Jardim Belém,jardim-belem,-46.47780,-23.49013
+b0311,Jardim Bélgica,jardim-belgica,-46.70103,-23.66364
+b0312,Jardim Benfica,jardim-benfica,-46.39881,-23.51138
+b0313,Jardim Bichinhos,jardim-bichinhos,-46.68485,-23.72491
+b0314,Jardim Boa Esperança,jardim-boa-esperanca,-46.77134,-23.67369
+b0315,Jardim Boa Vista (Zona Oeste),jardim-boa-vista-zona-oeste,-46.79002,-23.58219
+b0316,Jardim Boa Vista (Zona Sul),jardim-boa-vista-zona-sul,-46.75236,-23.67189
+b0317,Jardim Bom Clima,jardim-bom-clima,-46.63702,-23.66779
+b0318,Jardim Bom Pastor,jardim-bom-pastor,-46.77448,-23.67315
+b0319,Jardim Bom Refúgio,jardim-bom-refugio,-46.77411,-23.63179
+b0320,Jardim Bonfiglioli,jardim-bonfiglioli,-46.73913,-23.58138
+b0321,Jardim Bonito,jardim-bonito,-46.70816,-23.72790
+b0322,Jardim Borba Gato,jardim-borba-gato,-46.62840,-23.80736
+b0323,Jardim Botucatu,jardim-botucatu,-46.60960,-23.63805
+b0324,Jardim Brasil Novo,jardim-brasil-novo,-46.58796,-23.42768
+b0325,Jardim Brasil (Zona Norte),jardim-brasil-zona-norte,-46.57673,-23.48091
+b0326,Jardim Brasil (Zona Sul),jardim-brasil-zona-sul,-46.66677,-23.63768
+b0327,Jardim Brasília,jardim-brasilia,-46.74301,-23.65378
+b0328,Jardim Brasília (Zona Leste),jardim-brasilia-zona-leste,-46.49325,-23.55814
+b0329,Jardim Brasília (Zona Norte),jardim-brasilia-zona-norte,-46.70381,-23.44483
+b0330,Jardim Britânia,jardim-britania,-46.78732,-23.43396
+b0331,Jardim Bronzato,jardim-bronzato,-46.74507,-23.64047
+b0332,Jardim Buriti,jardim-buriti,-46.47843,-23.62444
+b0333,Jardim Caboré,jardim-cabore,-46.74341,-23.62105
+b0334,Jardim Cabuçu,jardim-cabucu,-46.56422,-23.47122
+b0335,Jardim Cachoeira,jardim-cachoeira,-46.67474,-23.48293
+b0336,Jardim Caguassu,jardim-caguassu,-46.51151,-23.58093
+b0337,Jardim Camargo Novo,jardim-camargo-novo,-46.38394,-23.50176
+b0338,Jardim Cambara,jardim-cambara,-46.77930,-23.58951
+b0339,Jardim Campinas,jardim-campinas,-46.70500,-23.77232
+b0340,Jardim Campo dos Ferreiros,jardim-campo-dos-ferreiros,-46.77830,-23.65864
+b0341,Jardim Campo Grande,jardim-campo-grande,-46.69014,-23.68016
+b0342,Jardim Campo Limpo,jardim-campo-limpo,-46.77014,-23.62881
+b0343,Jardim Campo Limpo (Zona Norte),jardim-campo-limpo-zona-norte,-46.57430,-23.43606
+b0344,Jardim Campos,jardim-campos,-46.40542,-23.50937
+b0345,Jardim Capão Redondo,jardim-capao-redondo,-46.78274,-23.67786
+b0346,Jardim Capela,jardim-capela,-46.78905,-23.73124
+b0347,Jardim Capelinha,jardim-capelinha,-46.75422,-23.65486
+b0348,Jardim Caravelas,jardim-caravelas,-46.71595,-23.63771
+b0349,Jardim Carlu,jardim-carlu,-46.63481,-23.46553
+b0350,Jardim Carolina,jardim-carolina,-46.40620,-23.51431
+b0351,Jardim Carombé,jardim-carombe,-46.70122,-23.45517
+b0352,Jardim Casa Grande,jardim-casa-grande,-46.71326,-23.79816
+b0353,Jardim Casa Pintada,jardim-casa-pintada,-46.44777,-23.50983
+b0354,Jardim Casablanca,jardim-casablanca,-46.74473,-23.65024
+b0355,Jardim Castelo,jardim-castelo,-46.51024,-23.50373
+b0356,Jardim Castro Alves,jardim-castro-alves,-46.68142,-23.74466
+b0357,Jardim Catanduva,jardim-catanduva,-46.76123,-23.63457
+b0358,Jardim Catarina,jardim-catarina,-46.51418,-23.58451
+b0359,Jardim Cecy,jardim-cecy,-46.67139,-23.46302
+b0360,Jardim Celeste,jardim-celeste,-46.75294,-23.59930
+b0361,Jardim Célia,jardim-celia,-46.38028,-23.48005
+b0362,Jardim Célia (Zona Sul),jardim-celia-zona-sul,-46.77306,-23.88281
+b0363,Jardim Centenário,jardim-centenario,-46.66851,-23.47123
+b0364,Jardim Chácaras Oriente,jardim-chacaras-oriente,-46.77471,-23.85043
+b0365,Jardim Cibele,jardim-cibele,-46.43804,-23.57480
+b0366,Jardim Cidade Pirituba,jardim-cidade-pirituba,-46.72682,-23.48014
+b0367,Jardim Cidália,jardim-cidalia,-46.66789,-23.66044
+b0368,Jardim Cinco de Julho,jardim-cinco-de-julho,-46.48226,-23.59305
+b0369,Jardim Clara Regina,jardim-clara-regina,-46.52226,-23.59778
+b0370,Jardim Clarice,jardim-clarice,-46.76908,-23.67985
+b0371,Jardim Cláudia,jardim-claudia,-46.76928,-23.58456
+b0372,Jardim Cleide,jardim-cleide,-46.45774,-23.53820
+b0373,Jardim Clímax,jardim-climax,-46.60610,-23.64036
+b0374,Jardim Cliper,jardim-cliper,-46.70370,-23.72051
+b0375,Jardim Coimbra,jardim-coimbra,-46.47580,-23.53185
+b0376,Jardim Colibri,jardim-colibri,-46.68702,-23.76187
+b0377,Jardim Colombo,jardim-colombo,-46.72934,-23.60313
+b0378,Jardim Colonial,jardim-colonial,-46.46707,-23.59198
+b0379,Jardim Colorado,jardim-colorado,-46.53076,-23.58524
+b0380,Jardim Comercial,jardim-comercial,-46.78451,-23.67459
+b0381,Jardim Concórdia,jardim-concordia,-46.53683,-23.52830
+b0382,Jardim Consórcio,jardim-consorcio,-46.67449,-23.67184
+b0383,Jardim Copacabana,jardim-copacabana,-46.77208,-23.69287
+b0384,Jardim Cordeiro,jardim-cordeiro,-46.67992,-23.63829
+b0385,Jardim Corisco,jardim-corisco,-46.58900,-23.43089
+b0386,Jardim Cotching,jardim-cotching,-46.53059,-23.57314
+b0387,Jardim Cotiana,jardim-cotiana,-46.52168,-23.60376
+b0388,Jardim Cotinha,jardim-cotinha,-46.47959,-23.50923
+b0389,Jardim Cris,jardim-cris,-46.75380,-23.67280
+b0390,Jardim Cristal,jardim-cristal,-46.69824,-23.69478
+b0391,Jardim Cristália,jardim-cristalia,-46.72922,-23.64728
+b0392,Jardim Cristina,jardim-cristina,-46.58616,-23.44424
+b0393,Jardim Cruz do Corisco,jardim-cruz-do-corisco,-46.59415,-23.43421
+b0394,Jardim Cruzeiro,jardim-cruzeiro,-46.70812,-23.71632
+b0395,Jardim D'Abril,jardim-d-abril,-46.77841,-23.57517
+b0396,Jardim da Cachoeira,jardim-da-cachoeira,-46.57914,-23.43540
+b0397,Jardim da Campina,jardim-da-campina,-46.68436,-23.66747
+b0398,Jardim da Conquista (Zona Leste),jardim-da-conquista-zona-leste,-46.44552,-23.60738
+b0399,Jardim da Conquista (Zona Oeste),jardim-da-conquista-zona-oeste,-46.74635,-23.41534
+b0400,Jardim da Glória,jardim-da-gloria,-46.61936,-23.58149
+b0401,Jardim da Laranjeira (Zona Leste),jardim-da-laranjeira-zona-leste,-46.43240,-23.60478
+b0402,Jardim da Pedreira,jardim-da-pedreira,-46.66871,-23.70033
+b0403,Jardim da Saúde,jardim-da-saude,-46.61538,-23.61673
+b0404,Jardim Dalmo,jardim-dalmo,-46.39923,-23.50760
+b0405,Jardim Damasceno,jardim-damasceno,-46.69255,-23.43725
+b0406,Jardim Danfer,jardim-danfer,-46.50593,-23.50106
+b0407,Jardim Danubio Azul,jardim-danubio-azul,-46.44242,-23.52232
+b0408,Jardim das Acácias,jardim-das-acacias,-46.68988,-23.62458
+b0409,Jardim das Bandeiras,jardim-das-bandeiras,-46.68557,-23.55162
+b0410,Jardim das Camélias,jardim-das-camelias,-46.46088,-23.51167
+b0411,Jardim das Camélias (Zona Sul),jardim-das-camelias-zona-sul,-46.71509,-23.72845
+b0412,Jardim das Carmelitas,jardim-das-carmelitas,-46.48197,-23.56873
+b0413,Jardim das Esmeraldas,jardim-das-esmeraldas,-46.76937,-23.59761
+b0414,Jardim das Flores,jardim-das-flores,-46.73871,-23.67372
+b0415,Jardim das Fontes,jardim-das-fontes,-46.75450,-23.86409
+b0416,Jardim das Graças,jardim-das-gracas,-46.68626,-23.50770
+b0417,Jardim das Imbuias,jardim-das-imbuias,-46.70879,-23.73213
+b0418,Jardim das Laranjeiras,jardim-das-laranjeiras,-46.66699,-23.50979
+b0419,Jardim das Laranjeiras (Zona Sul),jardim-das-laranjeiras-zona-sul,-46.62937,-23.70480
+b0420,Jardim das Oliveiras,jardim-das-oliveiras,-46.37916,-23.49155
+b0421,Jardim das Oliveiras (Zona Sul),jardim-das-oliveiras-zona-sul,-46.68839,-23.86087
+b0422,Jardim das Palmas,jardim-das-palmas,-46.74710,-23.61863
+b0423,Jardim das Palmeiras,jardim-das-palmeiras,-46.77901,-23.67738
+b0424,Jardim das Palmeiras (Zona Sul),jardim-das-palmeiras-zona-sul,-46.76062,-23.74910
+b0425,Jardim das Pedras,jardim-das-pedras,-46.59373,-23.41490
+b0426,Jardim das Pedras(Zona Sul),jardim-das-pedras-zona-sul,-46.68609,-23.77937
+b0427,Jardim das Praias,jardim-das-praias,-46.71293,-23.72351
+b0428,Jardim das Rosas (Iguatemi),jardim-das-rosas-iguatemi,-46.43939,-23.60384
+b0429,Jardim das Rosas (Zona Leste),jardim-das-rosas-zona-leste,-46.51060,-23.58632
+b0430,Jardim das Rosas (Zona Norte),jardim-das-rosas-zona-norte,-46.59249,-23.45571
+b0431,Jardim das Rosas (Zona Sul),jardim-das-rosas-zona-sul,-46.79006,-23.65851
+b0432,Jardim das Vertentes,jardim-das-vertentes,-46.74312,-23.59070
+b0433,Jardim Daysy,jardim-daysy,-46.60665,-23.44598
+b0434,Jardim de Lorenzo,jardim-de-lorenzo,-46.53674,-23.50662
+b0435,Jardim Denise,jardim-denise,-46.62567,-23.44899
+b0436,Jardim Dinar,jardim-dinar,-46.73773,-23.65792
+b0437,Jardim Dinorah,jardim-dinorah,-46.75250,-23.56755
+b0438,Jardim Dionisio,jardim-dionisio,-46.76712,-23.68341
+b0439,Jardim do Alto,jardim-do-alto,-46.69766,-23.72346
+b0440,Jardim do Campo,jardim-do-campo,-46.41303,-23.53675
+b0441,Jardim do Carmo,jardim-do-carmo,-46.68079,-23.66498
+b0442,Jardim do Centro,jardim-do-centro,-46.74641,-23.83478
+b0443,Jardim do Colégio,jardim-do-colegio,-46.77902,-23.67435
+b0444,Jardim do Colégio (Zona Norte),jardim-do-colegio-zona-norte,-46.63718,-23.48617
+b0445,Jardim do Divino,jardim-do-divino,-46.39655,-23.55952
+b0446,Jardim do Lago,jardim-do-lago,-46.78323,-23.58285
+b0447,Jardim do Russo,jardim-do-russo,-46.75994,-23.40844
+b0448,Jardim do Tiro,jardim-do-tiro,-46.68659,-23.47426
+b0449,Jardim Dom Bosco,jardim-dom-bosco,-46.71994,-23.65068
+b0450,Jardim Dom Fernando,jardim-dom-fernando,-46.41348,-23.49387
+b0451,Jardim Dom José,jardim-dom-jose,-46.79753,-23.68242
+b0452,Jardim Domitila,jardim-domitila,-46.66394,-23.68919
+b0453,Jardim Dona Deolinda,jardim-dona-deolinda,-46.42780,-23.52053
+b0454,Jardim Dona Sinhá,jardim-dona-sinha,-46.50821,-23.59901
+b0455,Jardim Donária,jardim-donaria,-46.73222,-23.43143
+b0456,Jardim dos Álamos,jardim-dos-alamos,-46.73895,-23.81282
+b0457,Jardim dos Bichinhos,jardim-dos-bichinhos,-46.68347,-23.72548
+b0458,Jardim dos Cataldis,jardim-dos-cataldis,-46.75771,-23.57120
+b0459,Jardim dos Estados,jardim-dos-estados,-46.68611,-23.64101
+b0460,Jardim dos Eucaliptos,jardim-dos-eucaliptos,-46.79330,-23.91149
+b0461,Jardim dos Francos,jardim-dos-francos,-46.67642,-23.45405
+b0462,Jardim dos Ipês,jardim-dos-ipes,-46.41451,-23.50201
+b0463,Jardim dos Lagos,jardim-dos-lagos,-46.71188,-23.67943
+b0464,Jardim dos Manacás,jardim-dos-manacas,-46.70104,-23.79751
+b0465,Jardim dos Prados,jardim-dos-prados,-46.68139,-23.67432
+b0466,Jardim Dracena,jardim-dracena,-46.76197,-23.59327
+b0467,Jardim Duprat,jardim-duprat,-46.75131,-23.65940
+b0468,Jardim Edda,jardim-edda,-46.70060,-23.74262
+b0469,Jardim Edi,jardim-edi,-46.66631,-23.72813
+b0470,Jardim Edilene,jardim-edilene,-46.68465,-23.71796
+b0471,Jardim Edith,jardim-edith,-46.68178,-23.72003
+b0472,Jardim Egle,jardim-egle,-46.49617,-23.58968
+b0473,Jardim Elba,jardim-elba,-46.51186,-23.61676
+b0474,Jardim Eledy,jardim-eledy,-46.78428,-23.65396
+b0475,Jardim Eliana,jardim-eliana,-46.66818,-23.75289
+b0476,Jardim Eliane,jardim-eliane,-46.50476,-23.55597
+b0477,Jardim Elisa Maria,jardim-elisa-maria,-46.68205,-23.46009
+b0478,Jardim Elisio,jardim-elisio,-46.67994,-23.47557
+b0479,Jardim Eliza,jardim-eliza,-46.74883,-23.63642
+b0480,Jardim Elizabeth,jardim-elizabeth,-46.45982,-23.63744
+b0481,Jardim Ellus,jardim-ellus,-46.66077,-23.76763
+b0482,Jardim Elza,jardim-elza,-46.38445,-23.50754
+b0483,Jardim Ernestina,jardim-ernestina,-46.68354,-23.67033
+b0484,Jardim Esmeralda,jardim-esmeralda,-46.75558,-23.57944
+b0485,Jardim Esmeralda (Zona Sul),jardim-esmeralda-zona-sul,-46.70372,-23.72391
+b0486,Jardim Ester,jardim-ester,-46.75969,-23.58387
+b0487,Jardim Ester Yolanda,jardim-ester-yolanda,-46.76020,-23.57872
+b0488,Jardim Estrela D'alva,jardim-estrela-d-alva,-46.73903,-23.79029
+b0489,Jardim Etelvina,jardim-etelvina,-46.42118,-23.53004
+b0490,Jardim Europa,jardim-europa,-46.69220,-23.57950
+b0491,Jardim Eva,jardim-eva,-46.39957,-23.51892
+b0492,Jardim Everest,jardim-everest,-46.70054,-23.58004
+b0493,Jardim Fanganiello,jardim-fanganiello,-46.39267,-23.54691
+b0494,Jardim Faria Lima,jardim-faria-lima,-46.76766,-23.63234
+b0495,Jardim Felicidade (Zona Norte),jardim-felicidade-zona-norte,-46.57812,-23.44479
+b0496,Jardim Felicidade (Zona Oeste),jardim-felicidade-zona-oeste,-46.72322,-23.49391
+b0497,Jardim Fernandes,jardim-fernandes,-46.49956,-23.55247
+b0498,Jardim Figueira Grande,jardim-figueira-grande,-46.74707,-23.67799
+b0499,Jardim Filhos da Terra,jardim-filhos-da-terra,-46.58448,-23.45252
+b0500,Jardim Flor de Maio,jardim-flor-de-maio,-46.57065,-23.42414
+b0501,Jardim Floresta,jardim-floresta,-46.71790,-23.74543
+b0502,Jardim Flórida Paulista,jardim-florida-paulista,-46.75260,-23.69550
+b0503,Jardim Fluminense,jardim-fluminense,-46.41085,-23.49444
+b0504,Jardim Fontalis,jardim-fontalis,-46.57687,-23.43842
+b0505,Jardim Fonte do Morumbi,jardim-fonte-do-morumbi,-46.71974,-23.62960
+b0506,Jardim Franca,jardim-franca,-46.61582,-23.47690
+b0507,Jardim Francisco Mendes,jardim-francisco-mendes,-46.58973,-23.43966
+b0508,Jardim Fraternidade,jardim-fraternidade,-46.77389,-23.68032
+b0509,Jardim Fujihara,jardim-fujihara,-46.76877,-23.69760
+b0510,Jardim Galli,jardim-galli,-46.52639,-23.58418
+b0511,Jardim Germânia,jardim-germania,-46.76015,-23.65726
+b0512,Jardim Gianetti,jardim-gianetti,-46.42827,-23.52227
+b0513,Jardim Gilberto,jardim-gilberto,-46.74619,-23.57801
+b0514,Jardim Gilda Maria,jardim-gilda-maria,-46.78069,-23.57973
+b0515,Jardim Gonzaga,jardim-gonzaga,-46.50364,-23.50683
+b0516,Jardim Grimaldi,jardim-grimaldi,-46.51527,-23.59742
+b0517,Jardim Guacuri,jardim-guacuri,-46.63179,-23.70282
+b0518,Jardim Guaianazes,jardim-guaianazes,-46.41661,-23.53863
+b0519,Jardim Guairaca,jardim-guairaca,-46.54035,-23.60222
+b0520,Jardim Guanabara,jardim-guanabara,-46.71486,-23.76460
+b0521,Jardim Guanca,jardim-guanca,-46.56588,-23.49269
+b0522,Jardim Guanhembu,jardim-guanhembu,-46.67138,-23.72384
+b0523,Jardim Guapira,jardim-guapira,-46.58931,-23.46100
+b0524,Jardim Guarani,jardim-guarani,-46.69122,-23.45979
+b0525,Jardim Guarapiranga,jardim-guarapiranga,-46.71954,-23.67964
+b0526,Jardim Guarau,jardim-guarau,-46.76566,-23.59415
+b0527,Jardim Guarujá,jardim-guaruja,-46.79301,-23.69756
+b0528,Jardim Guedala,jardim-guedala,-46.70681,-23.58585
+b0529,Jardim Guiomar,jardim-guiomar,-46.52348,-23.59792
+b0530,Jardim Gustavo,jardim-gustavo,-46.75212,-23.67875
+b0531,Jardim Hadad,jardim-hadad,-46.58125,-23.57749
+b0532,Jardim Haia do Carrão,jardim-haia-do-carrao,-46.52083,-23.57355
+b0533,Jardim Hebrom,jardim-hebrom,-46.57931,-23.44782
+b0534,Jardim Helena,jardim-helena,-46.42103,-23.47770
+b0535,Jardim Helga,jardim-helga,-46.77196,-23.64174
+b0536,Jardim Helian,jardim-helian,-46.46637,-23.58186
+b0537,Jardim Heloisa,jardim-heloisa,-46.41684,-23.50744
+b0538,Jardim Hercilia,jardim-hercilia,-46.50561,-23.54244
+b0539,Jardim Herculano,jardim-herculano,-46.75821,-23.69299
+b0540,Jardim Herplin,jardim-herplin,-46.71622,-23.79101
+b0541,Jardim Hípico,jardim-hipico,-46.70613,-23.64464
+b0542,Jardim Horizonte Azul,jardim-horizonte-azul,-46.78316,-23.74670
+b0543,Jardim Humaitá,jardim-humaita,-46.74523,-23.52378
+b0544,Jardim Iae,jardim-iae,-46.78495,-23.66801
+b0545,Jardim Iara,jardim-iara,-46.53288,-23.57612
+b0546,Jardim Ibirapuera,jardim-ibirapuera,-46.73054,-23.66054
+b0547,Jardim Ibiratiba,jardim-ibiratiba,-46.61962,-23.44562
+b0548,Jardim Ibitirama,jardim-ibitirama,-46.58015,-23.59813
+b0549,Jardim Icaraí,jardim-icarai,-46.70336,-23.74971
+b0550,Jardim Ida Guedes,jardim-ida-guedes,-46.39019,-23.50246
+b0551,Jardim Ideal,jardim-ideal,-46.67050,-23.75737
+b0552,Jardim Iguatemi,jardim-iguatemi,-46.44270,-23.60030
+b0553,Jardim Imbé,jardim-imbe,-46.76493,-23.67815
+b0554,Jardim Imperador (Zona Leste),jardim-imperador-zona-leste,-46.50273,-23.58786
+b0555,Jardim Imperador (Zona Sul),jardim-imperador-zona-sul,-46.61051,-23.64357
+b0556,Jardim Imperial,jardim-imperial,-46.77483,-23.57822
+b0557,Jardim Império,jardim-imperio,-46.68717,-23.71393
+b0558,Jardim Indaiá,jardim-indaia,-46.39691,-23.51619
+b0559,Jardim Independência,jardim-independencia,-46.55891,-23.58635
+b0560,Jardim Ingá,jardim-inga,-46.74439,-23.63164
+b0561,Jardim Internacional,jardim-internacional,-46.72067,-23.64763
+b0562,Jardim Ipanema (Cidade Líder),jardim-ipanema-cidade-lider,-46.49982,-23.55946
+b0563,Jardim Ipanema (São Miguel),jardim-ipanema-sao-miguel,-46.43598,-23.51282
+b0564,Jardim Ipanema (Zona Oeste),jardim-ipanema-zona-oeste,-46.75363,-23.44266
+b0565,Jardim Ipanema (Zona Sul),jardim-ipanema-zona-sul,-46.71084,-23.68855
+b0566,Jardim Ipê,jardim-ipe,-46.77122,-23.65427
+b0567,Jardim Iporã,jardim-ipora,-46.70942,-23.78554
+b0568,Jardim Iporanga,jardim-iporanga,-46.70510,-23.72602
+b0569,Jardim Iracema,jardim-iracema,-46.75071,-23.65202
+b0570,Jardim Irapiranga,jardim-irapiranga,-46.79197,-23.66296
+b0571,Jardim Irene,jardim-irene,-46.41692,-23.53168
+b0572,Jardim Íris,jardim-iris,-46.71875,-23.50278
+b0573,Jardim Itacolomi,jardim-itacolomi,-46.65735,-23.66354
+b0574,Jardim Itajai,jardim-itajai,-46.69016,-23.76214
+b0575,Jardim Itália,jardim-italia,-46.57871,-23.57007
+b0576,Jardim Itaoca,jardim-itaoca,-46.76997,-23.66164
+b0577,Jardim Itapema,jardim-itapema,-46.50294,-23.56024
+b0578,Jardim Itapemirim,jardim-itapemirim,-46.45920,-23.53463
+b0579,Jardim Itapeva,jardim-itapeva,-46.68629,-23.66561
+b0580,Jardim Itápolis,jardim-itapolis,-46.49646,-23.59378
+b0581,Jardim Itapura,jardim-itapura,-46.65918,-23.68665
+b0582,Jardim Itatiaia,jardim-itatiaia,-46.69805,-23.74265
+b0583,Jardim Itatinga,jardim-itatinga,-46.64328,-23.44693
+b0584,Jardim Iva,jardim-iva,-46.51655,-23.58952
+b0585,Jardim Ivana,jardim-ivana,-46.75261,-23.56995
+b0586,Jardim Ivone,jardim-ivone,-46.52295,-23.61023
+b0587,Jardim Jabaquara,jardim-jabaquara,-46.66036,-23.65967
+b0588,Jardim Jaçanã,jardim-jacana,-46.58752,-23.45151
+b0589,Jardim Jamaica,jardim-jamaica,-46.75299,-23.61185
+b0590,Jardim Japão,jardim-japao,-46.57802,-23.51011
+b0591,Jardim Jaqueline,jardim-jaqueline,-46.75280,-23.59380
+b0592,Jardim Jaraguá,jardim-jaragua,-46.77535,-23.46090
+b0593,Jardim Jaraguá (Itaim Paulista),jardim-jaragua-itaim-paulista,-46.40956,-23.50548
+b0594,Jardim Jaraguá (São Domingos),jardim-jaragua-sao-domingos,-46.76572,-23.48651
+b0595,Jardim Jaú (Zona Leste),jardim-jau-zona-leste,-46.54772,-23.51296
+b0596,Jardim Jaú (Zona Sul),jardim-jau-zona-sul,-46.67508,-23.76353
+b0597,Jardim Joamar,jardim-joamar,-46.58954,-23.44861
+b0598,Jardim Joana D'Arc,jardim-joana-d-arc,-46.58116,-23.44102
+b0599,Jardim João XXIII,jardim-joao-xxiii,-46.79177,-23.59928
+b0600,Jardim Jordão,jardim-jordao,-46.43405,-23.59234
+b0601,Jardim Jua,jardim-jua,-46.69204,-23.66655
+b0602,Jardim Julieta,jardim-julieta,-46.56231,-23.48986
+b0603,Jardim Jurema,jardim-jurema,-46.50565,-23.58067
+b0604,Jardim Jussara,jardim-jussara,-46.74815,-23.60208
+b0605,Jardim Kagohara,jardim-kagohara,-46.76131,-23.68984
+b0606,Jardim Keralux,jardim-keralux,-46.49473,-23.47946
+b0607,Jardim Kika,jardim-kika,-46.68663,-23.73654
+b0608,Jardim Kioto,jardim-kioto,-46.72433,-23.73767
+b0609,Jardim Labitary,jardim-labitary,-46.58458,-23.41888
+b0610,Jardim Lajeado,jardim-lajeado,-46.43887,-23.51305
+b0611,Jardim Lallo,jardim-lallo,-46.68310,-23.70932
+b0612,Jardim Laone,jardim-laone,-46.47800,-23.51332
+b0613,Jardim Lapena,jardim-lapena,-46.44566,-23.48636
+b0614,Jardim Laura,jardim-laura,-46.38490,-23.51838
+b0615,Jardim Leila,jardim-leila,-46.74600,-23.69058
+b0616,Jardim Leme,jardim-leme,-46.78968,-23.64606
+b0617,Jardim Leni,jardim-leni,-46.73179,-23.66284
+b0618,Jardim Leonardo,jardim-leonardo,-46.73648,-23.66357
+b0619,Jardim Leônidas Moreira,jardim-leonidas-moreira,-46.77749,-23.64250
+b0620,Jardim Leonor,jardim-leonor,-46.71577,-23.59932
+b0621,Jardim Leonor Mendes de Barros,jardim-leonor-mendes-de-barros,-46.60736,-23.46342
+b0622,Jardim Letícia,jardim-leticia,-46.74470,-23.66705
+b0623,Jardim Líbano,jardim-libano,-46.73285,-23.48555
+b0624,Jardim Lider,jardim-lider,-46.71856,-23.45053
+b0625,Jardim Liderança,jardim-lideranca,-46.45103,-23.53075
+b0626,Jardim Lídia,jardim-lidia,-46.76453,-23.66811
+b0627,Jardim Lilah,jardim-lilah,-46.78022,-23.67154
+b0628,Jardim Limoeiro,jardim-limoeiro,-46.41179,-23.62995
+b0629,Jardim Lisboa,jardim-lisboa,-46.49701,-23.51910
+b0630,Jardim Londrina,jardim-londrina,-46.74301,-23.60510
+b0631,Jardim Los Angeles,jardim-los-angeles,-46.67711,-23.65098
+b0632,Jardim Lourdes,jardim-lourdes,-46.39327,-23.52678
+b0633,Jardim Lourdes (Zona Sul),jardim-lourdes-zona-sul,-46.63626,-23.66474
+b0634,Jardim Luanda,jardim-luanda,-46.67946,-23.66594
+b0635,Jardim Lucélia,jardim-lucelia,-46.67525,-23.75844
+b0636,Jardim Lúcia,jardim-lucia,-46.76654,-23.58718
+b0637,Jardim Luciana,jardim-luciana,-46.39432,-23.51664
+b0638,Jardim Lucinda,jardim-lucinda,-46.44271,-23.51616
+b0639,Jardim Lúcio de Castro,jardim-lucio-de-castro,-46.76672,-23.59673
+b0640,Jardim Luísa,jardim-luisa,-46.76757,-23.59315
+b0641,Jardim Luso,jardim-luso,-46.63781,-23.69074
+b0642,Jardim Luzitânia,jardim-luzitania,-46.65667,-23.59221
+b0643,Jardim Mabel,jardim-mabel,-46.38091,-23.50751
+b0644,Jardim Macedônia,jardim-macedonia,-46.78993,-23.65351
+b0645,Jardim Machado,jardim-machado,-46.51292,-23.58616
+b0646,Jardim Maggi,jardim-maggi,-46.72293,-23.45626
+b0647,Jardim Maia,jardim-maia,-46.41263,-23.49106
+b0648,Jardim Mália I,jardim-malia-i,-46.69723,-23.72003
+b0649,Jardim Mália II,jardim-malia-ii,-46.69009,-23.72297
+b0650,Jardim Mangalot,jardim-mangalot,-46.74769,-23.49050
+b0651,Jardim Mar Lune,jardim-mar-lune,-46.66040,-23.80576
+b0652,Jardim Marabá,jardim-maraba,-46.45799,-23.56154
+b0653,Jardim Marabá(Zona Sul),jardim-maraba-zona-sul,-46.69670,-23.68674
+b0654,Jardim Maracá,jardim-maraca,-46.76930,-23.67156
+b0655,Jardim Maracanã,jardim-maracana,-46.68319,-23.47671
+b0656,Jardim Marajoara,jardim-marajoara,-46.68395,-23.65532
+b0657,Jardim Marcel,jardim-marcel,-46.68864,-23.70650
+b0658,Jardim Marcelo,jardim-marcelo,-46.77545,-23.65693
+b0659,Jardim Marco Paulo,jardim-marco-paulo,-46.74474,-23.68977
+b0660,Jardim Margarida,jardim-margarida,-46.38686,-23.48315
+b0661,Jardim Maria Amália,jardim-maria-amalia,-46.71405,-23.77296
+b0662,Jardim Maria Augusta,jardim-maria-augusta,-46.77300,-23.58705
+b0663,Jardim Maria Duarte,jardim-maria-duarte,-46.74917,-23.62126
+b0664,Jardim Maria Emília,jardim-maria-emilia,-46.77602,-23.68021
+b0665,Jardim Maria Estela,jardim-maria-estela,-46.59844,-23.63640
+b0666,Jardim Maria Lídia,jardim-maria-lidia,-46.43545,-23.59470
+b0667,Jardim Maria Lúcia,jardim-maria-lucia,-46.75690,-23.57145
+b0668,Jardim Maria Luiza,jardim-maria-luiza,-46.66642,-23.68143
+b0669,Jardim Maria Nazaré,jardim-maria-nazare,-46.60319,-23.45580
+b0670,Jardim Maria Rita,jardim-maria-rita,-46.67638,-23.71253
+b0671,Jardim Maria Sampaio,jardim-maria-sampaio,-46.78688,-23.64135
+b0672,Jardim Maria Virginia,jardim-maria-virginia,-46.76617,-23.63564
+b0673,Jardim Mariane,jardim-mariane,-46.76704,-23.68075
+b0674,Jardim Marilda,jardim-marilda,-46.67503,-23.78887
+b0675,Jardim Marília,jardim-marilia,-46.49729,-23.56455
+b0676,Jardim Mariliza,jardim-mariliza,-46.70689,-23.48178
+b0677,Jardim Marilu,jardim-marilu,-46.42653,-23.59700
+b0678,Jardim Maringá,jardim-maringa,-46.51599,-23.55205
+b0679,Jardim Marisa,jardim-marisa,-46.75870,-23.50893
+b0680,Jardim Maristela,jardim-maristela,-46.69736,-23.47686
+b0681,Jardim Marpu,jardim-marpu,-46.41698,-23.56144
+b0682,Jardim Marquesa,jardim-marquesa,-46.75543,-23.69950
+b0683,Jardim Martini,jardim-martini,-46.66704,-23.67790
+b0684,Jardim Martinica,jardim-martinica,-46.76758,-23.63047
+b0685,Jardim Martins Silva,jardim-martins-silva,-46.58344,-23.43903
+b0686,Jardim Matarazzo,jardim-matarazzo,-46.47274,-23.48331
+b0687,Jardim Mazza,jardim-mazza,-46.75187,-23.67434
+b0688,Jardim Meliunas,jardim-meliunas,-46.37179,-23.49882
+b0689,Jardim Melo,jardim-melo,-46.63507,-23.68597
+b0690,Jardim Mimar,jardim-mimar,-46.52108,-23.60789
+b0691,Jardim Miragaia,jardim-miragaia,-46.41686,-23.49533
+b0692,Jardim Mirante,jardim-mirante,-46.73287,-23.64528
+b0693,Jardim Miriam,jardim-miriam,-46.63575,-23.68004
+b0694,Jardim Mitsutani,jardim-mitsutani,-46.78330,-23.64692
+b0695,Jardim Modelo,jardim-modelo,-46.56907,-23.46697
+b0696,Jardim Mônica,jardim-monica,-46.76323,-23.67226
+b0697,Jardim Monjolo,jardim-monjolo,-46.69894,-23.49273
+b0698,Jardim Monte Alegre,jardim-monte-alegre,-46.75376,-23.48192
+b0699,Jardim Monte Alegre (Zona Norte),jardim-monte-alegre-zona-norte,-46.70244,-23.47623
+b0700,Jardim Monte Azul,jardim-monte-azul,-46.73702,-23.64533
+b0701,Jardim Monte Belo,jardim-monte-belo,-46.80209,-23.44370
+b0702,Jardim Monte Belo (Raposo Tavares),jardim-monte-belo-raposo-tavares,-46.77237,-23.58421
+b0703,Jardim Monte Kemel,jardim-monte-kemel,-46.73883,-23.60161
+b0704,Jardim Monte Verde,jardim-monte-verde,-46.64919,-23.75702
+b0705,Jardim Morada do Sol,jardim-morada-do-sol,-46.40695,-23.62102
+b0706,Jardim Morais Prado,jardim-morais-prado,-46.66325,-23.78293
+b0707,Jardim Moreno,jardim-moreno,-46.42532,-23.53293
+b0708,Jardim Morganti,jardim-morganti,-46.44281,-23.54785
+b0709,Jardim Morro Verde,jardim-morro-verde,-46.74684,-23.61217
+b0710,Jardim Morumbi,jardim-morumbi,-46.71969,-23.60879
+b0711,Jardim Mutinga,jardim-mutinga,-46.75330,-23.48547
+b0712,Jardim Myrna,jardim-myrna,-46.69751,-23.76967
+b0713,Jardim Myrna II,jardim-myrna-ii,-46.69874,-23.76588
+b0714,Jardim Nadir,jardim-nadir,-46.75928,-23.61600
+b0715,Jardim Nair,jardim-nair,-46.45483,-23.48415
+b0716,Jardim Nakamura,jardim-nakamura,-46.77295,-23.69754
+b0717,Jardim Namba,jardim-namba,-46.72154,-23.58870
+b0718,Jardim Naufal,jardim-naufal,-46.45163,-23.52043
+b0719,Jardim Nazareth,jardim-nazareth,-46.40695,-23.51760
+b0720,Jardim Neide,jardim-neide,-46.74280,-23.67044
+b0721,Jardim Neila,jardim-neila,-46.58746,-23.48352
+b0722,Jardim Nélia,jardim-nelia,-46.38337,-23.51216
+b0723,Jardim Nelia IV,jardim-nelia-iv,-46.37578,-23.51453
+b0724,Jardim Nelly,jardim-nelly,-46.75265,-23.58374
+b0725,Jardim Nice,jardim-nice,-46.51481,-23.57952
+b0726,Jardim Ninho Verde II,jardim-ninho-verde-ii,-46.73675,-23.39353
+b0727,Jardim Niteroi,jardim-niteroi,-46.66412,-23.68189
+b0728,Jardim Nizia,jardim-nizia,-46.69250,-23.72102
+b0729,Jardim Noemia,jardim-noemia,-46.40998,-23.48647
+b0730,Jardim Nordeste,jardim-nordeste,-46.48457,-23.53027
+b0731,Jardim Norma,jardim-norma,-46.44753,-23.52483
+b0732,Jardim Noronha,jardim-noronha,-46.67545,-23.77261
+b0733,Jardim Nossa Senhora Aparecida,jardim-nossa-senhora-aparecida,-46.50279,-23.59947
+b0734,Jardim Nossa Senhora do Carmo,jardim-nossa-senhora-do-carmo,-46.47659,-23.57509
+b0735,Jardim Nosso Lar,jardim-nosso-lar,-46.66554,-23.66631
+b0736,Jardim Nova Conquista,jardim-nova-conquista,-46.44436,-23.61891
+b0737,Jardim Nova Germania,jardim-nova-germania,-46.75706,-23.65568
+b0738,Jardim Nova Guaianazes,jardim-nova-guaianazes,-46.41878,-23.53801
+b0739,Jardim Nova Harmonia,jardim-nova-harmonia,-46.44654,-23.61472
+b0740,Jardim Nova São Paulo(São Rafael),jardim-nova-sao-paulo-sao-rafael,-46.45322,-23.63928
+b0741,Jardim Nova Tereza,jardim-nova-tereza,-46.49316,-23.48344
+b0742,Jardim Nova Vitória I,jardim-nova-vitoria-i,-46.43496,-23.61035
+b0743,Jardim Nova Vitória II,jardim-nova-vitoria-ii,-46.43556,-23.61543
+b0744,Jardim Nove de Julho,jardim-nove-de-julho,-46.47794,-23.58715
+b0745,Jardim Novo Carrão,jardim-novo-carrao,-46.50765,-23.58319
+b0746,Jardim Novo Horizonte,jardim-novo-horizonte,-46.69774,-23.77900
+b0747,Jardim Novo Jaú,jardim-novo-jau,-46.67706,-23.76522
+b0748,Jardim Novo Lar,jardim-novo-lar,-46.69275,-23.75620
+b0749,Jardim Novo Mundo,jardim-novo-mundo,-46.67480,-23.60930
+b0750,Jardim Novo Pantanal,jardim-novo-pantanal,-46.63873,-23.69572
+b0751,Jardim Novo Parelheiros,jardim-novo-parelheiros,-46.72056,-23.82962
+b0752,Jardim Novo Santo Amaro,jardim-novo-santo-amaro,-46.74272,-23.66560
+b0753,Jardim Novo Taboão,jardim-novo-taboao,-46.74708,-23.62149
+b0754,Jardim Odete,jardim-odete,-46.74369,-23.57556
+b0755,Jardim Olinda,jardim-olinda,-46.75535,-23.63024
+b0756,Jardim Olympia,jardim-olympia,-46.74924,-23.58884
+b0757,Jardim Ondina,jardim-ondina,-46.67598,-23.46394
+b0758,Jardim Orbam,jardim-orbam,-46.70903,-23.75145
+b0759,Jardim Oriental,jardim-oriental,-46.64896,-23.64350
+b0760,Jardim Oriental (Parelheiros),jardim-oriental-parelheiros,-46.76643,-23.86844
+b0761,Jardim Orly,jardim-orly,-46.66564,-23.68484
+b0762,Jardim Paineiras,jardim-paineiras,-46.81016,-23.43277
+b0763,Jardim Palmares (Zona Norte),jardim-palmares-zona-norte,-46.58267,-23.44841
+b0764,Jardim Palmares (Zona Sul),jardim-palmares-zona-sul,-46.67681,-23.68945
+b0765,Jardim Panorama,jardim-panorama,-46.69999,-23.60158
+b0766,Jardim Panorama D'Oeste,jardim-panorama-d-oeste,-46.70459,-23.60254
+b0767,Jardim Panorama (Zona Leste),jardim-panorama-zona-leste,-46.53672,-23.60341
+b0768,Jardim Panorama (Zona Sul),jardim-panorama-zona-sul,-46.71226,-23.74928
+b0769,Jardim Pantanal,jardim-pantanal,-46.40948,-23.47623
+b0770,Jardim Papai Noel,jardim-papai-noel,-46.70260,-23.82850
+b0771,Jardim Paquetá (Zona Norte),jardim-paqueta-zona-norte,-46.71673,-23.47210
+b0772,Jardim Paquetá (Zona Sul),jardim-paqueta-zona-sul,-46.70738,-23.69170
+b0773,Jardim Paraguaçu,jardim-paraguacu,-46.50487,-23.59286
+b0774,Jardim Paraíso,jardim-paraiso,-46.63022,-23.47971
+b0775,Jardim Paraná,jardim-parana,-46.68790,-23.44338
+b0776,Jardim Paris,jardim-paris,-46.76996,-23.63796
+b0777,Jardim Parque Morumbi,jardim-parque-morumbi,-46.72982,-23.62179
+b0778,Jardim Patente,jardim-patente,-46.58499,-23.62836
+b0779,Jardim Patente Novo,jardim-patente-novo,-46.58956,-23.63072
+b0780,Jardim Paulista,jardim-paulista,-46.65793,-23.56920
+b0781,Jardim Paulistano,jardim-paulistano,-46.68614,-23.57211
+b0782,Jardim Paulistano (Zona Norte),jardim-paulistano-zona-norte,-46.70984,-23.45939
+b0783,Jardim Paulo Afonso,jardim-paulo-afonso,-46.72760,-23.78658
+b0784,Jardim Paulo VI,jardim-paulo-vi,-46.78899,-23.60243
+b0785,Jardim Pedra Branca,jardim-pedra-branca,-46.65249,-23.44449
+b0786,Jardim Pedro José Nunes,jardim-pedro-jose-nunes,-46.46528,-23.50332
+b0787,Jardim Penha,jardim-penha,-46.49577,-23.50569
+b0788,Jardim Pereira Leite,jardim-pereira-leite,-46.67887,-23.50881
+b0789,Jardim Peri,jardim-peri,-46.66751,-23.43591
+b0790,Jardim Peri Novo,jardim-peri-novo,-46.66973,-23.45434
+b0791,Jardim Peri Peri,jardim-peri-peri,-46.73551,-23.58697
+b0792,Jardim Pérola I,jardim-perola-i,-46.38481,-23.58651
+b0793,Jardim Pérola II,jardim-perola-ii,-46.38546,-23.59615
+b0794,Jardim Pérola III,jardim-perola-iii,-46.39247,-23.57413
+b0795,Jardim Petrópolis,jardim-petropolis,-46.68395,-23.63086
+b0796,Jardim Picolo,jardim-picolo,-46.63485,-23.47863
+b0797,Jardim Pinheiros,jardim-pinheiros,-46.73597,-23.48220
+b0798,Jardim Piqueroby,jardim-piqueroby,-46.53019,-23.57134
+b0799,Jardim Piracuama,jardim-piracuama,-46.76313,-23.64419
+b0800,Jardim Pirajussara,jardim-pirajussara,-46.76323,-23.62958
+b0801,Jardim Piratininga,jardim-piratininga,-46.53626,-23.50077
+b0802,Jardim Pirituba,jardim-pirituba,-46.72071,-23.44548
+b0803,Jardim Planalto,jardim-planalto,-46.51057,-23.60641
+b0804,Jardim Poleti,jardim-poleti,-46.57938,-23.40955
+b0805,Jardim Ponte Rasa,jardim-ponte-rasa,-46.48362,-23.51438
+b0806,Jardim Popular,jardim-popular,-46.50331,-23.51531
+b0807,Jardim Portal I e II,jardim-portal-i-e-ii,-46.57396,-23.44212
+b0808,Jardim Porteira Grande,jardim-porteira-grande,-46.52115,-23.58647
+b0809,Jardim Pouso Alegre,jardim-pouso-alegre,-46.71648,-23.73202
+b0810,Jardim Prainha,jardim-prainha,-46.65488,-23.75257
+b0811,Jardim Premiano,jardim-premiano,-46.41714,-23.59553
+b0812,Jardim Presidente,jardim-presidente,-46.70338,-23.73107
+b0813,Jardim Previdência,jardim-previdencia,-46.61320,-23.62325
+b0814,Jardim Primavera (Zona Norte),jardim-primavera-zona-norte,-46.67818,-23.48582
+b0815,Jardim Primavera (Zona Sul),jardim-primavera-zona-sul,-46.68861,-23.71166
+b0816,Jardim Princesa,jardim-princesa,-46.69368,-23.45360
+b0817,Jardim Progresso,jardim-progresso,-46.67576,-23.73530
+b0818,Jardim Promissão,jardim-promissao,-46.71340,-23.65662
+b0819,Jardim Prudência,jardim-prudencia,-46.67315,-23.65468
+b0820,Jardim Quarto Centenário,jardim-quarto-centenario,-46.68659,-23.70614
+b0821,Jardim Quisisana (Vila Nova Curuçá),jardim-quisisana-vila-nova-curuca,-46.40762,-23.52398
+b0822,Jardim Ramala,jardim-ramala,-46.71294,-23.76930
+b0823,Jardim Raposo Tavares,jardim-raposo-tavares,-46.76196,-23.58893
+b0824,Jardim Real,jardim-real,-46.71557,-23.73034
+b0825,Jardim Recanto do Sol,jardim-recanto-do-sol,-46.63676,-23.81120
+b0826,Jardim Recanto Verde,jardim-recanto-verde,-46.58047,-23.43371
+b0827,Jardim Record,jardim-record,-46.52685,-23.57397
+b0828,Jardim Recreio,jardim-recreio,-46.75328,-23.72645
+b0829,Jardim Redenção,jardim-redencao,-46.53689,-23.58980
+b0830,Jardim Redil,jardim-redil,-46.44175,-23.53648
+b0831,Jardim Regina,jardim-regina,-46.73839,-23.47232
+b0832,Jardim Regis,jardim-regis,-46.69117,-23.70989
+b0833,Jardim Reimberg,jardim-reimberg,-46.69548,-23.75062
+b0834,Jardim Remo,jardim-remo,-46.76295,-23.67594
+b0835,Jardim Represa,jardim-represa,-46.71312,-23.72107
+b0836,Jardim Represa (Parelheiros),jardim-represa-parelheiros,-46.66640,-23.86951
+b0837,Jardim República,jardim-republica,-46.68770,-23.71648
+b0838,Jardim Ricardo,jardim-ricardo,-46.46123,-23.59949
+b0839,Jardim Rincão,jardim-rincao,-46.72923,-23.43727
+b0840,Jardim Rio Bonito,jardim-rio-bonito,-46.66730,-23.71807
+b0841,Jardim Rio Douro,jardim-rio-douro,-46.78261,-23.71666
+b0842,Jardim Rio Pequeno,jardim-rio-pequeno,-46.76381,-23.57030
+b0843,Jardim Riviera,jardim-riviera,-46.74621,-23.70972
+b0844,Jardim Rizzo,jardim-rizzo,-46.73406,-23.57214
+b0845,Jardim Robru,jardim-robru,-46.41281,-23.52199
+b0846,Jardim Rodolfo Pirani,jardim-rodolfo-pirani,-46.46005,-23.63141
+b0847,Jardim Romano,jardim-romano,-46.38481,-23.47742
+b0848,Jardim Roni,jardim-roni,-46.75918,-23.62293
+b0849,Jardim Rosa Maria,jardim-rosa-maria,-46.77220,-23.59268
+b0850,Jardim Rosana,jardim-rosana,-46.77626,-23.64673
+b0851,Jardim Roschel,jardim-roschel,-46.72969,-23.82348
+b0852,Jardim Roseli,jardim-roseli,-46.43755,-23.59810
+b0853,Jardim Rosider,jardim-rosider,-46.52850,-23.60455
+b0854,Jardim Rosina,jardim-rosina,-46.40205,-23.52070
+b0855,Jardim Rosinha,jardim-rosinha,-46.80016,-23.43667
+b0856,Jardim Rossin,jardim-rossin,-46.65558,-23.48653
+b0857,Jardim Rubilene,jardim-rubilene,-46.63652,-23.70450
+b0858,Jardim Rubio,jardim-rubio,-46.76839,-23.59154
+b0859,Jardim Russo,jardim-russo,-46.76472,-23.41205
+b0860,Jardim Ruth,jardim-ruth,-46.44847,-23.51319
+b0861,Jardim S Kemel,jardim-s-kemel,-46.65283,-23.49007
+b0862,Jardim Sabará,jardim-sabara,-46.68361,-23.68814
+b0863,Jardim Sabiá,jardim-sabia,-46.69595,-23.78993
+b0864,Jardim Sabiá II,jardim-sabia-ii,-46.69115,-23.78089
+b0865,Jardim Sagrado Coração,jardim-sagrado-coracao,-46.77637,-23.67753
+b0866,Jardim Samambaia,jardim-samambaia,-46.68671,-23.71279
+b0867,Jardim Samara,jardim-samara,-46.76541,-23.63065
+b0868,Jardim Sandra,jardim-sandra,-46.76589,-23.66496
+b0869,Jardim Sandra Maria,jardim-sandra-maria,-46.59223,-23.44573
+b0870,Jardim Santa Adélia,jardim-santa-adelia,-46.48045,-23.61570
+b0871,Jardim Santa Bárbara,jardim-santa-barbara,-46.68338,-23.73852
+b0872,Jardim Santa Cruz (Campo Grande),jardim-santa-cruz-campo-grande,-46.67832,-23.68604
+b0873,Jardim Santa Cruz (Parelheiros),jardim-santa-cruz-parelheiros,-46.75266,-23.83957
+b0874,Jardim Santa Cruz (Sacomã),jardim-santa-cruz-sacoma,-46.59419,-23.63960
+b0875,Jardim Santa Cruz (Zona Norte),jardim-santa-cruz-zona-norte,-46.66801,-23.46202
+b0876,Jardim Santa Edwiges (Capela do Socorro),jardim-santa-edwiges-capela-do-socorro,-46.74024,-23.67817
+b0877,Jardim Santa Edwiges (Grajaú),jardim-santa-edwiges-grajau,-46.70103,-23.73687
+b0878,Jardim Santa Efigênia,jardim-santa-efigenia,-46.76030,-23.64113
+b0879,Jardim Santa Emília,jardim-santa-emilia,-46.59907,-23.64553
+b0880,Jardim Santa Etelvina,jardim-santa-etelvina,-46.41680,-23.58432
+b0881,Jardim Santa Fé (Zona Oeste),jardim-santa-fe-zona-oeste,-46.79805,-23.42803
+b0882,Jardim Santa Fé (Zona Sul),jardim-santa-fe-zona-sul,-46.71261,-23.83039
+b0883,Jardim Santa Francisca Cabrini,jardim-santa-francisca-cabrini,-46.70691,-23.75876
+b0884,Jardim Santa Gertrudes,jardim-santa-gertrudes,-46.74342,-23.68885
+b0885,Jardim Santa Helena,jardim-santa-helena,-46.71883,-23.69500
+b0886,Jardim Santa Inês,jardim-santa-ines,-46.63157,-23.46955
+b0887,Jardim Santa Josefina,jardim-santa-josefina,-46.73517,-23.66601
+b0888,Jardim Santa Lucrécia,jardim-santa-lucrecia,-46.74494,-23.44378
+b0889,Jardim Santa Margarida,jardim-santa-margarida,-46.75428,-23.68278
+b0890,Jardim Santa Maria,jardim-santa-maria,-46.51021,-23.55433
+b0891,Jardim Santa Mônica,jardim-santa-monica,-46.74764,-23.47514
+b0892,Jardim Santa Rita,jardim-santa-rita,-46.71241,-23.73618
+b0893,Jardim Santa Tereza,jardim-santa-tereza,-46.64531,-23.78077
+b0894,Jardim Santa Terezinha (Parelheiros),jardim-santa-terezinha-parelheiros,-46.70904,-23.87624
+b0895,Jardim Santa Terezinha (Pedreira),jardim-santa-terezinha-pedreira,-46.64485,-23.69787
+b0896,Jardim Santa Terezinha (Zona Leste),jardim-santa-terezinha-zona-leste,-46.49764,-23.57416
+b0897,Jardim Santa Zélia,jardim-santa-zelia,-46.76452,-23.68205
+b0898,Jardim Santana,jardim-santana,-46.45110,-23.51270
+b0899,Jardim Santo Alberto,jardim-santo-alberto,-46.60775,-23.45002
+b0900,Jardim Santo Amaro,jardim-santo-amaro,-46.69614,-23.65124
+b0901,Jardim Santo André,jardim-santo-andre,-46.44042,-23.62960
+b0902,Jardim Santo Antoninho,jardim-santo-antoninho,-46.66644,-23.65670
+b0903,Jardim Santo Antônio,jardim-santo-antonio,-46.42811,-23.51448
+b0904,Jardim Santo Elias,jardim-santo-elias,-46.75046,-23.50254
+b0905,Jardim Santo Elias (São Miguel),jardim-santo-elias-sao-miguel,-46.42847,-23.49324
+b0906,Jardim Santo Onofre,jardim-santo-onofre,-46.51342,-23.48396
+b0907,Jardim Santos Dumont,jardim-santos-dumont,-46.75547,-23.57308
+b0908,Jardim São Benedito,jardim-sao-benedito,-46.69062,-23.71954
+b0909,Jardim São Bento,jardim-sao-bento,-46.64780,-23.50528
+b0910,Jardim São Bento Novo,jardim-sao-bento-novo,-46.78473,-23.68207
+b0911,Jardim São Bernardo,jardim-sao-bernardo,-46.70267,-23.75607
+b0912,Jardim São Carlos (Zona Leste),jardim-sao-carlos-zona-leste,-46.47407,-23.51335
+b0913,Jardim São Carlos (Zona Sul),jardim-sao-carlos-zona-sul,-46.65500,-23.68343
+b0914,Jardim São Cristóvão,jardim-sao-cristovao,-46.49867,-23.57968
+b0915,Jardim São Francisco,jardim-sao-francisco,-46.44892,-23.62436
+b0916,Jardim São Francisco de Assis,jardim-sao-francisco-de-assis,-46.73452,-23.66188
+b0917,Jardim São Francisco de Assis (Parelheiros),jardim-sao-francisco-de-assis-parelheiros,-46.71403,-23.82035
+b0918,Jardim São Francisco (Zona Leste),jardim-sao-francisco-zona-leste,-46.52754,-23.49515
+b0919,Jardim São Francisco(Zona Sul),jardim-sao-francisco-zona-sul,-46.73970,-23.68825
+b0920,Jardim São Gabriel,jardim-sao-gabriel,-46.50016,-23.59332
+b0921,Jardim São Gilberto,jardim-sao-gilberto,-46.74618,-23.57846
+b0922,Jardim São Gonçalo,jardim-sao-goncalo,-46.45762,-23.59273
+b0923,Jardim São Januário,jardim-sao-januario,-46.76030,-23.65000
+b0924,Jardim São João,jardim-sao-joao,-46.73721,-23.66104
+b0925,Jardim São João (Guaianazes),jardim-sao-joao-guaianazes,-46.42442,-23.54806
+b0926,Jardim São João (Jaraguá),jardim-sao-joao-jaragua,-46.73886,-23.45057
+b0927,Jardim São João (São Rafael),jardim-sao-joao-sao-rafael,-46.44107,-23.59282
+b0928,Jardim São João (Zona Leste),jardim-sao-joao-zona-leste,-46.45408,-23.51566
+b0929,Jardim São João (Zona Norte),jardim-sao-joao-zona-norte,-46.58060,-23.42779
+b0930,Jardim São Joaquim,jardim-sao-joaquim,-46.74972,-23.68685
+b0931,Jardim São Jorge,jardim-sao-jorge,-46.66259,-23.68520
+b0932,Jardim São Jorge (Raposo Tavares),jardim-sao-jorge-raposo-tavares,-46.78620,-23.58951
+b0933,Jardim São José,jardim-sao-jose,-46.77269,-23.67644
+b0934,Jardim São José (Artur Alvim),jardim-sao-jose-artur-alvim,-46.49108,-23.54827
+b0935,Jardim São José (São Mateus),jardim-sao-jose-sao-mateus,-46.49462,-23.58217
+b0936,Jardim São José (Zona Norte),jardim-sao-jose-zona-norte,-46.71358,-23.48387
+b0937,Jardim São Judas Tadeu,jardim-sao-judas-tadeu,-46.68222,-23.90979
+b0938,Jardim São Luís,jardim-sao-luis,-46.72915,-23.65350
+b0939,Jardim São Luís (Zona Leste),jardim-sao-luis-zona-leste,-46.38649,-23.49608
+b0940,Jardim São Luís (Zona Norte),jardim-sao-luis-zona-norte,-46.56778,-23.44005
+b0941,Jardim São Manoel,jardim-sao-manoel,-46.77248,-23.68518
+b0942,Jardim São Martinho,jardim-sao-martinho,-46.41320,-23.48167
+b0943,Jardim São Mateus,jardim-sao-mateus,-46.76499,-23.62186
+b0944,Jardim São Miguel,jardim-sao-miguel,-46.65219,-23.48956
+b0945,Jardim São Nicolau,jardim-sao-nicolau,-46.47928,-23.52448
+b0946,Jardim São Paulo(Zona Leste),jardim-sao-paulo-zona-leste,-46.40689,-23.56109
+b0947,Jardim São Paulo(Zona Norte),jardim-sao-paulo-zona-norte,-46.61705,-23.49515
+b0948,Jardim São Pedro,jardim-sao-pedro,-46.42912,-23.54727
+b0949,Jardim São Pedro (Zona Sul),jardim-sao-pedro-zona-sul,-46.67526,-23.76741
+b0950,Jardim São Rafael,jardim-sao-rafael,-46.72397,-23.75513
+b0951,Jardim São Raimundo,jardim-sao-raimundo,-46.38079,-23.58336
+b0952,Jardim São Remo,jardim-sao-remo,-46.74360,-23.56007
+b0953,Jardim São Ricardo,jardim-sao-ricardo,-46.72331,-23.49722
+b0954,Jardim São Roberto,jardim-sao-roberto,-46.50226,-23.62173
+b0955,Jardim São Roque,jardim-sao-roque,-46.74401,-23.63454
+b0956,Jardim São Savério,jardim-sao-saverio,-46.61701,-23.65139
+b0957,Jardim São Sebastião,jardim-sao-sebastiao,-46.44250,-23.51204
+b0958,Jardim São Silvestre,jardim-sao-silvestre,-46.74561,-23.82445
+b0959,Jardim São Vicente,jardim-sao-vicente,-46.42936,-23.49981
+b0960,Jardim São Vitor,jardim-sao-vitor,-46.75886,-23.65141
+b0961,Jardim Sapopemba,jardim-sapopemba,-46.49040,-23.60802
+b0962,Jardim Sarah,jardim-sarah,-46.76304,-23.57493
+b0963,Jardim Satélite,jardim-satelite,-46.69418,-23.70092
+b0964,Jardim Seckler,jardim-seckler,-46.58917,-23.62670
+b0965,Jardim Selma,jardim-selma,-46.65567,-23.68913
+b0966,Jardim Senice,jardim-senice,-46.40057,-23.51569
+b0967,Jardim Sertãozinho,jardim-sertaozinho,-46.71462,-23.72460
+b0968,Jardim Shangrilá (Zona Norte),jardim-shangrila-zona-norte,-46.72901,-23.42442
+b0969,Jardim Shangrilá (Zona Sul),jardim-shangrila-zona-sul,-46.66947,-23.76508
+b0970,Jardim Silva Teles,jardim-silva-teles,-46.40917,-23.49666
+b0971,Jardim Silveira,jardim-silveira,-46.71915,-23.85183
+b0972,Jardim Sílvia (Zona Leste),jardim-silvia-zona-leste,-46.39218,-23.51457
+b0973,Jardim Sílvia (Zona Oeste),jardim-silvia-zona-oeste,-46.70554,-23.59799
+b0974,Jardim Sipramar,jardim-sipramar,-46.67020,-23.74786
+b0975,Jardim Soares,jardim-soares,-46.40361,-23.54851
+b0976,Jardim Solange,jardim-solange,-46.78140,-23.70458
+b0977,Jardim Somara,jardim-somara,-46.69035,-23.75029
+b0978,Jardim Sônia Inga,jardim-sonia-inga,-46.76913,-23.67630
+b0979,Jardim Sônia Regina,jardim-sonia-regina,-46.76898,-23.68535
+b0980,Jardim Sônia (Zona Sul),jardim-sonia-zona-sul,-46.66858,-23.68747
+b0981,Jardim Soraia,jardim-soraia,-46.77792,-23.68050
+b0982,Jardim Souza,jardim-souza,-46.74615,-23.68711
+b0983,Jardim Sul São Paulo,jardim-sul-sao-paulo,-46.63644,-23.67049
+b0984,Jardim Suzana,jardim-suzana,-46.70830,-23.69008
+b0985,Jardim Sydney,jardim-sydney,-46.71780,-23.45991
+b0986,Jardim Taboão,jardim-taboao,-46.74948,-23.61033
+b0987,Jardim Taipas,jardim-taipas,-46.74047,-23.42031
+b0988,Jardim Tamoio,jardim-tamoio,-46.74439,-23.69195
+b0989,Jardim Tanay,jardim-tanay,-46.69450,-23.76453
+b0990,Jardim Tango,jardim-tango,-46.51849,-23.57733
+b0991,Jardim Tapera,jardim-tapera,-46.74080,-23.69114
+b0992,Jardim Taquaral,jardim-taquaral,-46.68591,-23.66213
+b0993,Jardim Tenani,jardim-tenani,-46.59561,-23.64888
+b0994,Jardim Teresa,jardim-teresa,-46.55197,-23.58549
+b0995,Jardim Teresa Cristina,jardim-teresa-cristina,-46.63607,-23.47389
+b0996,Jardim Textil,jardim-textil,-46.54484,-23.55818
+b0997,Jardim Thealia,jardim-thealia,-46.54218,-23.58001
+b0998,Jardim Thomaz,jardim-thomaz,-46.75675,-23.67410
+b0999,Jardim Tietê,jardim-tiete,-46.49244,-23.59801
+b1000,Jardim Tiro ao Pombo,jardim-tiro-ao-pombo,-46.69020,-23.47268
+b1001,Jardim Toca,jardim-toca,-46.67422,-23.72959
+b1002,Jardim Tremembé,jardim-tremembe,-46.60649,-23.45556
+b1003,Jardim Três Corações,jardim-tres-coracoes,-46.68329,-23.77243
+b1004,Jardim Três Marias,jardim-tres-marias,-46.71761,-23.68649
+b1005,Jardim Triana,jardim-triana,-46.50660,-23.53961
+b1006,Jardim Tropical,jardim-tropical,-46.76063,-23.57075
+b1007,Jardim Trussardi,jardim-trussardi,-46.72787,-23.58604
+b1008,Jardim Tuã,jardim-tua,-46.39916,-23.50299
+b1009,Jardim Tupã,jardim-tupa,-46.73597,-23.67132
+b1010,Jardim Tupi,jardim-tupi,-46.76981,-23.68876
+b1011,Jardim Turquesa,jardim-turquesa,-46.79080,-23.70876
+b1012,Jardim Uberaba,jardim-uberaba,-46.66605,-23.68332
+b1013,Jardim Ubirajara (Zona Leste),jardim-ubirajara-zona-leste,-46.43117,-23.52413
+b1014,Jardim Ubirajara (Zona Sul),jardim-ubirajara-zona-sul,-46.67225,-23.68728
+b1015,Jardim Uirapuru,jardim-uirapuru,-46.79122,-23.59642
+b1016,Jardim Umarizal,jardim-umarizal,-46.75487,-23.62469
+b1017,Jardim Umuarama,jardim-umuarama,-46.69285,-23.68628
+b1018,Jardim União,jardim-uniao,-46.75110,-23.67969
+b1019,Jardim Uniserve,jardim-uniserve,-46.58094,-23.43082
+b1020,Jardim Universidade Pinheiros,jardim-universidade-pinheiros,-46.72091,-23.54835
+b1021,Jardim Vale das Virtudes,jardim-vale-das-virtudes,-46.77393,-23.65057
+b1022,Jardim Vale do Sol,jardim-vale-do-sol,-46.41813,-23.60546
+b1023,Jardim Valparaiso,jardim-valparaiso,-46.58737,-23.42337
+b1024,Jardim Valquiria,jardim-valquiria,-46.78009,-23.65325
+b1025,Jardim Varginha,jardim-varginha,-46.68008,-23.80431
+b1026,Jardim Vaz de Lima,jardim-vaz-de-lima,-46.75922,-23.67035
+b1027,Jardim Vazani,jardim-vazani,-46.74411,-23.61072
+b1028,Jardim Vera Cruz,jardim-vera-cruz,-46.69209,-23.54321
+b1029,Jardim Vera Cruz (Parelheiros),jardim-vera-cruz-parelheiros,-46.64359,-23.86699
+b1030,Jardim Vera Cruz(Zona Leste),jardim-vera-cruz-zona-leste,-46.47324,-23.61590
+b1031,Jardim Vera Cruz(Zona Sul),jardim-vera-cruz-zona-sul,-46.77446,-23.73975
+b1032,Jardim Vergueiro,jardim-vergueiro,-46.72992,-23.66573
+b1033,Jardim Vergueiro (Sacomã),jardim-vergueiro-sacoma,-46.60618,-23.63451
+b1034,Jardim Verônia,jardim-veronia,-46.48841,-23.48649
+b1035,Jardim Viana,jardim-viana,-46.71841,-23.60538
+b1036,Jardim Vieira,jardim-vieira,-46.76317,-23.50724
+b1037,Jardim Vila Carrão,jardim-vila-carrao,-46.45927,-23.61673
+b1038,Jardim Vila Formosa,jardim-vila-formosa,-46.52352,-23.56712
+b1039,Jardim Vila Mariana,jardim-vila-mariana,-46.62516,-23.59257
+b1040,Jardim Vila Rica,jardim-vila-rica,-46.59294,-23.43683
+b1041,Jardim Vilas Boas,jardim-vilas-boas,-46.64068,-23.67614
+b1042,Jardim Vilma,jardim-vilma,-46.39120,-23.49943
+b1043,Jardim Virginia,jardim-virginia,-46.39050,-23.49664
+b1044,Jardim Virginia Bianca,jardim-virginia-bianca,-46.61123,-23.45395
+b1045,Jardim Vista Alegre,jardim-vista-alegre,-46.68244,-23.44637
+b1046,Jardim Vista Linda,jardim-vista-linda,-46.75298,-23.49337
+b1047,Jardim Vitória,jardim-vitoria,-46.38595,-23.59174
+b1048,Jardim Vitória Régia,jardim-vitoria-regia,-46.71611,-23.62374
+b1049,Jardim Vitória Régia (Zona Norte),jardim-vitoria-regia-zona-norte,-46.70333,-23.43780
+b1050,Jardim Vivan,jardim-vivan,-46.73450,-23.45375
+b1051,Jardim Wanda,jardim-wanda,-46.76075,-23.67433
+b1052,Jardim Wilma Flor,jardim-wilma-flor,-46.38543,-23.57342
+b1053,Jardim Yara,jardim-yara,-46.60626,-23.45767
+b1054,Jardim Ymay,jardim-ymay,-46.74023,-23.65934
+b1055,Jardim Zaira,jardim-zaira,-46.65649,-23.67472
+b1056,Jardim Zilda,jardim-zilda,-46.69518,-23.77248
+b1057,Jardins,jardins,-46.67801,-23.56575
+b1058,Jardins Recanto das Rosas,jardins-recanto-das-rosas,-46.39583,-23.55684
+b1059,Jordanópolis,jordanopolis,-46.70006,-23.73207
+b1060,José Bonifácio,jose-bonifacio,-46.44608,-23.57084
+b1061,Jurubatuba,jurubatuba,-46.70051,-23.67149
+b1062,Lajeado,lajeado,-46.39619,-23.54118
+b1063,Lapa,lapa,-46.70640,-23.52095
+b1064,Lapa de Baixo,lapa-de-baixo,-46.70830,-23.51408
+b1065,Lar São Paulo,lar-sao-paulo,-46.74049,-23.61006
+b1066,Lauzane Paulista,lauzane-paulista,-46.64540,-23.47415
+b1067,Liberdade,liberdade,-46.63624,-23.56290
+b1068,Limão,limao,-46.67199,-23.50789
+b1069,Limoeiro,limoeiro,-46.46808,-23.51292
+b1070,Loteamento City Jaragua,loteamento-city-jaragua,-46.72375,-23.44278
+b1071,Luz,luz,-46.62934,-23.52232
+b1072,Mandaqui,mandaqui,-46.66096,-23.48530
+b1073,Maranhão,maranhao,-46.55703,-23.53364
+b1074,Mata Fria,mata-fria,-46.57696,-23.42739
+b1075,Miami Paulista,miami-paulista,-46.75142,-23.71524
+b1076,Mirandópolis,mirandopolis,-46.64152,-23.60797
+b1077,Moema,moema,-46.66441,-23.60006
+b1078,Moinho Velho,moinho-velho,-46.70679,-23.49387
+b1079,Mooca,mooca,-46.60455,-23.55553
+b1080,Morada do Sol,morada-do-sol,-46.81049,-23.43767
+b1081,Morro do Índio,morro-do-indio,-46.77748,-23.69126
+b1082,Morro dos Ingleses,morro-dos-ingleses,-46.64750,-23.56202
+b1083,Morro Grande,morro-grande,-46.66962,-23.68447
+b1084,Morumbi,morumbi,-46.71575,-23.60673
+b1085,Nossa Senhora do Ó,nossa-senhora-do-o,-46.70377,-23.49948
+b1086,Nova Piraju,nova-piraju,-46.66565,-23.62832
+b1087,Núcleo do Engordador,nucleo-do-engordador,-46.58891,-23.39672
+b1088,Núcleo Lageado,nucleo-lageado,-46.40847,-23.53042
+b1089,Pacaembu,pacaembu,-46.66926,-23.54930
+b1090,Paineiras do Morumbi,paineiras-do-morumbi,-46.70845,-23.60172
+b1091,Palanque,palanque,-46.40738,-23.60665
+b1092,Parada,parada,-46.71738,-23.42999
+b1093,Parada Inglesa,parada-inglesa,-46.60131,-23.48401
+b1094,Parada XV de Novembro,parada-xv-de-novembro,-46.43532,-23.52998
+b1095,Paraíso,paraiso,-46.64843,-23.57363
+b1096,Paraíso do Morumbi,paraiso-do-morumbi,-46.72460,-23.62422
+b1097,Paraisópolis,paraisopolis,-46.72635,-23.61555
+b1098,Parelheiros,parelheiros,-46.76179,-23.82132
+b1099,Pari,pari,-46.61263,-23.52485
+b1100,Parque Alto do Rio Bonito,parque-alto-do-rio-bonito,-46.69716,-23.72497
+b1101,Parque Alves de Lima,parque-alves-de-lima,-46.73011,-23.67176
+b1102,Parque Amazonas,parque-amazonas,-46.72499,-23.82554
+b1103,Parque Amélia,parque-amelia,-46.76238,-23.67806
+b1104,Parque América,parque-america,-46.69138,-23.73448
+b1105,Parque Anhangüera,parque-anhanguera,-46.73200,-23.51430
+b1106,Parque Anhangüera (São Domingos),parque-anhanguera-sao-domingos,-46.76361,-23.49019
+b1107,Parque Arariba,parque-arariba,-46.75120,-23.64180
+b1108,Parque Artur Alvim,parque-artur-alvim,-46.48494,-23.54201
+b1109,Parque Atlântico,parque-atlantico,-46.70427,-23.71788
+b1110,Parque Bairro Morumbi,parque-bairro-morumbi,-46.73698,-23.61388
+b1111,Parque Belém,parque-belem,-46.68114,-23.46464
+b1112,Parque Boa Esperança,parque-boa-esperanca,-46.45314,-23.60215
+b1113,Parque Bologne,parque-bologne,-46.77208,-23.70637
+b1114,Parque Boturussu,parque-boturussu,-46.48435,-23.50104
+b1115,Parque Brasil,parque-brasil,-46.65499,-23.76255
+b1116,Parque Bristol,parque-bristol,-46.61501,-23.64525
+b1117,Parque Casa de Pedra,parque-casa-de-pedra,-46.57932,-23.38178
+b1118,Parque Central,parque-central,-46.42393,-23.54443
+b1119,Parque Císper,parque-cisper,-46.49433,-23.49474
+b1120,Parque Cocaia,parque-cocaia,-46.67760,-23.74961
+b1121,Parque Colonial,parque-colonial,-46.47378,-23.60524
+b1122,Parque Continental,parque-continental,-46.75751,-23.54072
+b1123,Parque Cristina,parque-cristina,-46.77741,-23.68366
+b1124,Parque Cruzeiro do Sul,parque-cruzeiro-do-sul,-46.46181,-23.49451
+b1125,Parque Cruzeiro do Sul (Vila Formosa),parque-cruzeiro-do-sul-vila-formosa,-46.53403,-23.58301
+b1126,Parque da Lapa,parque-da-lapa,-46.72205,-23.53385
+b1127,Parque da Mooca,parque-da-mooca,-46.59380,-23.57489
+b1128,Parque da Vila Prudente,parque-da-vila-prudente,-46.57558,-23.58723
+b1129,Parque das Árvores,parque-das-arvores,-46.69560,-23.73080
+b1130,Parque das Cerejeiras,parque-das-cerejeiras,-46.77962,-23.73090
+b1131,Parque das Flores,parque-das-flores,-46.44418,-23.64010
+b1132,Parque das Paineiras,parque-das-paineiras,-46.47777,-23.53635
+b1133,Parque Deizy,parque-deizy,-46.66892,-23.75949
+b1134,Parque do Carmo,parque-do-carmo,-46.46057,-23.58045
+b1135,Parque do Castelo,parque-do-castelo,-46.71829,-23.71455
+b1136,Parque do Lago,parque-do-lago,-46.77747,-23.71259
+b1137,Parque do Morumbi,parque-do-morumbi,-46.72400,-23.63422
+b1138,Parque do Otero,parque-do-otero,-46.75064,-23.66275
+b1139,Parque do Terceiro Lago,parque-do-terceiro-lago,-46.74965,-23.74475
+b1140,Parque Dom João Neri,parque-dom-joao-neri,-46.40417,-23.52284
+b1141,Parque Doroteia,parque-doroteia,-46.64289,-23.70268
+b1142,Parque dos Bancários,parque-dos-bancarios,-46.51096,-23.59274
+b1143,Parque dos Príncipes,parque-dos-principes,-46.77031,-23.57413
+b1144,Parque Edu Chaves,parque-edu-chaves,-46.56480,-23.47640
+b1145,Parque Esmeralda,parque-esmeralda,-46.76138,-23.62020
+b1146,Parque Esperança,parque-esperanca,-46.79790,-23.44483
+b1147,Parque Fernanda,parque-fernanda,-46.79234,-23.67300
+b1148,Parque Flamengo,parque-flamengo,-46.76935,-23.64327
+b1149,Parque Florestal,parque-florestal,-46.77508,-23.81057
+b1150,Parque Fongaro,parque-fongaro,-46.59342,-23.63376
+b1151,Parque Grajaú,parque-grajau,-46.68850,-23.74657
+b1152,Parque Guaianazes,parque-guaianazes,-46.41321,-23.52825
+b1153,Parque Guarani,parque-guarani,-46.46375,-23.51917
+b1154,Parque Ibirapuera,parque-ibirapuera,-46.65061,-23.59145
+b1155,Parque Imperial,parque-imperial,-46.63769,-23.62159
+b1156,Parque Independência,parque-independencia,-46.78445,-23.69058
+b1157,Parque Industrial,parque-industrial,-46.40198,-23.50540
+b1158,Parque Industrial Tomas Edson,parque-industrial-tomas-edson,-46.67564,-23.51714
+b1159,Parque Ipê,parque-ipe,-46.79740,-23.59654
+b1160,Parque Itaberaba,parque-itaberaba,-46.67642,-23.48062
+b1161,Parque Jabaquara,parque-jabaquara,-46.65726,-23.63762
+b1162,Parque Jardim Mirassol,parque-jardim-mirassol,-46.74999,-23.62000
+b1163,Parque Lagoa Rica,parque-lagoa-rica,-46.76048,-23.84660
+b1164,Parque Ligia,parque-ligia,-46.78329,-23.65743
+b1165,Parque Luis Mucciolo,parque-luis-mucciolo,-46.51651,-23.60135
+b1166,Parque Malagoli,parque-malagoli,-46.75085,-23.56671
+b1167,Parque Mandaqui,parque-mandaqui,-46.63310,-23.47335
+b1168,Parque Mandi,parque-mandi,-46.68099,-23.48250
+b1169,Parque Maria Alice,parque-maria-alice,-46.75875,-23.67874
+b1170,Parque Maria Domitila,parque-maria-domitila,-46.74032,-23.49351
+b1171,Parque Maria Fernandes,parque-maria-fernandes,-46.68541,-23.81576
+b1172,Parque Maria Helena,parque-maria-helena,-46.76406,-23.66117
+b1173,Parque Maria Luiza,parque-maria-luiza,-46.51813,-23.55812
+b1174,Parque Monteiro Soares,parque-monteiro-soares,-46.69191,-23.49210
+b1175,Parque Munhoz,parque-munhoz,-46.76629,-23.65023
+b1176,Parque Nações Unidas,parque-nacoes-unidas,-46.74290,-23.43524
+b1177,Parque Novo Grajaú,parque-novo-grajau,-46.68588,-23.79602
+b1178,Parque Novo Lar,parque-novo-lar,-46.50549,-23.60103
+b1179,Parque Novo Mundo,parque-novo-mundo,-46.56564,-23.51687
+b1180,Parque Novo Santo Amaro,parque-novo-santo-amaro,-46.78239,-23.69769
+b1181,Parque Paineiras,parque-paineiras,-46.47553,-23.52192
+b1182,Parque Paiolzinho,parque-paiolzinho,-46.77411,-23.70381
+b1183,Parque Palmas do Tremembé,parque-palmas-do-tremembe,-46.60509,-23.45985
+b1184,Parque Panamericano,parque-panamericano,-46.72646,-23.44867
+b1185,Parque Paulistano,parque-paulistano,-46.42950,-23.48683
+b1186,Parque Penha,parque-penha,-46.50901,-23.50567
+b1187,Parque Pereira,parque-pereira,-46.52552,-23.61309
+b1188,Parque Peruche,parque-peruche,-46.65507,-23.49729
+b1189,Parque Planalto,parque-planalto,-46.68840,-23.74067
+b1190,Parque Primavera,parque-primavera,-46.64794,-23.69468
+b1191,Parque Ramos Freitas,parque-ramos-freitas,-46.60445,-23.45175
+b1192,Parque Reboucas,parque-reboucas,-46.74896,-23.62728
+b1193,Parque Recreio,parque-recreio,-46.72742,-23.84921
+b1194,Parque Regina,parque-regina,-46.75269,-23.63597
+b1195,Parque Residencial Cocaia,parque-residencial-cocaia,-46.67026,-23.74168
+b1196,Parque Residencial D'Abril,parque-residencial-d-abril,-46.43098,-23.50930
+b1197,Parque Residencial da Lapa,parque-residencial-da-lapa,-46.69776,-23.51810
+b1198,Parque Residencial dos Lagos,parque-residencial-dos-lagos,-46.65926,-23.74922
+b1199,Parque Residencial Julia,parque-residencial-julia,-46.68778,-23.65932
+b1200,Parque Residencial Oratorio,parque-residencial-oratorio,-46.53614,-23.59890
+b1201,Parque Rodrigues Alves,parque-rodrigues-alves,-46.59812,-23.49018
+b1202,Parque Santa Amélia,parque-santa-amelia,-46.37605,-23.49966
+b1203,Parque Santa Bárbara,parque-santa-barbara,-46.79272,-23.72288
+b1204,Parque Santa Cecília,parque-santa-cecilia,-46.72229,-23.74117
+b1205,Parque Santa Cecília (Grajaú),parque-santa-cecilia-grajau,-46.69787,-23.76229
+b1206,Parque Santa Madalena,parque-santa-madalena,-46.51515,-23.61217
+b1207,Parque Santa Rita,parque-santa-rita,-46.41476,-23.51375
+b1208,Parque Santana,parque-santana,-46.69279,-23.72503
+b1209,Parque Santo Amaro,parque-santo-amaro,-46.75741,-23.68151
+b1210,Parque Santo Antônio,parque-santo-antonio,-46.75511,-23.66510
+b1211,Parque Santo Antônio (Aricanduva),parque-santo-antonio-aricanduva,-46.52518,-23.58240
+b1212,Parque Santo Eduardo,parque-santo-eduardo,-46.52262,-23.57799
+b1213,Parque São Domingos,parque-sao-domingos,-46.73793,-23.50507
+b1214,Parque São Jorge,parque-sao-jorge,-46.56752,-23.52891
+b1215,Parque São José,parque-sao-jose,-46.69502,-23.74315
+b1216,Parque São Lourenço,parque-sao-lourenco,-46.46550,-23.60219
+b1217,Parque São Lucas,parque-sao-lucas,-46.54761,-23.59512
+b1218,Parque São Luís,parque-sao-luis,-46.68885,-23.48163
+b1219,Parque São Miguel,parque-sao-miguel,-46.68818,-23.75693
+b1220,Parque São Paulo,parque-sao-paulo,-46.69326,-23.74017
+b1221,Parque São Rafael,parque-sao-rafael,-46.47114,-23.62759
+b1222,Parque Savoy City,parque-savoy-city,-46.48718,-23.56719
+b1223,Parque Sevilha,parque-sevilha,-46.57118,-23.57764
+b1224,Parque Sonia,parque-sonia,-46.78195,-23.65223
+b1225,Parque Taipas,parque-taipas,-46.71165,-23.42093
+b1226,Parque Tamari,parque-tamari,-46.74889,-23.86735
+b1227,Parque Tietê,parque-tiete,-46.67830,-23.46189
+b1228,Parque Tomas Saraiva,parque-tomas-saraiva,-46.53939,-23.58342
+b1229,Parque Universitário Espírita,parque-universitario-espirita,-46.78788,-23.73999
+b1230,Parque Veloso,parque-veloso,-46.60094,-23.51633
+b1231,Parque Vila Maria,parque-vila-maria,-46.57479,-23.52021
+b1232,Parque Vitória,parque-vitoria,-46.59471,-23.47102
+b1233,Pedreira,pedreira,-46.67345,-23.69497
+b1234,Penha de França,penha-de-franca,-46.54385,-23.52717
+b1235,Perdizes,perdizes,-46.68008,-23.53458
+b1236,Perus,perus,-46.74570,-23.39535
+b1237,Pinheiros,pinheiros,-46.68900,-23.56402
+b1238,Piqueri,piqueri,-46.71003,-23.50350
+b1239,Pirajussara,pirajussara,-46.75887,-23.62124
+b1240,Pirituba,pirituba,-46.75409,-23.49784
+b1241,Planalto Paulista,planalto-paulista,-46.64751,-23.62421
+b1242,Ponte Pequena,ponte-pequena,-46.60535,-23.52750
+b1243,Praia Azul,praia-azul,-46.72937,-23.70065
+b1244,Praia da Lagoa,praia-da-lagoa,-46.72893,-23.68222
+b1245,Praia do Leblon,praia-do-leblon,-46.64069,-23.71001
+b1246,Praia Paulistinha,praia-paulistinha,-46.68383,-23.71554
+b1247,Praias Paulistanas,praias-paulistanas,-46.73125,-23.74367
+b1248,Promorar Vila Maria,promorar-vila-maria,-46.57105,-23.52297
+b1249,Protendit,protendit,-46.57501,-23.42030
+b1250,Quarta Parada,quarta-parada,-46.58548,-23.54589
+b1251,Quinta da Paineira,quinta-da-paineira,-46.58730,-23.58729
+b1252,Raposo Tavares,raposo-tavares,-46.77631,-23.59990
+b1253,Real Parque,real-parque,-46.70472,-23.60734
+b1254,Recanto Alegre,recanto-alegre,-46.43224,-23.62166
+b1255,Recanto Ana Maria,recanto-ana-maria,-46.72736,-23.77334
+b1256,Recanto Campo Belo,recanto-campo-belo,-46.78591,-23.79862
+b1257,Recanto das Andorinhas,recanto-das-andorinhas,-46.76269,-23.44205
+b1258,Recanto dos Sonhos,recanto-dos-sonhos,-46.70300,-23.71548
+b1259,Recanto Marisa,recanto-marisa,-46.67098,-23.75140
+b1260,Recanto Monte Alegre,recanto-monte-alegre,-46.75209,-23.48043
+b1261,Recanto Paraíso,recanto-paraiso,-46.75550,-23.42081
+b1262,Recanto Santo Antônio,recanto-santo-antonio,-46.73941,-23.66663
+b1263,Recanto Verde do Sol,recanto-verde-do-sol,-46.41564,-23.61539
+b1264,República,republica,-46.64184,-23.54492
+b1265,Residencial Morumbi,residencial-morumbi,-46.75347,-23.61420
+b1266,Residencial Sol Nascente,residencial-sol-nascente,-46.77276,-23.44092
+b1267,Residencial Taipas,residencial-taipas,-46.78636,-23.44787
+b1268,Residencial Vilela,residencial-vilela,-46.73291,-23.79735
+b1269,Retiro Morumbi,retiro-morumbi,-46.70860,-23.62049
+b1270,Rio Bonito,rio-bonito,-46.69988,-23.71988
+b1271,Rio Pequeno,rio-pequeno,-46.74985,-23.56507
+b1272,Riviera Paulista,riviera-paulista,-46.73674,-23.71998
+b1273,Rolinópolis,rolinopolis,-46.73212,-23.58352
+b1274,Sacomã,sacoma,-46.59749,-23.61468
+b1275,Santa Amélia,santa-amelia,-46.64751,-23.70504
+b1276,Santa Cecília,santa-cecilia,-46.65823,-23.53740
+b1277,Santa Efigênia,santa-efigenia,-46.63919,-23.53714
+b1278,Santa Etelvina,santa-etelvina,-46.40616,-23.58569
+b1279,Santa Teresinha,santa-teresinha,-46.63749,-23.49242
+b1280,Santana,santana,-46.62874,-23.49977
+b1281,Santo Amaro,santo-amaro,-46.70656,-23.65142
+b1282,São João Clímaco,sao-joao-climaco,-46.58547,-23.61931
+b1283,São Judas,sao-judas,-46.63649,-23.62461
+b1284,São Mateus,sao-mateus,-46.48737,-23.59666
+b1285,São Miguel Paulista,sao-miguel-paulista,-46.44512,-23.49299
+b1286,São Salvador,sao-salvador,-46.61268,-23.62467
+b1287,Sapopemba,sapopemba,-46.53398,-23.58523
+b1288,Saúde,saude,-46.64078,-23.61545
+b1289,Sé,se,-46.65237,-23.93103
+b1290,Sete Praias,sete-praias,-46.64416,-23.72235
+b1291,Siciliano,siciliano,-46.70047,-23.53461
+b1292,Sítio Areião,sitio-areiao,-46.73617,-23.41710
+b1293,Sítio Barrocada,sitio-barrocada,-46.56987,-23.40892
+b1294,Sítio Botuquara,sitio-botuquara,-46.72428,-23.41650
+b1295,Sítio Canela Branca,sitio-canela-branca,-46.78489,-23.93464
+b1296,Sítio Caraguata,sitio-caraguata,-46.60156,-23.64327
+b1297,Sítio da Barra,sitio-da-barra,-46.43913,-23.60713
+b1298,Sítio da Figueira,sitio-da-figueira,-46.55278,-23.60526
+b1299,Sítio do Mandaqui,sitio-do-mandaqui,-46.65642,-23.48378
+b1300,Sítio do Morro,sitio-do-morro,-46.66940,-23.50324
+b1301,Sítio do Piqueri,sitio-do-piqueri,-46.58764,-23.44944
+b1302,Sítio Itaberaba I,sitio-itaberaba-i,-46.78608,-23.45674
+b1303,Sítio Itaberaba II,sitio-itaberaba-ii,-46.80342,-23.45205
+b1304,Sítio Morro Grande,sitio-morro-grande,-46.70449,-23.46895
+b1305,Sítio Pinheirinho,sitio-pinheirinho,-46.54591,-23.60302
+b1306,Sítio Represa,sitio-represa,-46.76680,-23.85618
+b1307,Socorro,socorro,-46.71074,-23.67230
+b1308,Sol Nascente,sol-nascente,-46.77463,-23.42692
+b1309,Sumaré,sumare,-46.68097,-23.54524
+b1310,Sumarezinho,sumarezinho,-46.69591,-23.54518
+b1311,Super Quadra Morumbi,super-quadra-morumbi,-46.74916,-23.61558
+b1312,Tatuapé,tatuape,-46.57786,-23.53331
+b1313,Terceira Divisão,terceira-divisao,-46.42490,-23.62288
+b1314,Terceira Divisão de Interlagos,terceira-divisao-de-interlagos,-46.69444,-23.71820
+b1315,Tremembé,tremembe,-46.62101,-23.42977
+b1316,Três Cruzes,tres-cruzes,-46.56799,-23.42897
+b1317,Tucuruvi,tucuruvi,-46.55634,-23.38143
+b1318,Umarizal,umarizal,-46.75519,-23.61989
+b1319,União de Vila Nova,uniao-de-vila-nova,-46.45952,-23.48797
+b1320,Usina Piratininga,usina-piratininga,-46.68447,-23.69576
+b1321,Valo Velho,valo-velho,-46.78651,-23.65258
+b1322,Várzea da Barra Funda,varzea-da-barra-funda,-46.66533,-23.51854
+b1323,Várzea de Baixo,varzea-de-baixo,-46.72267,-23.64123
+b1324,Veleiros,veleiros,-46.70794,-23.68310
+b1325,Vila ABC,vila-abc,-46.40471,-23.55243
+b1326,Vila Acre,vila-acre,-46.68003,-23.48356
+b1327,Vila Adalgisa,vila-adalgisa,-46.76249,-23.56366
+b1328,Vila Água Funda,vila-agua-funda,-46.62626,-23.63550
+b1329,Vila Agueda,vila-agueda,-46.68058,-23.66442
+b1330,Vila Aimoré,vila-aimore,-46.40035,-23.49148
+b1331,Vila Alabama,vila-alabama,-46.39709,-23.49552
+b1332,Vila Alba,vila-alba,-46.75283,-23.57531
+b1333,Vila Albano,vila-albano,-46.75543,-23.58846
+b1334,Vila Albertina,vila-albertina,-46.61715,-23.45697
+b1335,Vila Alexandria,vila-alexandria,-46.67039,-23.64092
+b1336,Vila Almeida,vila-almeida,-46.69643,-23.68005
+b1337,Vila Alpina,vila-alpina,-46.56073,-23.59759
+b1338,Vila Alzira,vila-alzira,-46.52110,-23.61018
+b1339,Vila Amália (Zona Leste),vila-amalia-zona-leste,-46.51373,-23.52174
+b1340,Vila Amália (Zona Norte),vila-amalia-zona-norte,-46.64933,-23.46714
+b1341,Vila Amélia,vila-amelia,-46.64089,-23.46274
+b1342,Vila América,vila-america,-46.70335,-23.49439
+b1343,Vila Americana,vila-americana,-46.44151,-23.49566
+b1344,Vila Ana Rosa,vila-ana-rosa,-46.70904,-23.43502
+b1345,Vila Anadir,vila-anadir,-46.53849,-23.59672
+b1346,Vila Analia,vila-analia,-46.75369,-23.61754
+b1347,Vila Anastácio,vila-anastacio,-46.71639,-23.51389
+b1348,Vila Andes,vila-andes,-46.40276,-23.52889
+b1349,Vila Andrade,vila-andrade,-46.73618,-23.63204
+b1350,Vila Anglo Brasileira,vila-anglo-brasileira,-46.69472,-23.53935
+b1351,Vila Anhangüera,vila-anhanguera,-46.69543,-23.66340
+b1352,Vila Antonieta,vila-antonieta,-46.51376,-23.57207
+b1353,Vila Antonina,vila-antonina,-46.55076,-23.55513
+b1354,Vila Antônio,vila-antonio,-46.76853,-23.58141
+b1355,Vila Antônio dos Santos,vila-antonio-dos-santos,-46.51346,-23.60103
+b1356,Vila Aparecida,vila-aparecida,-46.44124,-23.50737
+b1357,Vila Aparecida Ivone,vila-aparecida-ivone,-46.75327,-23.51358
+b1358,Vila Araguaia,vila-araguaia,-46.52019,-23.50802
+b1359,Vila Arapuã,vila-arapua,-46.58709,-23.63582
+b1360,Vila Arcádia,vila-arcadia,-46.70566,-23.51011
+b1361,Vila Arco Íris,vila-arco-iris,-46.68167,-23.76157
+b1362,Vila Aricanduva,vila-aricanduva,-46.53928,-23.53648
+b1363,Vila Arriete,vila-arriete,-46.68557,-23.68269
+b1364,Vila Arruda,vila-arruda,-46.52998,-23.50721
+b1365,Vila Aurea,vila-aurea,-46.41014,-23.55294
+b1366,Vila Aurora,vila-aurora,-46.75297,-23.43181
+b1367,Vila Aurora (Zona Norte),vila-aurora-zona-norte,-46.62291,-23.47547
+b1368,Vila Ayrosa,vila-ayrosa,-46.57013,-23.43615
+b1369,Vila Azevedo,vila-azevedo,-46.57284,-23.54162
+b1370,Vila Babilônia,vila-babilonia,-46.65509,-23.64399
+b1371,Vila Baby,vila-baby,-46.67435,-23.69205
+b1372,Vila Bancária,vila-bancaria,-46.52104,-23.58964
+b1373,Vila Bancária Munhoz,vila-bancaria-munhoz,-46.68461,-23.48613
+b1374,Vila Bandeirantes,vila-bandeirantes,-46.66368,-23.49645
+b1375,Vila Barbosa,vila-barbosa,-46.66873,-23.49763
+b1376,Vila Barreto,vila-barreto,-46.72155,-23.48616
+b1377,Vila Baruel,vila-baruel,-46.65050,-23.51281
+b1378,Vila Basileia,vila-basileia,-46.65162,-23.48122
+b1379,Vila Bauab,vila-bauab,-46.48126,-23.51613
+b1380,Vila Beatriz,vila-beatriz,-46.53350,-23.52561
+b1381,Vila Bela,vila-bela,-46.57035,-23.59962
+b1382,Vila Bela Aliança,vila-bela-alianca,-46.73448,-23.51989
+b1383,Vila Bela do Sapopemba,vila-bela-do-sapopemba,-46.51783,-23.59973
+b1384,Vila Bela Vista (Zona Norte),vila-bela-vista-zona-norte,-46.65841,-23.46763
+b1385,Vila Bela Vista (Zona Sul),vila-bela-vista-zona-sul,-46.74729,-23.72149
+b1386,Vila Belo Horizonte,vila-belo-horizonte,-46.50969,-23.50682
+b1387,Vila Bertioga,vila-bertioga,-46.58041,-23.56355
+b1388,Vila Bianca,vila-bianca,-46.63561,-23.50750
+b1389,Vila Boaçava,vila-boacava,-46.74910,-23.48446
+b1390,Vila Bom Jardim,vila-bom-jardim,-46.75937,-23.68548
+b1391,Vila Bonilha,vila-bonilha,-46.71523,-23.48905
+b1392,Vila Bonilha Nova,vila-bonilha-nova,-46.71591,-23.49321
+b1393,Vila Borges,vila-borges,-46.76973,-23.58941
+b1394,Vila Bozzini,vila-bozzini,-46.45181,-23.52181
+b1395,Vila Brasil,vila-brasil,-46.44354,-23.52732
+b1396,Vila Brasilândia,vila-brasilandia,-46.71085,-23.44536
+b1397,Vila Brasília (Zona Sul),vila-brasilia-zona-sul,-46.68953,-23.75344
+b1398,Vila Brasilina,vila-brasilina,-46.61528,-23.62860
+b1399,Vila Brasílio Machado,vila-brasilio-machado,-46.61155,-23.61154
+b1400,Vila Bruna,vila-bruna,-46.70606,-23.48872
+b1401,Vila Buarque,vila-buarque,-46.65031,-23.54193
+b1402,Vila Buenos Aires,vila-buenos-aires,-46.51360,-23.50937
+b1403,Vila Butantã,vila-butanta,-46.74314,-23.56424
+b1404,Vila Cachoeira,vila-cachoeira,-46.60465,-23.46832
+b1405,Vila Caiçara,vila-caicara,-46.77579,-23.68836
+b1406,Vila Caiúba,vila-caiuba,-46.75578,-23.39481
+b1407,Vila Caju,vila-caju,-46.49443,-23.51486
+b1408,Vila Califórnia,vila-california,-46.55897,-23.60637
+b1409,Vila Califórnia(Zona Sul),vila-california-zona-sul,-46.70099,-23.68189
+b1410,Vila Calu,vila-calu,-46.79324,-23.73745
+b1411,Vila Campanela,vila-campanela,-46.46717,-23.54046
+b1412,Vila Campestre,vila-campestre,-46.64816,-23.65898
+b1413,Vila Campo Grande,vila-campo-grande,-46.67998,-23.68015
+b1414,Vila Canero,vila-canero,-46.57270,-23.56597
+b1415,Vila Capela,vila-capela,-46.63305,-23.67430
+b1416,Vila Caraguatá,vila-caraguata,-46.60415,-23.64609
+b1417,Vila Carbone,vila-carbone,-46.68221,-23.49275
+b1418,Vila Cardoso Franco,vila-cardoso-franco,-46.50544,-23.62038
+b1419,Vila Carioca,vila-carioca,-46.58789,-23.60499
+b1420,Vila Carlos de Campos,vila-carlos-de-campos,-46.53838,-23.53084
+b1421,Vila Carmem,vila-carmem,-46.53687,-23.58321
+b1422,Vila Carmosina,vila-carmosina,-46.45054,-23.55449
+b1423,Vila Carolina,vila-carolina,-46.44591,-23.50617
+b1424,Vila Carrão,vila-carrao,-46.54052,-23.55086
+b1425,Vila Castelo,vila-castelo,-46.67290,-23.68131
+b1426,Vila Catupia,vila-catupia,-46.71357,-23.49295
+b1427,Vila Cavaton,vila-cavaton,-46.70399,-23.48990
+b1428,Vila Caxambu,vila-caxambu,-46.45018,-23.54846
+b1429,Vila Celeste,vila-celeste,-46.65955,-23.48230
+b1430,Vila Centenário,vila-centenario,-46.53134,-23.52460
+b1431,Vila Central,vila-central,-46.55018,-23.58880
+b1432,Vila Chabilândia,vila-chabilandia,-46.40760,-23.53497
+b1433,Vila Charlote,vila-charlote,-46.55384,-23.58029
+b1434,Vila Chavantes,vila-chavantes,-46.44259,-23.51439
+b1435,Vila Chica Luisa,vila-chica-luisa,-46.75804,-23.45793
+b1436,Vila Chuca,vila-chuca,-46.45408,-23.56133
+b1437,Vila Cisper,vila-cisper,-46.49753,-23.50087
+b1438,Vila Clara,vila-clara,-46.64086,-23.67308
+b1439,Vila Clarice,vila-clarice,-46.74811,-23.46686
+b1440,Vila Cláudia,vila-claudia,-46.58724,-23.55829
+b1441,Vila Clélia,vila-clelia,-46.79252,-23.68355
+b1442,Vila Clementino,vila-clementino,-46.64680,-23.59764
+b1443,Vila Cleonice,vila-cleonice,-46.53507,-23.59057
+b1444,Vila Comercial,vila-comercial,-46.73201,-23.48876
+b1445,Vila Conceição,vila-conceicao,-46.40271,-23.52622
+b1446,Vila Conde do Pinhal,vila-conde-do-pinhal,-46.59431,-23.61793
+b1447,Vila Congonhas,vila-congonhas,-46.66165,-23.62325
+b1448,Vila Constança,vila-constanca,-46.58225,-23.47226
+b1449,Vila Continental,vila-continental,-46.65445,-23.46835
+b1450,Vila Corberi,vila-corberi,-46.46236,-23.54157
+b1451,Vila Cordeiro,vila-cordeiro,-46.69075,-23.61816
+b1452,Vila Cosmopolita,vila-cosmopolita,-46.42382,-23.56085
+b1453,Vila Costa Melo,vila-costa-melo,-46.51191,-23.51629
+b1454,Vila Cristália,vila-cristalia,-46.72202,-23.65897
+b1455,Vila Cruz das Almas,vila-cruz-das-almas,-46.69836,-23.48252
+b1456,Vila Cruzeiro,vila-cruzeiro,-46.71114,-23.64213
+b1457,Vila Cunha Bueno,vila-cunha-bueno,-46.51793,-23.60349
+b1458,Vila Curuçá,vila-curuca,-46.42253,-23.50280
+b1459,Vila da Paz,vila-da-paz,-46.69598,-23.69184
+b1460,Vila da Saúde,vila-da-saude,-46.63102,-23.61682
+b1461,Vila Dalila,vila-dalila,-46.51867,-23.54694
+b1462,Vila Dalva,vila-dalva,-46.76337,-23.56751
+b1463,Vila Damaceno,vila-damaceno,-46.76168,-23.67675
+b1464,Vila Danubio Azul,vila-danubio-azul,-46.44293,-23.52036
+b1465,Vila Darli,vila-darli,-46.54970,-23.59008
+b1466,Vila das Belezas,vila-das-belezas,-46.74230,-23.64593
+b1467,Vila das Mercês,vila-das-merces,-46.60927,-23.62268
+b1468,Vila Deodoro,vila-deodoro,-46.62099,-23.57714
+b1469,Vila Dinorah,vila-dinorah,-46.75321,-23.56470
+b1470,Vila Dionisia,vila-dionisia,-46.66298,-23.46542
+b1471,Vila Diva (Zona Leste),vila-diva-zona-leste,-46.56290,-23.57096
+b1472,Vila Diva (Zona Norte),vila-diva-zona-norte,-46.67127,-23.50121
+b1473,Vila Divina Pastora,vila-divina-pastora,-46.54097,-23.59456
+b1474,Vila do Bosque,vila-do-bosque,-46.62978,-23.62033
+b1475,Vila do Castelo,vila-do-castelo,-46.67058,-23.67706
+b1476,Vila do Encontro,vila-do-encontro,-46.63957,-23.65295
+b1477,Vila do Sol,vila-do-sol,-46.78297,-23.73434
+b1478,Vila Dom Pedro I,vila-dom-pedro-i,-46.61298,-23.59865
+b1479,Vila Dom Pedro II,vila-dom-pedro-ii,-46.60394,-23.48969
+b1480,Vila Domitila,vila-domitila,-46.51011,-23.51306
+b1481,Vila Dona Augusta,vila-dona-augusta,-46.59253,-23.44330
+b1482,Vila Dona Meta,vila-dona-meta,-46.76054,-23.67772
+b1483,Vila Dona Sara,vila-dona-sara,-46.51643,-23.56647
+b1484,Vila Dorna,vila-dorna,-46.59406,-23.44538
+b1485,Vila dos Andradas,vila-dos-andradas,-46.66839,-23.69067
+b1486,Vila dos Andrades,vila-dos-andrades,-46.66783,-23.47630
+b1487,Vila dos Minérios,vila-dos-minerios,-46.53963,-23.59631
+b1488,Vila dos Palmares,vila-dos-palmares,-46.80687,-23.44143
+b1489,Vila dos Remédios,vila-dos-remedios,-46.75188,-23.51541
+b1490,Vila Doutor Eiras,vila-doutor-eiras,-46.43892,-23.49602
+b1491,Vila Duarte,vila-duarte,-46.70914,-23.47992
+b1492,Vila Ede,vila-ede,-46.59219,-23.49315
+b1493,Vila Elias Nigri,vila-elias-nigri,-46.67508,-23.47418
+b1494,Vila Elvira,vila-elvira,-46.70594,-23.64248
+b1495,Vila Elze,vila-elze,-46.52737,-23.60862
+b1496,Vila Ema,vila-ema,-46.54219,-23.58622
+b1497,Vila Emir,vila-emir,-46.67458,-23.70179
+b1498,Vila Erna,vila-erna,-46.65989,-23.66599
+b1499,Vila Ernesto,vila-ernesto,-46.74246,-23.64074
+b1500,Vila Escolar,vila-escolar,-46.39906,-23.50527
+b1501,Vila Espanhola,vila-espanhola,-46.66937,-23.48342
+b1502,Vila Esperança,vila-esperanca,-46.52491,-23.52690
+b1503,Vila Ester,vila-ester,-46.46447,-23.62099
+b1504,Vila Ester (Zona Norte),vila-ester-zona-norte,-46.64422,-23.50099
+b1505,Vila Euthalia,vila-euthalia,-46.52415,-23.54629
+b1506,Vila Fachini,vila-fachini,-46.63096,-23.65932
+b1507,Vila Fanton,vila-fanton,-46.73727,-23.40261
+b1508,Vila Fátima,vila-fatima,-46.52003,-23.59691
+b1509,Vila Fazzeoni,vila-fazzeoni,-46.77742,-23.67178
+b1510,Vila Feliz,vila-feliz,-46.52796,-23.51505
+b1511,Vila Fernandes,vila-fernandes,-46.53585,-23.55998
+b1512,Vila Fiat Lux,vila-fiat-lux,-46.72268,-23.50878
+b1513,Vila Fidalgo,vila-fidalgo,-46.58924,-23.44390
+b1514,Vila Fidelis Ribeiro,vila-fidelis-ribeiro,-46.50806,-23.51111
+b1515,Vila Firmiano Pinto,vila-firmiano-pinto,-46.61944,-23.59843
+b1516,Vila Formosa,vila-formosa,-46.53632,-23.56687
+b1517,Vila Franca,vila-franca,-46.74584,-23.63715
+b1518,Vila Franci,vila-franci,-46.51106,-23.50642
+b1519,Vila Francos,vila-francos,-46.67290,-23.46605
+b1520,Vila Friburgo,vila-friburgo,-46.70510,-23.69104
+b1521,Vila Frugoli,vila-frugoli,-46.49977,-23.51790
+b1522,Vila Fukuya,vila-fukuya,-46.40116,-23.53274
+b1523,Vila Gabriel,vila-gabriel,-46.67844,-23.47626
+b1524,Vila Gea,vila-gea,-46.69076,-23.67461
+b1525,Vila Genioli,vila-genioli,-46.71352,-23.49020
+b1526,Vila Germinal,vila-germinal,-46.59015,-23.46490
+b1527,Vila Gertrudes,vila-gertrudes,-46.71225,-23.66050
+b1528,Vila Gil,vila-gil,-46.70142,-23.78537
+b1529,Vila Gilda,vila-gilda,-46.75596,-23.72275
+b1530,Vila Giordano,vila-giordano,-46.44121,-23.50002
+b1531,Vila Gomes,vila-gomes,-46.73451,-23.57601
+b1532,Vila Gomes Cardim,vila-gomes-cardim,-46.56821,-23.54819
+b1533,Vila Gouveia,vila-gouveia,-46.65716,-23.48733
+b1534,Vila Graciosa,vila-graciosa,-46.56474,-23.57925
+b1535,Vila Granada,vila-granada,-46.51739,-23.52013
+b1536,Vila Graziela,vila-graziela,-46.75207,-23.55210
+b1537,Vila Guaca,vila-guaca,-46.63667,-23.48182
+b1538,Vila Guacuri,vila-guacuri,-46.63119,-23.69846
+b1539,Vila Guaraciaba,vila-guaraciaba,-46.50480,-23.48054
+b1540,Vila Guarani (Z Sul),vila-guarani-z-sul,-46.63569,-23.63888
+b1541,Vila Guarani(Zona Leste),vila-guarani-zona-leste,-46.53401,-23.58007
+b1542,Vila Guedes,vila-guedes,-46.74111,-23.48670
+b1543,Vila Guilherme,vila-guilherme,-46.60865,-23.51661
+b1544,Vila Guilhermina,vila-guilhermina,-46.51559,-23.53344
+b1545,Vila Guiomar,vila-guiomar,-46.79674,-23.73101
+b1546,Vila Gumercindo,vila-gumercindo,-46.62107,-23.60512
+b1547,Vila Gustavo,vila-gustavo,-46.59816,-23.47909
+b1548,Vila Hamburguesa,vila-hamburguesa,-46.73139,-23.54451
+b1549,Vila Hebe,vila-hebe,-46.67294,-23.47644
+b1550,Vila Helena,vila-helena,-46.41818,-23.48613
+b1551,Vila Heliópolis,vila-heliopolis,-46.59311,-23.61569
+b1552,Vila Hermínia,vila-herminia,-46.70853,-23.47535
+b1553,Vila Homero,vila-homero,-46.76116,-23.45145
+b1554,Vila Hortência,vila-hortencia,-46.41047,-23.56542
+b1555,Vila Icarai,vila-icarai,-46.69817,-23.46379
+b1556,Vila Ida,vila-ida,-46.71035,-23.53980
+b1557,Vila Iguaçu,vila-iguacu,-46.53154,-23.61407
+b1558,Vila Império,vila-imperio,-46.65400,-23.66975
+b1559,Vila Inácio,vila-inacio,-46.76466,-23.40483
+b1560,Vila Inah,vila-inah,-46.72480,-23.59201
+b1561,Vila Independência,vila-independencia,-46.59146,-23.59396
+b1562,Vila Independente,vila-independente,-46.39654,-23.53364
+b1563,Vila Indiana,vila-indiana,-46.72719,-23.57098
+b1564,Vila Industrial,vila-industrial,-46.53579,-23.60820
+b1565,Vila Inglesa,vila-inglesa,-46.67492,-23.66350
+b1566,Vila Invernada,vila-invernada,-46.56270,-23.56670
+b1567,Vila Iolanda II,vila-iolanda-ii,-46.38686,-23.57960
+b1568,Vila Iolanda(Lajeado),vila-iolanda-lajeado,-46.40187,-23.53703
+b1569,Vila Iório,vila-iorio,-46.70697,-23.48565
+b1570,Vila Ipojuca,vila-ipojuca,-46.70593,-23.53456
+b1571,Vila Irmãos Arnoni,vila-irmaos-arnoni,-46.62545,-23.44018
+b1572,Vila Isa,vila-isa,-46.69162,-23.66988
+b1573,Vila Isabel,vila-isabel,-46.69865,-23.46271
+b1574,Vila Isabel (Parelheiros),vila-isabel-parelheiros,-46.65564,-23.86399
+b1575,Vila Isolina Mazzei,vila-isolina-mazzei,-46.60147,-23.49608
+b1576,Vila Itaberaba,vila-itaberaba,-46.69499,-23.46296
+b1577,Vila Itaim,vila-itaim,-46.39376,-23.48751
+b1578,Vila Ivg,vila-ivg,-46.53373,-23.60188
+b1579,Vila Ivone,vila-ivone,-46.55158,-23.57961
+b1580,Vila Jacuí,vila-jacui,-46.45314,-23.50306
+b1581,Vila Jaguara,vila-jaguara,-46.74446,-23.51356
+b1582,Vila Jaguari,vila-jaguari,-46.75541,-23.47832
+b1583,Vila Jaraguá,vila-jaragua,-46.76715,-23.45618
+b1584,Vila Joaniza,vila-joaniza,-46.65960,-23.67345
+b1585,Vila João Batista,vila-joao-batista,-46.70005,-23.46495
+b1586,Vila Julio Cesar,vila-julio-cesar,-46.69507,-23.48787
+b1587,Vila Jurema,vila-jurema,-46.37461,-23.51140
+b1588,Vila Jussara,vila-jussara,-46.44401,-23.53596
+b1589,Vila Klaunig,vila-klaunig,-46.44563,-23.54725
+b1590,Vila Lageado,vila-lageado,-46.75420,-23.55363
+b1591,Vila Laís,vila-lais,-46.53698,-23.51763
+b1592,Vila Lar Nacional,vila-lar-nacional,-46.50777,-23.60289
+b1593,Vila Leme,vila-leme,-46.57288,-23.56886
+b1594,Vila Leonor,vila-leonor,-46.59717,-23.50225
+b1595,Vila Leopoldina,vila-leopoldina,-46.73643,-23.53158
+b1596,Vila Libanesa,vila-libanesa,-46.57652,-23.57477
+b1597,Vila Lisboa,vila-lisboa,-46.70090,-23.69135
+b1598,Vila Liviero,vila-liviero,-46.59064,-23.64488
+b1599,Vila Londrina,vila-londrina,-46.53805,-23.51092
+b1600,Vila Lourdes,vila-lourdes,-46.39933,-23.52872
+b1601,Vila Lúcia,vila-lucia,-46.57164,-23.59361
+b1602,Vila Lúcia Elvira,vila-lucia-elvira,-46.57443,-23.56350
+b1603,Vila Luzimar,vila-luzimar,-46.39740,-23.52018
+b1604,Vila Macedópolis,vila-macedopolis,-46.55275,-23.59492
+b1605,Vila Madalena,vila-madalena,-46.70427,-23.54492
+b1606,Vila Mafra,vila-mafra,-46.54811,-23.55854
+b1607,Vila Mangalot,vila-mangalot,-46.74475,-23.50207
+b1608,Vila Mara,vila-mara,-46.41261,-23.47772
+b1609,Vila Maracanã,vila-maracana,-46.75211,-23.64966
+b1610,Vila Marari,vila-marari,-46.66340,-23.66875
+b1611,Vila Marcelo,vila-marcelo,-46.72308,-23.79761
+b1612,Vila Margareth,vila-margareth,-46.39509,-23.51225
+b1613,Vila Margarida,vila-margarida,-46.54717,-23.57896
+b1614,Vila Maria,vila-maria,-46.58503,-23.51766
+b1615,Vila Maria Alta,vila-maria-alta,-46.58774,-23.50512
+b1616,Vila Maria Baixa,vila-maria-baixa,-46.59279,-23.52621
+b1617,Vila Maria Eugenia,vila-maria-eugenia,-46.75213,-23.49082
+b1618,Vila Maria Luisa,vila-maria-luisa,-46.67818,-23.49139
+b1619,Vila Maria Trindade,vila-maria-trindade,-46.70756,-23.47862
+b1620,Vila Maria Zélia,vila-maria-zelia,-46.59772,-23.53266
+b1621,Vila Mariana,vila-mariana,-46.64168,-23.58456
+b1622,Vila Marieta,vila-marieta,-46.52348,-23.51782
+b1623,Vila Marilena,vila-marilena,-46.41557,-23.55543
+b1624,Vila Marina,vila-marina,-46.70344,-23.48140
+b1625,Vila Mariza Mazzei,vila-mariza-mazzei,-46.63508,-23.48434
+b1626,Vila Marte,vila-marte,-46.59936,-23.62069
+b1627,Vila Mascote,vila-mascote,-46.66750,-23.64577
+b1628,Vila Matias,vila-matias,-46.52530,-23.57772
+b1629,Vila Matilde,vila-matilde,-46.52878,-23.54138
+b1630,Vila Mazzei,vila-mazzei,-46.60271,-23.47335
+b1631,Vila Medeiros,vila-medeiros,-46.58280,-23.49032
+b1632,Vila Mendes,vila-mendes,-46.53012,-23.61248
+b1633,Vila Mercedes,vila-mercedes,-46.54805,-23.58560
+b1634,Vila Mesquita,vila-mesquita,-46.54153,-23.50885
+b1635,Vila Miami,vila-miami,-46.52655,-23.60578
+b1636,Vila Michelina,vila-michelina,-46.75038,-23.67400
+b1637,Vila Minerva,vila-minerva,-46.41410,-23.54072
+b1638,Vila Mira,vila-mira,-46.65067,-23.65245
+b1639,Vila Mirante,vila-mirante,-46.72431,-23.46643
+b1640,Vila Miriam,vila-miriam,-46.70980,-23.48187
+b1641,Vila Mirim,vila-mirim,-46.48211,-23.51683
+b1642,Vila Missionária,vila-missionaria,-46.64979,-23.68961
+b1643,Vila Moinho Velho,vila-moinho-velho,-46.60423,-23.61292
+b1644,Vila Monte Alegre,vila-monte-alegre,-46.63157,-23.62767
+b1645,Vila Monte Santo,vila-monte-santo,-46.47192,-23.50638
+b1646,Vila Monumento,vila-monumento,-46.61230,-23.57317
+b1647,Vila Moraes,vila-moraes,-46.61800,-23.63872
+b1648,Vila Moreira,vila-moreira,-46.56134,-23.52619
+b1649,Vila Morgadouro,vila-morgadouro,-46.39680,-23.50895
+b1650,Vila Morse,vila-morse,-46.72757,-23.59731
+b1651,Vila Morumbi,vila-morumbi,-46.70570,-23.61261
+b1652,Vila Nair,vila-nair,-46.60903,-23.60728
+b1653,Vila Nancy,vila-nancy,-46.41069,-23.53368
+b1654,Vila Narciso,vila-narciso,-46.66824,-23.74967
+b1655,Vila Nascente,vila-nascente,-46.67905,-23.75783
+b1656,Vila Natal,vila-natal,-46.62481,-23.89890
+b1657,Vila Natália,vila-natalia,-46.59859,-23.62427
+b1658,Vila Neila,vila-neila,-46.39487,-23.49601
+b1659,Vila Nelson,vila-nelson,-46.58793,-23.46365
+b1660,Vila Nhocune,vila-nhocune,-46.49718,-23.54625
+b1661,Vila Nilo,vila-nilo,-46.58022,-23.46073
+b1662,Vila Nilva,vila-nilva,-46.76170,-23.50298
+b1663,Vila Nina,vila-nina,-46.69286,-23.47640
+b1664,Vila Nitro Operária,vila-nitro-operaria,-46.43686,-23.49444
+b1665,Vila Nivi,vila-nivi,-46.58881,-23.47961
+b1666,Vila Noca,vila-noca,-46.65554,-23.62229
+b1667,Vila Norma,vila-norma,-46.47616,-23.50762
+b1668,Vila Nossa Senhora Aparecida,vila-nossa-senhora-aparecida,-46.74543,-23.62747
+b1669,Vila Nossa Senhora do Retiro,vila-nossa-senhora-do-retiro,-46.72254,-23.47387
+b1670,Vila Nova,vila-nova,-46.53232,-23.59211
+b1671,Vila Nova Alba,vila-nova-alba,-46.74998,-23.57245
+b1672,Vila Nova Cachoeirinha,vila-nova-cachoeirinha,-46.66314,-23.47254
+b1673,Vila Nova Caledônia,vila-nova-caledonia,-46.67373,-23.64888
+b1674,Vila Nova Carolina,vila-nova-carolina,-46.57355,-23.46216
+b1675,Vila Nova Conceição,vila-nova-conceicao,-46.66949,-23.59355
+b1676,Vila Nova Curuçá,vila-nova-curuca,-46.42183,-23.51798
+b1677,Vila Nova das Belezas,vila-nova-das-belezas,-46.74612,-23.64284
+b1678,Vila Nova Esperança,vila-nova-esperanca,-46.80358,-23.60830
+b1679,Vila Nova Galvão,vila-nova-galvao,-46.57178,-23.45144
+b1680,Vila Nova Jaguaré,vila-nova-jaguare,-46.74251,-23.54615
+b1681,Vila Nova Manchester,vila-nova-manchester,-46.53242,-23.54556
+b1682,Vila Nova Mazzei,vila-nova-mazzei,-46.59711,-23.46146
+b1683,Vila Nova Parada,vila-nova-parada,-46.71559,-23.43699
+b1684,Vila Nova Pauliceia,vila-nova-pauliceia,-46.52885,-23.60134
+b1685,Vila Nova Pirajussara,vila-nova-pirajussara,-46.75100,-23.62502
+b1686,Vila Nova Savoia,vila-nova-savoia,-46.51721,-23.54145
+b1687,Vila Nova Teresa,vila-nova-teresa,-46.49532,-23.48696
+b1688,Vila Nova Utinga,vila-nova-utinga,-46.52639,-23.61078
+b1689,Vila Nova York,vila-nova-york,-46.50688,-23.57751
+b1690,Vila Odete,vila-odete,-46.41099,-23.53582
+b1691,Vila Olga,vila-olga,-46.75180,-23.61229
+b1692,Vila Olímpia,vila-olimpia,-46.67888,-23.59896
+b1693,Vila Olinda,vila-olinda,-46.53881,-23.57749
+b1694,Vila Oratório,vila-oratorio,-46.57558,-23.57043
+b1695,Vila Paiva,vila-paiva,-46.60587,-23.50197
+b1696,Vila Palmeiras,vila-palmeiras,-46.68663,-23.49662
+b1697,Vila Paranaguá,vila-paranagua,-46.47416,-23.50175
+b1698,Vila Parque Jabaquara,vila-parque-jabaquara,-46.64273,-23.64686
+b1699,Vila Patrimonial,vila-patrimonial,-46.63796,-23.67635
+b1700,Vila Paulicéia,vila-pauliceia,-46.61420,-23.48746
+b1701,Vila Paulista,vila-paulista,-46.66288,-23.64179
+b1702,Vila Paulista I,vila-paulista-i,-46.41121,-23.58077
+b1703,Vila Paulista II,vila-paulista-ii,-46.40416,-23.57611
+b1704,Vila Paulistana,vila-paulistana,-46.59191,-23.45354
+b1705,Vila Paulistania,vila-paulistania,-46.53163,-23.50202
+b1706,Vila Paulo Silas,vila-paulo-silas,-46.54564,-23.59081
+b1707,Vila Pedra Branca,vila-pedra-branca,-46.64177,-23.45660
+b1708,Vila Pedrosa,vila-pedrosa,-46.59512,-23.48516
+b1709,Vila Pedroso,vila-pedroso,-46.45119,-23.49436
+b1710,Vila Penteado,vila-penteado,-46.68066,-23.47020
+b1711,Vila Pereira Barreto,vila-pereira-barreto,-46.72026,-23.49007
+b1712,Vila Pereira Cerca,vila-pereira-cerca,-46.71140,-23.49442
+b1713,Vila Perus,vila-perus,-46.77990,-23.41091
+b1714,Vila Piauí,vila-piaui,-46.75900,-23.50338
+b1715,Vila Picinin,vila-picinin,-46.70863,-23.49069
+b1716,Vila Pierina,vila-pierina,-46.52826,-23.51201
+b1717,Vila Piracicaba,vila-piracicaba,-46.42992,-23.47853
+b1718,Vila Pirajussara,vila-pirajussara,-46.77523,-23.63815
+b1719,Vila Pirituba,vila-pirituba,-46.74303,-23.48121
+b1720,Vila Pita,vila-pita,-46.62643,-23.46529
+b1721,Vila Plana,vila-plana,-46.73945,-23.64050
+b1722,Vila Polopoli,vila-polopoli,-46.74684,-23.57555
+b1723,Vila Pompéia,vila-pompeia,-46.68964,-23.53352
+b1724,Vila Ponte Rasa,vila-ponte-rasa,-46.48495,-23.50994
+b1725,Vila Popular,vila-popular,-46.40543,-23.55468
+b1726,Vila Portugal,vila-portugal,-46.71769,-23.49571
+b1727,Vila Portuguesa,vila-portuguesa,-46.69376,-23.48044
+b1728,Vila Prado,vila-prado,-46.67502,-23.49580
+b1729,Vila Praia,vila-praia,-46.74384,-23.61907
+b1730,Vila Prel,vila-prel,-46.75113,-23.64721
+b1731,Vila Primavera,vila-primavera,-46.52782,-23.58969
+b1732,Vila Princesa Isabel,vila-princesa-isabel,-46.41777,-23.54798
+b1733,Vila Progredior,vila-progredior,-46.71822,-23.59089
+b1734,Vila Progresso (Zona Leste),vila-progresso-zona-leste,-46.43809,-23.52167
+b1735,Vila Progresso (Zona Norte),vila-progresso-zona-norte,-46.70621,-23.47363
+b1736,Vila Progresso (Zona Sul),vila-progresso-zona-sul,-46.70152,-23.72877
+b1737,Vila Prudente,vila-prudente,-46.57766,-23.58080
+b1738,Vila Quintana,vila-quintana,-46.70524,-23.74260
+b1739,Vila Ramos,vila-ramos,-46.68058,-23.48070
+b1740,Vila Raquel,vila-raquel,-46.44235,-23.51865
+b1741,Vila Ré,vila-re,-46.49993,-23.52560
+b1742,Vila Regente Feijó,vila-regente-feijo,-46.57263,-23.55826
+b1743,Vila Regina,vila-regina,-46.70525,-23.47760
+b1744,Vila Regina ( Zona Leste),vila-regina-zona-leste,-46.45901,-23.52927
+b1745,Vila Reis,vila-reis,-46.45045,-23.51139
+b1746,Vila Renato (Zona Leste),vila-renato-zona-leste,-46.50856,-23.61715
+b1747,Vila Renato (Zona Norte),vila-renato-zona-norte,-46.71906,-23.47107
+b1748,Vila Represa,vila-represa,-46.72559,-23.72757
+b1749,Vila Ribeiro de Barros,vila-ribeiro-de-barros,-46.74044,-23.52101
+b1750,Vila Rica,vila-rica,-46.52113,-23.58202
+b1751,Vila Rio Branco,vila-rio-branco,-46.49389,-23.51138
+b1752,Vila Robertina,vila-robertina,-46.47629,-23.49833
+b1753,Vila Romana,vila-romana,-46.69760,-23.52871
+b1754,Vila Romano,vila-romano,-46.68428,-23.67418
+b1755,Vila Romero,vila-romero,-46.64809,-23.48720
+b1756,Vila Roque,vila-roque,-46.65186,-23.47833
+b1757,Vila Rosa,vila-rosa,-46.62882,-23.45909
+b1758,Vila Rosa Molla,vila-rosa-molla,-46.53903,-23.61101
+b1759,Vila Rosaria,vila-rosaria,-46.43651,-23.50049
+b1760,Vila Roschel,vila-roschel,-46.72824,-23.84297
+b1761,Vila Roseira II,vila-roseira-ii,-46.39181,-23.56242
+b1762,Vila Rosina,vila-rosina,-46.79390,-23.68482
+b1763,Vila Rubi,vila-rubi,-46.69614,-23.72729
+b1764,Vila Rui Barbosa,vila-rui-barbosa,-46.52395,-23.51156
+b1765,Vila Sabrina,vila-sabrina,-46.57124,-23.48963
+b1766,Vila Salete,vila-salete,-46.52920,-23.51782
+b1767,Vila Sampaio,vila-sampaio,-46.50827,-23.50971
+b1768,Vila Santa Catarina,vila-santa-catarina,-46.65742,-23.65015
+b1769,Vila Santa Clara,vila-santa-clara,-46.56000,-23.57698
+b1770,Vila Santa Cruz,vila-santa-cruz,-46.72678,-23.40160
+b1771,Vila Santa Cruz (Zona Leste),vila-santa-cruz-zona-leste,-46.41171,-23.54693
+b1772,Vila Santa Delfina,vila-santa-delfina,-46.70543,-23.50543
+b1773,Vila Santa Edwiges,vila-santa-edwiges,-46.75603,-23.51473
+b1774,Vila Santa Eulalia,vila-santa-eulalia,-46.61347,-23.58094
+b1775,Vila Santa Inês,vila-santa-ines,-46.46754,-23.49320
+b1776,Vila Santa Isabel,vila-santa-isabel,-46.53709,-23.55797
+b1777,Vila Santa Lúcia,vila-santa-lucia,-46.76596,-23.68775
+b1778,Vila Santa Maria,vila-santa-maria,-46.67193,-23.49044
+b1779,Vila Santa Teresa (Zona Leste),vila-santa-teresa-zona-leste,-46.49323,-23.53860
+b1780,Vila Santa Teresa (Zona Sul),vila-santa-teresa-zona-sul,-46.60324,-23.65252
+b1781,Vila Santa Teresinha,vila-santa-teresinha,-46.43203,-23.53621
+b1782,Vila Santa Terezinha (Zona Norte),vila-santa-terezinha-zona-norte,-46.59047,-23.47082
+b1783,Vila Santa Virginia,vila-santa-virginia,-46.53729,-23.58699
+b1784,Vila Santana,vila-santana,-46.53284,-23.51878
+b1785,Vila Santista,vila-santista,-46.67012,-23.49430
+b1786,Vila Santo Antônio,vila-santo-antonio,-46.69529,-23.71006
+b1787,Vila Santo Estéfano,vila-santo-estefano,-46.62334,-23.62753
+b1788,Vila Santo Estevão,vila-santo-estevao,-46.55625,-23.55287
+b1789,Vila Santo Henrique,vila-santo-henrique,-46.54470,-23.50709
+b1790,Vila Santos,vila-santos,-46.64757,-23.45374
+b1791,Vila São Camilo,vila-sao-camilo,-46.58769,-23.48419
+b1792,Vila São Domingos,vila-sao-domingos,-46.75281,-23.57997
+b1793,Vila São Francisco,vila-sao-francisco,-46.75824,-23.55659
+b1794,Vila São Francisco (Zona Leste),vila-sao-francisco-zona-leste,-46.48892,-23.51831
+b1795,Vila São Francisco (Zona Sul),vila-sao-francisco-zona-sul,-46.70000,-23.62866
+b1796,Vila São Geraldo,vila-sao-geraldo,-46.54409,-23.51857
+b1797,Vila São José (Cidade Dutra),vila-sao-jose-cidade-dutra,-46.70263,-23.74139
+b1798,Vila São José (Guaianazes),vila-sao-jose-guaianazes,-46.40951,-23.55557
+b1799,Vila São José (Ipiranga),vila-sao-jose-ipiranga,-46.61648,-23.58842
+b1800,Vila São José (Itaim Paulista),vila-sao-jose-itaim-paulista,-46.39586,-23.51090
+b1801,Vila São Judas,vila-sao-judas,-46.75129,-23.68210
+b1802,Vila São Luís(Zona Oeste),vila-sao-luis-zona-oeste,-46.74179,-23.57120
+b1803,Vila São Nicolau,vila-sao-nicolau,-46.53392,-23.61274
+b1804,Vila São Paulo,vila-sao-paulo,-46.67056,-23.65751
+b1805,Vila São Pedro,vila-sao-pedro,-46.68675,-23.67016
+b1806,Vila São Silvestre,vila-sao-silvestre,-46.76059,-23.56083
+b1807,Vila São Silvestre (Zona Leste),vila-sao-silvestre-zona-leste,-46.44366,-23.49779
+b1808,Vila São Vicente,vila-sao-vicente,-46.69550,-23.49536
+b1809,Vila Sapopemba,vila-sapopemba,-46.50895,-23.60198
+b1810,Vila Seabra,vila-seabra,-46.40446,-23.48924
+b1811,Vila Sérgio,vila-sergio,-46.39736,-23.50597
+b1812,Vila Serralheiro,vila-serralheiro,-46.69557,-23.47206
+b1813,Vila Silva Teles,vila-silva-teles,-46.40413,-23.49908
+b1814,Vila Sílvia,vila-silvia,-46.50398,-23.49365
+b1815,Vila Simone,vila-simone,-46.40383,-23.50335
+b1816,Vila Sinhá,vila-sinha,-46.44125,-23.50170
+b1817,Vila Siqueira (Zona Leste),vila-siqueira-zona-leste,-46.45491,-23.49606
+b1818,Vila Siqueira (Zona Norte),vila-siqueira-zona-norte,-46.67842,-23.50022
+b1819,Vila Sirene,vila-sirene,-46.53061,-23.59775
+b1820,Vila Siria,vila-siria,-46.47633,-23.51081
+b1821,Vila Socorro,vila-socorro,-46.71790,-23.66340
+b1822,Vila Sofia,vila-sofia,-46.69264,-23.65874
+b1823,Vila Solange,vila-solange,-46.42046,-23.55157
+b1824,Vila Sônia,vila-sonia,-46.73304,-23.59550
+b1825,Vila Souza,vila-souza,-46.67297,-23.47037
+b1826,Vila Suiça,vila-suica,-46.47258,-23.51950
+b1827,Vila Sulina,vila-sulina,-46.78208,-23.44664
+b1828,Vila Suzana,vila-suzana,-46.73623,-23.61849
+b1829,Vila Talarico,vila-talarico,-46.51146,-23.54419
+b1830,Vila Taquari,vila-taquari,-46.45351,-23.52475
+b1831,Vila Teresinha,vila-teresinha,-46.69583,-23.45698
+b1832,Vila Tiradentes,vila-tiradentes,-46.75125,-23.57817
+b1833,Vila Tolstoi,vila-tolstoi,-46.52436,-23.60001
+b1834,Vila Tramontano,vila-tramontano,-46.71082,-23.61532
+b1835,Vila Uberabinha,vila-uberabinha,-46.67153,-23.60204
+b1836,Vila União (Zona Leste),vila-uniao-zona-leste,-46.48303,-23.52331
+b1837,Vila União(Zona Norte),vila-uniao-zona-norte,-46.70580,-23.50266
+b1838,Vila Universitária,vila-universitaria,-46.74313,-23.57360
+b1839,Vila Ursulina,vila-ursulina,-46.71264,-23.50558
+b1840,Vila Valdemar,vila-valdemar,-46.39735,-23.50466
+b1841,Vila Vasconcelos,vila-vasconcelos,-46.74577,-23.57380
+b1842,Vila Vera,vila-vera,-46.60411,-23.62080
+b1843,Vila Verde,vila-verde,-46.44749,-23.51750
+b1844,Vila Vermelha,vila-vermelha,-46.60050,-23.62768
+b1845,Vila Vessoni,vila-vessoni,-46.44137,-23.50367
+b1846,Vila Virginia,vila-virginia,-46.52876,-23.59537
+b1847,Vila Vitório Mazzei,vila-vitorio-mazzei,-46.62462,-23.47173
+b1848,Vila Yara,vila-yara,-46.70934,-23.47020
+b1849,Vila Zat,vila-zat,-46.71401,-23.47665
+b1850,Vila Zefira,vila-zefira,-46.41037,-23.54936
+b1851,Vila Zelina,vila-zelina,-46.57569,-23.59107
+b1852,Vila Zilda (Tatuapé),vila-zilda-tatuape,-46.56545,-23.53574
+b1853,Vila Zilda (Zona Norte),vila-zilda-zona-norte,-46.59076,-23.44292
+b1854,Vila Zulmira,vila-zulmira,-46.74555,-23.48645

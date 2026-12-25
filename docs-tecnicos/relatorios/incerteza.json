@@ -1,0 +1,37 @@
+{
+ "natureza": "índice heurístico por regras; não é probabilidade",
+ "lado_celula_m": 250,
+ "passo_contorno_m": 50,
+ "alta": {
+  "celulas": 6395,
+  "area_km2": 398.1,
+  "area_pct": 26.2
+ },
+ "moderada": {
+  "celulas": 5262,
+  "area_km2": 320.8,
+  "area_pct": 21.1
+ },
+ "baixa": {
+  "celulas": 6559,
+  "area_km2": 398.3,
+  "area_pct": 26.2
+ },
+ "insuficiente": {
+  "celulas": 6990,
+  "area_km2": 405.3,
+  "area_pct": 26.6
+ },
+ "bairros": {
+  "alta": 314,
+  "moderada": 1224,
+  "baixa": 222,
+  "insuficiente": 94
+ },
+ "contorno_pct": {
+  "alta": 27.1,
+  "moderada": 38.4,
+  "baixa": 18.3,
+  "insuficiente": 16.2
+ }
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "nome": "Jardins",
+  "tipo": "popular",
+  "bairros": [
+   "Jardim Paulista",
+   "Jardim América",
+   "Jardim Europa",
+   "Jardim Paulistano"
+  ],
+  "fonte": "Gazeta de S. Paulo; Wikipédia (en), Jardins",
+  "url": "https://en.wikipedia.org/wiki/Jardins",
+  "nota": "Região informal formada por quatro bairros postais. Não tem limite próprio."
+ },
+ {
+  "nome": "Pompeia",
+  "tipo": "grafia",
+  "bairros": [
+   "Vila Pompéia"
+  ],
+  "fonte": "Divisão postal (base de CEPs de 2018)",
+  "nota": "Nos Correios o nome é Vila Pompéia."
+ },
+ {
+  "nome": "Chácara Klabin",
+  "tipo": "imobiliario",
+  "bairros": [],
+  "referencia": "estacao:Chácara Klabin",
+  "fonte": "Prefeitura de São Paulo, Quadro Analítico Vila Mariana; ponto: GeoSampa",
+  "nota": "Não existe na divisão postal. O ponto mostrado é a estação de metrô de mesmo nome, e o bairro postal é o que contém esse ponto.",
+  "url": "https://gestaourbana.prefeitura.sp.gov.br/wp-content/uploads/2018/02/QA-VM.pdf"
+ },
+ {
+  "nome": "Panamby",
+  "tipo": "imobiliario",
+  "bairros": [],
+  "referencia": "parque:Burle Marx",
+  "fonte": "Wikipédia (en), Burle Marx Park; ponto: GeoSampa",
+  "nota": "Nome de mercado, sem limite publicado. O ponto mostrado é o Parque Burle Marx, que fica na região.",
+  "url": "https://en.wikipedia.org/wiki/Burle_Marx_Park"
+ }
+]

@@ -1,0 +1,181 @@
+{
+ "parametros": {
+  "minimo_vizinhos": 7,
+  "protege_faces": 5,
+  "k": 8,
+  "raio_m": 50.0,
+  "perto_m": 15.0,
+  "simplificar_m": 8.0,
+  "malha": [
+   [
+    60,
+    25
+   ],
+   [
+    300,
+    75
+   ],
+   [
+    null,
+    200
+   ]
+  ]
+ },
+ "faces": 244290,
+ "pontos_auxiliares": 642381,
+ "faces_rerrotuladas": 4045,
+ "segundos": {
+  "rotulagem": 21.1,
+  "voronoi": 12.7,
+  "dissolucao_e_limpeza": 8.6,
+  "simplificacao_e_gravacao": 25.3
+ },
+ "simplificacao": {
+  "0": {
+   "vertices": 543629,
+   "valida": true,
+   "area_que_troca_de_bairro_km2": 0.0,
+   "maior_mudanca_area_pct": 0.0
+  },
+  "2": {
+   "vertices": 481628,
+   "valida": true,
+   "area_que_troca_de_bairro_km2": 0.021,
+   "maior_mudanca_area_pct": 0.41
+  },
+  "4": {
+   "vertices": 432553,
+   "valida": true,
+   "area_que_troca_de_bairro_km2": 0.238,
+   "maior_mudanca_area_pct": 2.17
+  },
+  "8": {
+   "vertices": 311218,
+   "valida": true,
+   "area_que_troca_de_bairro_km2": 1.907,
+   "maior_mudanca_area_pct": 11.24
+  },
+  "12": {
+   "vertices": 246412,
+   "valida": true,
+   "area_que_troca_de_bairro_km2": 3.791,
+   "maior_mudanca_area_pct": 42.78
+  }
+ },
+ "cobertura": {
+  "poligonos": 1873,
+  "invalidos": 0,
+  "vazios": 0,
+  "vertices": 311218,
+  "componentes": 2223,
+  "multipartes": 229,
+  "area_somada_km2": 1522.5352,
+  "area_uniao_km2": 1522.5352,
+  "pares_sobrepostos_1m2": 0,
+  "area_sobreposta_km2": 0.0,
+  "lacunas_internas": 1,
+  "area_lacunas_internas_km2": 0.00027,
+  "cobertura_valida": true,
+  "area_referencia_km2": 1522.5314,
+  "area_descoberta_km2": 0.06149,
+  "area_fora_km2": 0.06529,
+  "cobertura_pct": 99.996
+ },
+ "bairros_recuperados": [
+  {
+   "bairro": "Chácara Pouso Alegre",
+   "faces": 2,
+   "enderecos": 21
+  },
+  {
+   "bairro": "Chácara São Luís",
+   "faces": 2,
+   "enderecos": 14
+  },
+  {
+   "bairro": "Conjunto dos Bancários",
+   "faces": 2,
+   "enderecos": 6
+  },
+  {
+   "bairro": "Itupu",
+   "faces": 1,
+   "enderecos": 10
+  },
+  {
+   "bairro": "Jardim Alva",
+   "faces": 2,
+   "enderecos": 13
+  },
+  {
+   "bairro": "Jardim Assunção",
+   "faces": 8,
+   "enderecos": 27
+  },
+  {
+   "bairro": "Jardim Cupecê",
+   "faces": 1,
+   "enderecos": 3
+  },
+  {
+   "bairro": "Jardim Heliomar",
+   "faces": 2,
+   "enderecos": 23
+  },
+  {
+   "bairro": "Jardim Ormendina",
+   "faces": 3,
+   "enderecos": 14
+  },
+  {
+   "bairro": "Jardim Santa Filomena",
+   "faces": 2,
+   "enderecos": 15
+  },
+  {
+   "bairro": "Vila Augusto",
+   "faces": 7,
+   "enderecos": 48
+  },
+  {
+   "bairro": "Vila Eliete",
+   "faces": 2,
+   "enderecos": 22
+  },
+  {
+   "bairro": "Vila Elisio",
+   "faces": 2,
+   "enderecos": 7
+  },
+  {
+   "bairro": "Vila Germaine",
+   "faces": 3,
+   "enderecos": 18
+  },
+  {
+   "bairro": "Vila Malvina",
+   "faces": 2,
+   "enderecos": 28
+  },
+  {
+   "bairro": "Vila Morro Grande",
+   "faces": 2,
+   "enderecos": 22
+  },
+  {
+   "bairro": "Vila Nogueira",
+   "faces": 2,
+   "enderecos": 25
+  },
+  {
+   "bairro": "Vila Stela",
+   "faces": 1,
+   "enderecos": 1
+  },
+  {
+   "bairro": "Vila Vanda",
+   "faces": 3,
+   "enderecos": 20
+  }
+ ]
+}

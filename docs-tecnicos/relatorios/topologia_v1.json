@@ -1,0 +1,52 @@
+{
+ "parametros": {
+  "encaixe_m": 0.5,
+  "lacuna_m": 40.0
+ },
+ "antes": {
+  "poligonos": 1854,
+  "invalidos": 0,
+  "vazios": 0,
+  "vertices": 134746,
+  "componentes": 2229,
+  "multipartes": 247,
+  "area_somada_km2": 1523.934,
+  "area_uniao_km2": 1523.1473,
+  "pares_sobrepostos_1m2": 4879,
+  "area_sobreposta_km2": 0.78672,
+  "lacunas_internas": 6777,
+  "area_lacunas_internas_km2": 1.67397,
+  "cobertura_valida": false,
+  "area_referencia_km2": 1523.8722,
+  "area_descoberta_km2": 0.75791,
+  "area_fora_km2": 0.033,
+  "cobertura_pct": 99.9503
+ },
+ "depois": {
+  "poligonos": 1854,
+  "invalidos": 0,
+  "vazios": 0,
+  "vertices": 142312,
+  "componentes": 2233,
+  "multipartes": 252,
+  "area_somada_km2": 1524.1072,
+  "area_uniao_km2": 1524.1072,
+  "pares_sobrepostos_1m2": 0,
+  "area_sobreposta_km2": 0.0,
+  "lacunas_internas": 0,
+  "area_lacunas_internas_km2": 0.0,
+  "cobertura_valida": true,
+  "area_referencia_km2": 1523.8722,
+  "area_descoberta_km2": 0.01062,
+  "area_fora_km2": 0.24559,
+  "cobertura_pct": 99.9993
+ },
+ "alteracao": {
+  "bairros_com_mudanca_de_area_acima_de_1pct": 108,
+  "maior_mudanca_de_area_pct": 10.301,
+  "mudanca_mediana_pct": 0.0891,
+  "area_total_alterada_km2": 1.7573,
+  "hausdorff_mediana_m": 4.18,
+  "hausdorff_max_m": 1815.72
+ }
+}

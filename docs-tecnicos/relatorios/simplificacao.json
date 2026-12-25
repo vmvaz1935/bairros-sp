@@ -1,0 +1,113 @@
+{
+ "escolhida_m": 3.0,
+ "comparacao": [
+  {
+   "modo": "conjunta",
+   "tolerancia_m": 0,
+   "vertices": 142312,
+   "lacunas": 0,
+   "sobreposicoes": 0,
+   "valida": true,
+   "variacao_area_mediana_pct": 0.0,
+   "variacao_area_max_pct": 0.0,
+   "hausdorff_p95_m": 0.0,
+   "segundos": 2.53
+  },
+  {
+   "modo": "conjunta",
+   "tolerancia_m": 1,
+   "vertices": 136246,
+   "lacunas": 0,
+   "sobreposicoes": 0,
+   "valida": true,
+   "variacao_area_mediana_pct": 0.0,
+   "variacao_area_max_pct": 0.026,
+   "hausdorff_p95_m": 0.06,
+   "segundos": 2.66
+  },
+  {
+   "modo": "conjunta",
+   "tolerancia_m": 2,
+   "vertices": 134660,
+   "lacunas": 0,
+   "sobreposicoes": 0,
+   "valida": true,
+   "variacao_area_mediana_pct": 0.0002,
+   "variacao_area_max_pct": 0.17,
+   "hausdorff_p95_m": 0.33,
+   "segundos": 3.33
+  },
+  {
+   "modo": "conjunta",
+   "tolerancia_m": 3,
+   "vertices": 134070,
+   "lacunas": 0,
+   "sobreposicoes": 0,
+   "valida": true,
+   "variacao_area_mediana_pct": 0.0003,
+   "variacao_area_max_pct": 0.17,
+   "hausdorff_p95_m": 0.45,
+   "segundos": 3.81
+  },
+  {
+   "modo": "conjunta",
+   "tolerancia_m": 5,
+   "vertices": 133548,
+   "lacunas": 0,
+   "sobreposicoes": 0,
+   "valida": true,
+   "variacao_area_mediana_pct": 0.0004,
+   "variacao_area_max_pct": 2.041,
+   "hausdorff_p95_m": 0.87,
+   "segundos": 3.82
+  },
+  {
+   "modo": "conjunta",
+   "tolerancia_m": 8,
+   "vertices": 133137,
+   "lacunas": 0,
+   "sobreposicoes": 0,
+   "valida": true,
+   "variacao_area_mediana_pct": 0.0007,
+   "variacao_area_max_pct": 2.041,
+   "hausdorff_p95_m": 2.6,
+   "segundos": 3.77
+  },
+  {
+   "modo": "conjunta",
+   "tolerancia_m": 12,
+   "vertices": 130413,
+   "lacunas": 0,
+   "sobreposicoes": 0,
+   "valida": true,
+   "variacao_area_mediana_pct": 0.0098,
+   "variacao_area_max_pct": 23.731,
+   "hausdorff_p95_m": 8.49,
+   "segundos": 3.76
+  },
+  {
+   "modo": "individual",
+   "tolerancia_m": 3,
+   "vertices": 132800,
+   "lacunas": 501,
+   "sobreposicoes": 235,
+   "valida": false,
+   "variacao_area_mediana_pct": 0.0011,
+   "variacao_area_max_pct": 2.58,
+   "hausdorff_p95_m": 2.6,
+   "segundos": 3.73
+  },
+  {
+   "modo": "individual",
+   "tolerancia_m": 5,
+   "vertices": 132111,
+   "lacunas": 770,
+   "sobreposicoes": 335,
+   "valida": false,
+   "variacao_area_mediana_pct": 0.0028,
+   "variacao_area_max_pct": 3.47,
+   "hausdorff_p95_m": 4.85,
+   "segundos": 3.9
+  }
+ ]
+}

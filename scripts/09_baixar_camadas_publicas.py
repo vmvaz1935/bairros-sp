@@ -3,6 +3,7 @@
 Licença dos dados: CC BY-SA 4.0, Prefeitura do Município de São Paulo / GeoSampa
 (processo SEI 6066.2020/0003044-4). Uso: python scripts/09_baixar_camadas_publicas.py [camada ...]
 """
+import collections
 import datetime
 import hashlib
 import json
@@ -13,20 +14,55 @@ import urllib.request
 import shapely
 from shapely.geometry import shape
 
-from comum import CAMADAS, colecao, feicao, gravar, para_wgs
+from comum import CAMADAS, DADOS, colecao, feicao, gravar, ler, norm, para_wgs
 
 WFS = ("http://wfs.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/wfs?service=WFS&version=2.0.0"
        "&request=GetFeature&outputFormat=application/json&srsName=EPSG:31983&typeNames=geoportal:")
-MINUSC = {"Da", "De", "Do", "Das", "Dos", "E"}
+MINUSC = {"da", "de", "do", "das", "dos", "e"}
+SIGLAS = {"Emtu": "EMTU", "Abd": "ABD", "Term.": "Terminal", "Cptm": "CPTM", "Usp": "USP", "Ceu": "CEU", "Aacd": "AACD",
+          "Masp": "MASP", "Ii": "II", "Cemucam": "CEMUCAM", "Cid.": "Cidade", "e. Carvalho": "E. Carvalho",
+          "Rodoviario": "Rodoviário", "Eucalíptos": "Eucaliptos", "Anhangüera": "Anhanguera",
+          "do O": "do Ó", "M Boi": "M'Boi", "Shangrilá": "Shangri-lá"}
+
+
+def lexico():
+    """Palavra sem acento -> grafia acentuada mais comum nos nomes postais, do OSM e de ruas."""
+    c = collections.Counter()
+    nomes = [f["properties"]["bairro"] for f in ler(DADOS / "bairros_sp.geojson")["features"]]
+    nomes += [f["properties"]["name"] or "" for f in ler(DADOS / "osm_bairros_e_distritos.geojson")["features"]] * 2
+    with open(DADOS.parent / "dados_brutos" / "cep_sp.csv", encoding="utf-8") as f:
+        nomes += [ln.split(";")[4] for ln in f]
+    for n in nomes:
+        c.update(w for w in re.findall(r"[^\W\d_]+", n) if len(w) > 1)
+    d = {}
+    for w, q in c.items():
+        k = norm(w, False).lower()
+        if q > d.get(k, ("", 0))[1]:
+            d[k] = (w, q)
+    return {k: w for k, (w, _) in d.items()}
+
+
+LEX = {}
 
 
 def titulo(s):
+    """'SAO MIGUEL' -> 'São Miguel'. Só acentua palavras que chegam sem acento."""
     s = re.sub(r"\s+", " ", (s or "").strip())
     if not s:
         return None
-    if s.isupper() or s.islower():
-        s = " ".join(w if i and w in MINUSC else w for i, w in enumerate(re.split(" ", s.title())))
-        s = re.sub(r"\b(Da|De|Do|Das|Dos|E)\b", lambda m: m.group(0).lower() if m.start() else m.group(0), s)
+    if not LEX:
+        LEX.update(lexico())
+
+    def palavra(m):
+        w = m.group(0)
+        if w.isascii():
+            w = LEX.get(w.lower(), w)
+        w = w[0].upper() + w[1:].lower()
+        return w.lower() if w.lower() in MINUSC and m.start() else w
+
+    s = re.sub(r"[^\W\d_]+", palavra, s)
+    for a, b in SIGLAS.items():
+        s = re.sub(rf"(?<!\w){re.escape(a)}(?!\w)", b, s)
     return s
 
 

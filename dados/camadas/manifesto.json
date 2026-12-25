@@ -8,7 +8,7 @@
   "feicoes": 96,
   "simplificacao_m": 0,
   "sha256_origem": {
-   "distrito_municipal": "4d5aaa854fb99a0e4a51b8c270ca1592eed79a6135a011c01c6e34925d23154e"
+   "distrito_municipal": "aa78815ca8cf7d9bb3ed915d3b559037df4e04c3e5226a3a208fc67ab0faad8f"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -23,7 +23,7 @@
   "feicoes": 32,
   "simplificacao_m": 0,
   "sha256_origem": {
-   "subprefeitura": "d19b2d79fd89c077c097d40e85bc3155c94785b7453457c3cd677e19d03b7364"
+   "subprefeitura": "5b69a953d98091d1b37e748173e1fdd7cad304d8ee51502a48f130991e519970"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -39,8 +39,8 @@
   "feicoes": 191,
   "simplificacao_m": 0,
   "sha256_origem": {
-   "estacao_metro": "a6b48120b269c92699f47fbbce695fd1cfc9affc05e13dc7db6a8f6c8fec40a4",
-   "estacao_trem": "6248ac8aa281a5b5ddc00a4cc5e946522bc08d46c9d9656862c7f6390169c1e0"
+   "estacao_metro": "1edb1f3043a363931f851c3f24934d67b134ea78276b1d88dc43a5a41ad2fc50",
+   "estacao_trem": "7d5b3e4eea76a2fa41cd857a8e7accdc14c3cf590cac9c45c7e5e8c845866bd7"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -56,8 +56,8 @@
   "feicoes": 34,
   "simplificacao_m": 4,
   "sha256_origem": {
-   "linha_metro": "448949fddea5330951e542a9d197e6837c3390cd16070e42f5a02471de3fa8ea",
-   "linha_trem": "989b9021faeafd41ec8d5dcb718b238ca9a98c881cb4693f09367ca055a5467f"
+   "linha_metro": "0be9a2443f899a047eec5df00f980496a7d89f78709a35a92ab898089b0f5433",
+   "linha_trem": "67e6d42bf20741fb250bc8ecdbf9b27425e89481baa56ae20cb7f92d718b1526"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -72,7 +72,7 @@
   "feicoes": 50,
   "simplificacao_m": 0,
   "sha256_origem": {
-   "terminal_onibus": "429d44edb61895ce2f4ed61ae964a25e51cc46c855749a4052c4347a1d1d1024"
+   "terminal_onibus": "d783f357ae7416935996c63f0584bbaca0c66ba508cadab28d75694b901e6d23"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -87,7 +87,7 @@
   "feicoes": 40,
   "simplificacao_m": 4,
   "sha256_origem": {
-   "corredor_onibus": "170a78aab1100a512c3f377a58cbfa494c8554b8f278caf87f7ed50e16da1c7d"
+   "corredor_onibus": "81fc494a6b4c6139aa5311e62f7caee7a1e38c885f28e6e0b57f92f6f0885bd3"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -102,7 +102,7 @@
   "feicoes": 2135,
   "simplificacao_m": 4,
   "sha256_origem": {
-   "via_bicicleta": "95573f3a1296a524bbfe8642288bd293ad7e9c4d07f6f561f234c387db73e983"
+   "via_bicicleta": "38848622faca58792935448a14886754cffa98596c85a55f920ab3d2a293b5cb"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -117,7 +117,7 @@
   "feicoes": 158,
   "simplificacao_m": 4,
   "sha256_origem": {
-   "GEOSAMPA_cadparcs_parque_unidade_conservacao": "72a71d9e30fce449e151f4bbcc17a70632ba5cd6d8d936f39764ddfbe9895ac7"
+   "GEOSAMPA_cadparcs_parque_unidade_conservacao": "821266a8d8dec6d4d1b1aa38040463b1b70bbe5fc1e688a4c8befca404f41977"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -132,7 +132,7 @@
   "feicoes": 12,
   "simplificacao_m": 12,
   "sha256_origem": {
-   "represa_nivel_maximo": "0ea81fd6bd1d8d54dca1defffb7e28aa683b91e7153cd630f33e89e4dd0ab0e4"
+   "represa_nivel_maximo": "b68124f7df5b15f82b39c63d3472c4eab342e5ed8b5ae99b6eb3b802a3722d36"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",
@@ -147,7 +147,7 @@
   "feicoes": 6,
   "simplificacao_m": 15,
   "sha256_origem": {
-   "GEOSAMPA_cadparcs_area_protecao_apa": "efb2f844d9d98e43ff2c07892a9ff573e58064d62102f1cfc6bc44f68212c2fa"
+   "GEOSAMPA_cadparcs_area_protecao_apa": "4a19d6504f641ed1a95315af60dddd76c5b017810515316c8f2f791c0f477fd4"
   },
   "baixado_em": "2026-12-25",
   "fonte": "GeoSampa, Prefeitura do Município de São Paulo",

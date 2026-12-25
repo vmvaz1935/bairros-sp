@@ -1,0 +1,620 @@
+{
+ "bairros": 1854,
+ "significancia": {
+  "min_pct": 5.0,
+  "min_m2": 10000
+ },
+ "mais_de_3pct_fora_do_limite_oficial": [
+  "Chácara Gaivotas",
+  "Chácara da Enseada",
+  "Conjunto Promorar Raposo Tavares",
+  "Jardim Augusta",
+  "Jardim Boa Vista (Zona Oeste)",
+  "Jardim Esmeralda",
+  "Jardim Guarujá",
+  "Jardim Ibitirama",
+  "Jardim Jaraguá",
+  "Jardim Leme",
+  "Jardim Limoeiro",
+  "Jardim Miriam",
+  "Jardim Nelia IV",
+  "Jardim Pantanal",
+  "Jardim Pérola II",
+  "Jardim São Mateus",
+  "Jardim das Esmeraldas",
+  "Parque Santa Bárbara",
+  "Parque Universitário Espírita",
+  "Parque do Lago",
+  "Raposo Tavares",
+  "Três Cruzes",
+  "Vila Adalgisa",
+  "Vila Fachini",
+  "Vila Guacuri",
+  "Vila Guiomar",
+  "Vila Nilva",
+  "Vila Nova Esperança",
+  "Vila Santa Edwiges"
+ ],
+ "atravessam_distritos": 451,
+ "partes_separadas_mais_de_1km": [
+  [
+   "Conjunto Habitacional Recanto dos Humildes",
+   54241
+  ],
+  [
+   "Vila Mirante",
+   47491
+  ],
+  [
+   "Vila Ayrosa",
+   40615
+  ],
+  [
+   "Sé",
+   38676
+  ],
+  [
+   "Parque Sonia",
+   37628
+  ],
+  [
+   "Jardim São Vicente",
+   35084
+  ],
+  [
+   "Jardim Soraia",
+   34534
+  ],
+  [
+   "Parque Universitário Espírita",
+   34144
+  ],
+  [
+   "Jardim Marilu",
+   34056
+  ],
+  [
+   "Jardim São Roberto",
+   33818
+  ],
+  [
+   "Vila Santa Lúcia",
+   33514
+  ],
+  [
+   "Jardim Santo Antônio",
+   33359
+  ],
+  [
+   "Jardim Coimbra",
+   32653
+  ],
+  [
+   "Vila Santo Antônio",
+   30384
+  ],
+  [
+   "Jardim São Benedito",
+   30151
+  ],
+  [
+   "Vila Clara",
+   28926
+  ],
+  [
+   "Jardim Miriam",
+   28912
+  ],
+  [
+   "Jardim Três Marias",
+   28545
+  ],
+  [
+   "Chácara Santo Antônio (Zona Leste)",
+   26812
+  ],
+  [
+   "Jardim Pedra Branca",
+   26730
+  ],
+  [
+   "Conjunto Residencial Jardim Canaã",
+   26514
+  ],
+  [
+   "Jardim Colonial",
+   26051
+  ],
+  [
+   "Jardim Santa Margarida",
+   25677
+  ],
+  [
+   "Jardim Centenário",
+   25651
+  ],
+  [
+   "Vila Guacuri",
+   24588
+  ],
+  [
+   "Jardim Célia (Zona Sul)",
+   24332
+  ],
+  [
+   "Vila Santa Maria",
+   24179
+  ],
+  [
+   "Vila Carolina",
+   23571
+  ],
+  [
+   "Vila Portuguesa",
+   22504
+  ],
+  [
+   "Vila Santana",
+   22132
+  ],
+  [
+   "Vila Constança",
+   22021
+  ],
+  [
+   "Chácara São João",
+   18641
+  ],
+  [
+   "Parque Tamari",
+   16330
+  ],
+  [
+   "Vila Natal",
+   15536
+  ],
+  [
+   "Chácara Inglesa",
+   15297
+  ],
+  [
+   "Vila São Geraldo",
+   14830
+  ],
+  [
+   "Jardim Celeste",
+   14798
+  ],
+  [
+   "Vila Calu",
+   14215
+  ],
+  [
+   "Jardim São Judas Tadeu",
+   13706
+  ],
+  [
+   "Jardim Maria Luiza",
+   13479
+  ],
+  [
+   "Vila Celeste",
+   13407
+  ],
+  [
+   "Parelheiros",
+   12226
+  ],
+  [
+   "Parque do Terceiro Lago",
+   11644
+  ],
+  [
+   "Jardim Monte Alegre",
+   11556
+  ],
+  [
+   "Jardim das Oliveiras (Zona Sul)",
+   10680
+  ],
+  [
+   "Jardim Pinheiros",
+   10412
+  ],
+  [
+   "Vila Libanesa",
+   9491
+  ],
+  [
+   "Vila Guilherme",
+   9405
+  ],
+  [
+   "Conjunto Habitacional Brigadeiro Faria Lima",
+   8865
+  ],
+  [
+   "Vila União (Zona Leste)",
+   8711
+  ],
+  [
+   "Jardim Umuarama",
+   8078
+  ],
+  [
+   "Vila Pirajussara",
+   7990
+  ],
+  [
+   "Jardim Santa Terezinha (Zona Leste)",
+   7870
+  ],
+  [
+   "Tucuruvi",
+   7688
+  ],
+  [
+   "Vila Albertina",
+   7449
+  ],
+  [
+   "Jardim São Carlos (Zona Leste)",
+   7247
+  ],
+  [
+   "José Bonifácio",
+   6430
+  ],
+  [
+   "Jardim Adutora",
+   6019
+  ],
+  [
+   "Chácara Santo Hubertus",
+   6003
+  ],
+  [
+   "Jardim Sapopemba",
+   5689
+  ],
+  [
+   "Parque Casa de Pedra",
+   5624
+  ],
+  [
+   "Jardim Helena",
+   5543
+  ],
+  [
+   "Jardim Esmeralda",
+   5283
+  ],
+  [
+   "Jardim Novo Horizonte",
+   4961
+  ],
+  [
+   "Sítio Canela Branca",
+   4886
+  ],
+  [
+   "Jardim Maristela",
+   4879
+  ],
+  [
+   "Jardim dos Manacás",
+   4832
+  ],
+  [
+   "Jardim Casa Grande",
+   4594
+  ],
+  [
+   "Jardim Ângela (Zona Sul)",
+   4348
+  ],
+  [
+   "Vila Gertrudes",
+   4179
+  ],
+  [
+   "Parque Brasil",
+   3995
+  ],
+  [
+   "Conjunto Residencial Morada do Sol",
+   3975
+  ],
+  [
+   "Pirituba",
+   3726
+  ],
+  [
+   "Engenheiro Marsilac",
+   3635
+  ],
+  [
+   "Saúde",
+   3409
+  ],
+  [
+   "Vila Nova Galvão",
+   3383
+  ],
+  [
+   "Jardim Lajeado",
+   3371
+  ],
+  [
+   "Parque Novo Grajaú",
+   3252
+  ],
+  [
+   "Vila Cosmopolita",
+   3245
+  ],
+  [
+   "Jardim Varginha",
+   3166
+  ],
+  [
+   "Pirajussara",
+   3158
+  ],
+  [
+   "Jardim Iracema",
+   3068
+  ],
+  [
+   "Vila Pita",
+   2988
+  ],
+  [
+   "Anhangüera",
+   2839
+  ],
+  [
+   "Jardim Morumbi",
+   2766
+  ],
+  [
+   "Jardim Adhemar de Barros",
+   2733
+  ],
+  [
+   "Cidade Satélite Santa Bárbara",
+   2666
+  ],
+  [
+   "Jardim Anhangüera",
+   2659
+  ],
+  [
+   "Vila Almeida",
+   2615
+  ],
+  [
+   "Guaianazes",
+   2556
+  ],
+  [
+   "Pedreira",
+   2472
+  ],
+  [
+   "Balneário São José",
+   2146
+  ],
+  [
+   "Parque Residencial da Lapa",
+   2124
+  ],
+  [
+   "Parque Amazonas",
+   2074
+  ],
+  [
+   "Furnas",
+   2049
+  ],
+  [
+   "Balneário São Francisco",
+   1978
+  ],
+  [
+   "Jardim Raposo Tavares",
+   1867
+  ],
+  [
+   "Jardim Roschel",
+   1814
+  ],
+  [
+   "Jaraguá",
+   1797
+  ],
+  [
+   "Vila Lourdes",
+   1763
+  ],
+  [
+   "Vila Souza",
+   1761
+  ],
+  [
+   "Jardim Edi",
+   1736
+  ],
+  [
+   "Rio Bonito",
+   1694
+  ],
+  [
+   "Jardim Santa Terezinha (Parelheiros)",
+   1663
+  ],
+  [
+   "Recanto Paraíso",
+   1631
+  ],
+  [
+   "Barragem",
+   1578
+  ],
+  [
+   "Vila Lageado",
+   1377
+  ],
+  [
+   "Parque Maria Fernandes",
+   1358
+  ],
+  [
+   "Jardim Ibitirama",
+   1350
+  ],
+  [
+   "Jardim Taipas",
+   1264
+  ],
+  [
+   "Morumbi",
+   1182
+  ],
+  [
+   "Sítio Itaberaba I",
+   1134
+  ],
+  [
+   "Jardim Santa Tereza",
+   1129
+  ],
+  [
+   "Vila Santa Inês",
+   1113
+  ],
+  [
+   "Jardim Recanto do Sol",
+   1050
+  ]
+ ],
+ "distrito_predominante_diferente_da_v1": [
+  [
+   "Saúde",
+   "Cursino",
+   "Saúde",
+   52.3
+  ],
+  [
+   "Parque Taipas",
+   "Jaraguá",
+   "Perus",
+   38.9
+  ],
+  [
+   "Vila Pirajussara",
+   "Butantã",
+   "Campo Limpo",
+   52.4
+  ],
+  [
+   "Jardim Cachoeira",
+   "Freguesia do Ó",
+   "Limão",
+   56.3
+  ],
+  [
+   "Jardim Soraia",
+   "Capão Redondo",
+   "Ponte Rasa",
+   39.6
+  ],
+  [
+   "Jardim Itacolomi",
+   "Cidade Ademar",
+   "Jabaquara",
+   52.0
+  ],
+  [
+   "Jardim Margarida",
+   "Jardim Helena",
+   "Itaim Paulista",
+   51.4
+  ],
+  [
+   "Jardim Taipas",
+   "Perus",
+   "Jaraguá",
+   55.1
+  ],
+  [
+   "Vila Albano",
+   "Vila Sônia",
+   "Raposo Tavares",
+   53.4
+  ],
+  [
+   "Jardim Itapura",
+   "Pedreira",
+   "Cidade Ademar",
+   50.5
+  ],
+  [
+   "Jardim Esmeralda",
+   "Raposo Tavares",
+   "Rio Pequeno",
+   42.9
+  ],
+  [
+   "Jardim Monte Alegre",
+   "Raposo Tavares",
+   "Pirituba",
+   44.0
+  ],
+  [
+   "Vila Emir",
+   "Campo Grande",
+   "Pedreira",
+   44.4
+  ],
+  [
+   "Jardim Senice",
+   "Vila Curuçá",
+   "Itaim Paulista",
+   50.9
+  ],
+  [
+   "Jardim São Savério",
+   "Sacomã",
+   "Cursino",
+   51.5
+  ],
+  [
+   "Jardim São Remo",
+   "Rio Pequeno",
+   "Butantã",
+   55.6
+  ],
+  [
+   "Vila Maria Trindade",
+   "Pirituba",
+   "Freguesia do Ó",
+   58.5
+  ],
+  [
+   "Vila Sampaio",
+   "Cangaíba",
+   "Ponte Rasa",
+   82.4
+  ]
+ ],
+ "area_km2_percentis": {
+  "min": 0.0005,
+  "p10": 0.0246,
+  "p25": 0.1133,
+  "p50": 0.3277,
+  "p75": 0.7814,
+  "p90": 1.6312,
+  "max": 96.3567
+ }
+}

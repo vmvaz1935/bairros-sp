@@ -1,7 +1,7 @@
 // Texto e números em português.
 const nf = (v, d = 0) => new Intl.NumberFormat('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d }).format(v);
 export const num = nf;
-export const metros = m => m < 995 ? `${nf(m < 100 ? Math.round(m) : Math.round(m / 10) * 10)} m` : `${nf(m / 1000, m < 9950 ? 1 : 0)} km`;
+export const metros = m => m < 995 ? `${nf(m < 100 ? Math.round(m) : Math.round(m / 10) * 10)} m` : `${nf(m / 1000, m < 9950 ? 1 : 0).replace(/,0$/, '')} km`;
 export const km2 = v => v < 0.1 ? `${nf(v * 100, 1)} ha` : `${nf(v, v < 10 ? 2 : 1)} km²`;
 export const areaM2 = m => m < 10000 ? `${nf(m)} m²` : km2(m / 1e6);
 export const reais = v => v == null ? null : new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 }).format(v);

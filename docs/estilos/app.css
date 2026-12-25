@@ -124,7 +124,7 @@ td{font-weight:560}td small{display:block;font-weight:430;color:var(--tinta2)}
 .campo input,.campo select,.campo textarea{display:block;width:100%;margin-top:4px;min-height:44px;padding:9px 12px;border:1.5px solid var(--linha);border-radius:10px;background:var(--papel);font-size:16px;font-weight:450;color:var(--tinta)}
 .campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--marca2);outline:0}
 .dois{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
-.item{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--linha)}.item:first-child{border-top:0}
+.item{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--linha)}.item:first-child{border-top:0}.chips+.item{border-top:0;margin-top:6px}
 .item .c{flex:1;min-width:0}.item b{font-weight:620;display:block;overflow-wrap:anywhere}.item small{color:var(--tinta2);font-size:13.5px;display:block}
 .item .ic{width:40px;height:40px;color:var(--tinta2)}
 .passo{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px;font-size:14.5px;margin-top:10px}.passo input{grid-column:1/-1}.passo output{color:var(--tinta2);font-size:13px}
@@ -143,7 +143,8 @@ td{font-weight:560}td small{display:block;font-weight:430;color:var(--tinta2)}
 #menu button{display:flex;align-items:center;gap:11px;width:100%;min-height:44px;padding:0 12px;border-radius:8px;font-weight:520;font-size:14.5px}#menu button:hover,#menu button:focus-visible{background:var(--papel2)}
 #menu p{font-size:13px;color:var(--tinta2);padding:6px 12px 5px;font-variant-numeric:tabular-nums}
 #barra{position:absolute;z-index:12;top:calc(var(--margem) + var(--st));left:calc(50% + var(--coluna)/2);transform:translateX(-50%);background:var(--tinta);color:var(--papel);border-radius:13px;box-shadow:var(--sombra);padding:7px 8px 7px 16px;display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:560;max-width:calc(100vw - 24px)}
-#barra button{min-height:36px;padding:0 12px;border-radius:8px;background:color-mix(in srgb,var(--papel) 17%,transparent);font-weight:620;font-size:14px;white-space:nowrap}
+#barra span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#barra button{flex:none;min-height:36px;padding:0 12px;border-radius:8px;background:color-mix(in srgb,var(--papel) 17%,transparent);font-weight:620;font-size:14px;white-space:nowrap}
 .recolhido #barra{left:50%}
 #avisos{position:absolute;z-index:40;left:50%;bottom:calc(26px + var(--sb));transform:translateX(-50%);display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none;width:max-content;max-width:calc(100vw - 24px)}
 #avisos div{pointer-events:auto;background:var(--tinta);color:var(--papel);border-radius:11px;padding:11px 15px;font-size:14.5px;font-weight:520;box-shadow:var(--sombra);display:flex;gap:14px;align-items:center;animation:sobe .2s ease-out}

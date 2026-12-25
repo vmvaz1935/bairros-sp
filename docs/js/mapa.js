@@ -30,7 +30,7 @@ export async function criar({ el, bairros, tema, base, cor, camera, folga, event
   const S = { tema, base, cor, sel: null, comp: new Set(), passar: null, camadas: new Map(), limites: limitesGeo(bairros, null), tres: false, sub: false };
   const dadosBairros = colecaoBairros(bairros);
   const montar = () => estilo({ ...S, bairros: dadosBairros, limites: S.limites });
-  const map = new Mapa({ container: el, style: montar(), attributionControl: false, minZoom: 8.6, maxZoom: 19.5, maxPitch: 72, dragRotate: true, fadeDuration: 180,
+  const map = new Mapa({ container: el, style: montar(), attributionControl: false, locale: { 'Map.Title': 'Mapa', 'Marker.Title': 'Marcador', 'AttributionControl.ToggleAttribution': 'Mostrar ou esconder os créditos do mapa' }, minZoom: 8.6, maxZoom: 19.5, maxPitch: 72, dragRotate: true, fadeDuration: 180,
     maxBounds: [[-47.6, -24.7], [-45.6, -22.7]], ...(camera || { bounds: CIDADE, fitBoundsOptions: { padding: folga() } }) });
   map.touchPitch.enable();
   map.addControl(new AttributionControl({ compact: true }), 'bottom-right');
@@ -41,6 +41,7 @@ export async function criar({ el, bairros, tema, base, cor, camera, folga, event
   map.on('error', e => eventos.erro?.(e));
   await new Promise(r => map.isStyleLoaded() ? r() : map.once('style.load', r));
 
+  const desloc = () => { const f = folga(); return [(f.left - f.right) / 2, (f.top - f.bottom) / 2]; };
   const estadoDe = (id, k, v) => id != null && map.setFeatureState({ source: 'bairros', id }, { [k]: v });
   const idCamada = (nome, i) => `op-${nome}-${i}`;
 
@@ -114,20 +115,22 @@ export async function criar({ el, bairros, tema, base, cor, camera, folga, event
   function desenhos() {
     for (const [k, c] of Object.entries(COR)) {
       const s = `des-${k}`, d = D[k] || VAZIO;
-      if (map.getSource(s)) { map.getSource(s).setData(d); continue; }
+      const cl = S.tema === 'escuro' && k === 'raio' ? '#4fd0b5' : c;
+      if (map.getSource(s)) { map.getSource(s).setData(d); map.setPaintProperty(s + '-l', 'line-color', cl); continue; }
       map.addSource(s, { type: 'geojson', data: d });
       map.addLayer({ id: s + '-f', type: 'fill', source: s, filter: ['==', ['geometry-type'], 'Polygon'], paint: { 'fill-color': c, 'fill-opacity': .13 } }, 'ANCORA-PONTOS');
-      map.addLayer({ id: s + '-l', type: 'line', source: s, filter: ['!=', ['geometry-type'], 'Point'], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': S.tema === 'escuro' && k === 'raio' ? '#4fd0b5' : c, 'line-width': 2.6 } }, 'ANCORA-PONTOS');
+      map.addLayer({ id: s + '-l', type: 'line', source: s, filter: ['!=', ['geometry-type'], 'Point'], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': cl, 'line-width': 2.6 } }, 'ANCORA-PONTOS');
       map.addLayer({ id: s + '-p', type: 'circle', source: s, filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': 5, 'circle-color': '#fff', 'circle-stroke-color': c, 'circle-stroke-width': 2.6 } }, 'ANCORA-PONTOS');
     }
   }
   desenhos();
 
-  const marc = new Map();
+  const marc = new Map(), quer = {};
   const api = {
     tipo: 'gl', map,
     camera: () => ({ center: map.getCenter().toArray(), zoom: map.getZoom(), bearing: map.getBearing(), pitch: map.getPitch() }),
-    irPara: (c, op = {}) => map[suave() ? 'flyTo' : 'jumpTo']({ ...c, padding: folga(), duration: 900, essential: false, ...op }),
+    // deslocamento em vez de padding: o padding fica guardado no mapa e desloca o centro que vai para o link
+    irPara: (c, { exato, ...op } = {}) => map[suave() && op.duration !== 0 ? 'flyTo' : 'jumpTo']({ ...c, ...(exato ? {} : { offset: desloc() }), duration: 900, ...op }),
     enquadrar(cx, maxZoom = 15.5, dur = 850) {
       map.fitBounds(cx, { padding: folga(), maxZoom, duration: suave() ? dur : 0, bearing: map.getBearing(), pitch: map.getPitch(), linear: false });
     },
@@ -153,13 +156,14 @@ export async function criar({ el, bairros, tema, base, cor, camera, folga, event
       S.comp = new Set(ids); for (const i of ids) estadoDe(i, 'comp', true);
     },
     async camada(nome, ligar, op) {
+      quer[nome] = ligar;
       const C = CAMADAS[nome];
       if (nome === 'distritos') { S.semDistritos = !ligar; map.setLayoutProperty('distritos-divisa', 'visibility', ligar ? 'visible' : 'none'); return; }
       if (nome === 'subprefeituras') { S.sub = ligar; map.setLayoutProperty('subs-divisa', 'visibility', ligar ? 'visible' : 'none'); return; }
       if (!ligar) return tirar(nome);
       if (S.camadas.has(nome)) return;
       const d = C.topo ? fc([...lerTopo(await sobDemanda(C.topo), 'bairros')].map(([id, g]) => ({ type: 'Feature', id, geometry: g.geometry, properties: {} }))) : await sobDemanda(C.arquivo);
-      if (!S.camadas.has(nome)) por(nome, d, op);
+      if (quer[nome] && !S.camadas.has(nome)) por(nome, d, op); // pode ter sido desligada enquanto baixava
     },
     opacidade(nome, v) {
       const c = S.camadas.get(nome); if (!c) return;
@@ -182,7 +186,7 @@ export async function criar({ el, bairros, tema, base, cor, camera, folga, event
         if (!map.getSource('relevo')) map.addSource('relevo', { type: 'raster-dem', encoding: 'terrarium', tileSize: 256, maxzoom: 13, tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'], attribution: 'Relevo: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a>' });
         map.setTerrain({ source: 'relevo', exaggeration: 1.4 });
       } else map.setTerrain(null);
-      map.easeTo({ pitch: ligar ? 58 : 0, bearing: ligar ? -18 : 0, zoom: ligar ? Math.max(map.getZoom(), alvo ? 14.6 : 10.4) : map.getZoom(), ...(ligar && alvo ? { center: alvo } : {}), padding: folga(), duration: suave() ? 1200 : 0 });
+      map.easeTo({ pitch: ligar ? 58 : 0, bearing: ligar ? -18 : 0, zoom: ligar ? Math.max(map.getZoom(), alvo ? 14.6 : 10.4) : map.getZoom(), ...(ligar && alvo ? { center: alvo } : {}), offset: desloc(), duration: suave() ? 1200 : 0 });
     },
     temTres: true,
     imagem: () => new Promise(ok => { map.once('render', () => { const c = document.createElement('canvas'), o = map.getCanvas(); c.width = o.width; c.height = o.height; c.getContext('2d').drawImage(o, 0, 0); ok(c); }); map.triggerRepaint(); }),

@@ -351,3 +351,153 @@ def test_uso_prolongado_nao_acumula(nova):
     assert p.locator(".maplibregl-marker").count() <= 1
     sel = p.evaluate("""() => { const m = window.bairrosSP.mapa.map; let k = 0; for (let i = 1; i <= 1854; i++) if (m.getFeatureState({source:'bairros', id:i}).sel) k++; return k; }""")
     assert sel == 1 and n.erros == []
+
+
+# --- regressões achadas na revisão independente ---
+def perto_na_url(url, lon, lat, tol=.004):
+    """Procura qualquer par de números da URL perto da posição privada."""
+    n = [float(x) for x in re.findall(r"-?\d+\.\d+", url)]
+    return any(abs(a - lat) < tol for a in n) and any(abs(a - lon) < tol for a in n)
+
+
+@pytest.mark.parametrize("tela", ["computador", "celular"])
+def test_link_nunca_leva_posicao_privada(nova, tela):
+    casa = [-46.65873, -23.56412]
+    n = nova(tela, geolocation={"longitude": casa[0], "latitude": casa[1]}, permissions=["geolocation", "clipboard-read", "clipboard-write"])
+    p = n.abrir()
+    p.evaluate("() => { delete Navigator.prototype.share; }")
+    p.click("[data-acao=localizar]")
+    p.wait_for_selector("text=Você está em")
+    p.wait_for_timeout(2500)
+    assert not perto_na_url(p.url, *casa), p.url
+    p.locator("#conteudo [data-acao=compartilhar]").click()
+    p.wait_for_selector("text=Link copiado")
+    assert not perto_na_url(p.evaluate("navigator.clipboard.readText()"), *casa)
+    p.evaluate("c => localStorage.setItem('bairros-sp:pontos', JSON.stringify([{id:'a', nome:'Casa', tipo:'casa', ponto:c}]))", casa)
+    p.goto(n.site + "?r")
+    n.pronto()
+    p.click("#abas [data-id=morar]")
+    p.click("#conteudo [data-acao=ir]")
+    p.wait_for_timeout(2500)
+    assert not perto_na_url(p.url, *casa), p.url
+    p.click("[data-acao=raio-ponto]")
+    p.wait_for_timeout(2500)
+    assert "mapa=" not in p.url
+
+
+def test_voltar_move_o_mapa(nova):
+    n = nova()
+    p = n.abrir()
+    centro = lambda: p.evaluate("window.bairrosSP.mapa.map.getCenter().lat")  # noqa: E731
+    n.escolher("moema")
+    p.wait_for_timeout(1800)
+    m = centro()
+    n.escolher("santana")
+    p.wait_for_timeout(1800)
+    assert abs(centro() - m) > .05
+    p.go_back()
+    p.wait_for_timeout(1800)
+    assert n.titulo() == "Moema" and abs(centro() - m) < .002
+
+
+def test_enter_rapido_usa_o_texto_atual(nova):
+    n = nova()
+    p = n.abrir()
+    n.buscar("santana")
+    p.focus("#q")
+    p.keyboard.press("Control+a")
+    p.keyboard.type("moema", delay=0)
+    p.keyboard.press("Enter")
+    p.wait_for_selector("#conteudo h2:text-is('Moema')")
+
+
+def test_csv_com_valores_brasileiros_e_coordenada_ruim(nova, tmp_path):
+    n = nova()
+    p = n.abrir()
+    f = tmp_path / "a.csv"
+    f.write_text("nome;latitude;longitude;aluguel;condominio;iptu\nA;-235614;-46,65;2.500;R$ 900,00;abc\n", encoding="utf-8")
+    p.click("#abas [data-id=morar]")
+    with p.expect_file_chooser() as c:
+        p.click("[data-acao=importar-imoveis]")
+    c.value.set_files(str(f))
+    p.wait_for_selector("text=2 valores não foram entendidos")
+    assert "3.400" in p.text_content("#conteudo .item")
+    p.reload()
+    n.pronto()
+    n.escolher("jardins")
+    p.wait_for_selector("h2:text-is('Jardins')")
+    assert n.erros == []
+
+
+def test_formulario_sobrevive_a_marcar_no_mapa_e_escape(nova):
+    n = nova()
+    p = n.abrir("#mapa=-23.5692,-46.6579,15")
+    p.click("#abas [data-id=morar]")
+    p.click("[data-acao=novo-imovel]")
+    p.fill("[name=nome]", "Apê")
+    p.click("[data-acao=marcar-imovel]")
+    p.fill("[name=aluguel]", "3000")
+    n.tocar(-46.655, -23.5692)
+    assert p.input_value("[name=nome]") == "Apê" and p.input_value("[name=aluguel]") == "3000"
+    p.keyboard.press("Escape")
+    p.focus("[name=nome]")
+    p.keyboard.press("Escape")
+    assert p.input_value("[name=nome]") == "Apê"
+    p.click("button[type=submit]")
+    assert "Apê" in p.text_content("#conteudo .item") and n.erros == []
+
+
+def test_camada_desligada_antes_de_baixar(nova):
+    import time
+    n = nova()
+    n.p.route("**/ciclovias.geojson", lambda r: (time.sleep(1.2), r.continue_()))
+    p = n.abrir()
+    p.click("#abas [data-id=camadas]")
+    p.evaluate("""() => { const c = document.querySelector('input[data-id=ciclovias]'); c.checked = true; c.dispatchEvent(new Event('change', {bubbles: true})); c.checked = false; c.dispatchEvent(new Event('change', {bubbles: true})); }""")
+    p.wait_for_timeout(3500)
+    assert p.evaluate("!window.bairrosSP.mapa.map.getSource('op-ciclovias')")
+
+
+def test_medicao_e_juncao_nao_deixam_sobras(nova):
+    n = nova()
+    p = n.abrir("#comparar=b0780&mapa=-23.5692,-46.6579,14.5")
+    pontos = "window.bairrosSP.mapa.map.getStyle().sources['des-medida'].data.features.length"
+    p.click("#abas [data-id=medir]")
+    p.click("[data-acao=medir-distancia]")
+    n.tocar(-46.655, -23.569)
+    n.tocar(-46.650, -23.569)
+    p.click("#abas [data-id=camadas]")
+    assert p.evaluate(pontos) == 0
+    p.click("#abas [data-id=medir]")
+    p.click("[data-acao=juntar]")
+    n.tocar(-46.6579, -23.5692)
+    p.click("[data-acao=concluir]")
+    p.click("[data-acao=juntar]")
+    p.click("[data-acao=cancelar]")
+    assert p.evaluate("window.bairrosSP.E.juntar") == [780]
+
+
+def test_foco_nao_se_perde(nova):
+    n = nova()
+    p = n.abrir()
+    n.escolher("moema")
+    p.wait_for_selector("h2:text-is('Moema')")
+    assert p.evaluate("document.activeElement.tagName") == "H2"
+    p.focus("[data-acao=favorito]")
+    p.keyboard.press("Enter")
+    assert p.evaluate("document.activeElement.dataset.acao") == "favorito"
+
+
+@pytest.mark.parametrize("conteudo", ['{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":["a",null]}}]}',
+                                      '<kml><Placemark><Point></Point></Placemark></kml>', '{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[]]}}'])
+def test_arquivo_defeituoso_tem_aviso_claro(nova, tmp_path, conteudo):
+    n = nova()
+    p = n.abrir()
+    p.click("#abas [data-id=medir]")
+    f = tmp_path / ("a.kml" if conteudo.startswith("<") else "a.geojson")
+    f.write_text(conteudo)
+    with p.expect_file_chooser() as c:
+        p.click("[data-acao=importar-geo]")
+    c.value.set_files(str(f))
+    p.wait_for_selector("#avisos >> text=/incompleta|não tem|inválida/")
+    assert p.locator("[data-acao=limpar-geo]").count() == 0

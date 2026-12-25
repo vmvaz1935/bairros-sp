@@ -3,6 +3,8 @@
 Uso: python scripts/validacao/validar.py [dir de trabalho] [--refazer-cv]
 O que cada bloco mede está em docs-tecnicos/relatorios/v1_x_v2.md.
 """
+import json
+import hashlib
 import os
 import pathlib
 import sys
@@ -52,8 +54,14 @@ def tracado_da_dobra(F, treino, versao, mun):
 
 def cruzada(F, mun, cache, refazer):
     """Mapa completo (com limpeza) refeito em cada dobra; semente diferente da usada na escolha de parâmetros."""
+    # a marca muda se as faces, os rótulos, os parâmetros ou o código dos métodos mudarem
+    marca = hashlib.sha256(F["P"].tobytes() + F["lab"].tobytes() + json.dumps(PARAM, sort_keys=True).encode()
+                           + pathlib.Path(M.__file__).read_bytes()).hexdigest()
     if cache.exists() and not refazer:
-        return dict(np.load(cache))
+        z = dict(np.load(cache))
+        if str(z.pop("marca", marca)) == marca:
+            return z
+        print("dados ou método mudaram: refazendo a validação cruzada")
     dob = {"cep": dobras_grupo(F["cep"], 5, 1), "bloco500": dobras_bloco(F["P"], 500, 5, 1)}
     out = {}
     for nd, d in dob.items():
@@ -66,7 +74,7 @@ def cruzada(F, mun, cache, refazer):
                 pred[d == k] = np.where(j >= 0, ids[j], -1)
                 print(nd, v, k, round(time.time() - t0), "s", round(100 * float((pred == F["lab"])[d == k].mean()), 2), flush=True)
             out[f"{nd}_{v}"] = pred
-    np.savez_compressed(cache, **out)
+    np.savez_compressed(cache, marca=marca, **out)
     return out
 
 

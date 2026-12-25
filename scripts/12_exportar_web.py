@@ -133,7 +133,7 @@ def texto_validacao():
     ds = np.array([x["dist_m"] for x in ps])
     f = lambda m: round(100 * float(m.mean()))  # noqa: E731
     dist = np.array([bool(x.get("rotulo_de_distrito")) for x in ps])
-    return (f"{len(ps)} nomes do OpenStreetMap também existem nos Correios. Desses, {f(ds == 0)}% caem dentro do bairro de mesmo nome e "
+    return (f"{len(ps)} pontos do OpenStreetMap têm um nome que também existe nos Correios. Desses, {f(ds == 0)}% caem dentro do bairro de mesmo nome e "
             f"{f(ds <= 500)}% ficam a até 500 m. Sem contar os {int(dist.sum())} rótulos de distrito, são {f(ds[~dist] == 0)}% e {f(ds[~dist] <= 500)}%. "
             "Isso mede concordância com outra fonte, não acerto.")
 

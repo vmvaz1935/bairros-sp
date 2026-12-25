@@ -8,18 +8,18 @@ const exLinha = ['match', ['to-number', ['slice', ['get', 'linha'], 0, ['index-o
 const z = (...p) => ['interpolate', ['linear'], ['zoom'], ...p];
 const GEO = 'GeoSampa, Prefeitura de São Paulo', CC = 'CC BY-SA 4.0';
 export const CLASSES = { alta: ['Alta', '#1f7a68'], moderada: ['Moderada', '#a8b545'], baixa: ['Baixa', '#e39b2d'], insuficiente: ['Insuficiente', '#b8432f'] };
-const DIV = { dentro: ['Dentro do bairro esperado', '#1f7a68'], fronteira: ['Sobre a divisa', '#7f9b3a'], perto: ['Até 500 m', '#e39b2d'], fora: ['Mais de 500 m', '#b8432f'] };
+const DIV = { dentro: ['Dentro do bairro esperado', '#1f7a68'], fronteira: ['Sobre a divisa', '#7f9b3a'], perto: ['Até 250 m do esperado', '#e39b2d'], fora: ['Mais de 250 m', '#b8432f'] };
 
 const rotulo = (campo, t, min) => ({ type: 'symbol', minzoom: min, layout: { 'text-field': ['get', campo], 'text-font': ['mapa-rua'], 'text-size': 12, 'text-offset': [0, 1], 'text-anchor': 'top', 'text-max-width': 8, 'text-optional': true }, paint: { 'text-color': t.texto, 'text-halo-color': t.halo, 'text-halo-width': 1.4 } });
 
 export const CAMADAS = {
-  distritos: { grupo: 'Território', nome: 'Distritos', ligada: true, fixa: ['distritos-divisa'], fonte: GEO, licenca: CC, chave: 'distritos', texto: 'Os 96 distritos têm limite oficial. A linha tracejada mostra onde os bairros postais os atravessam.' },
+  distritos: { grupo: 'Território', nome: 'Distritos', ligada: true, fixa: ['distritos-divisa'], fonte: GEO, licenca: CC, chave: 'distritos', texto: 'Os 96 distritos têm limite oficial. A linha tracejada é o limite do distrito. Muitos bairros postais passam de um para outro.' },
   subprefeituras: { grupo: 'Território', nome: 'Subprefeituras', fixa: ['subs-divisa'], fonte: GEO, licenca: CC, chave: 'subprefeituras', texto: 'As 32 subprefeituras, unidades administrativas oficiais.' },
   osm: { grupo: 'Território', nome: 'Bairros no OpenStreetMap', arquivo: 'camadas/osm.geojson', ancora: 'PONTOS', fonte: 'Colaboradores do OpenStreetMap', licenca: 'ODbL', data: 'Extração usada na V1', texto: 'Nomes e áreas mapeados por voluntários. Servem de comparação e não seguem a divisão postal.',
     legenda: [['#2f6fd0', 'Bairro no OpenStreetMap']],
     camadas: t => [{ type: 'fill', filter: ['!=', ['geometry-type'], 'Point'], paint: { 'fill-color': '#2f6fd0', 'fill-opacity': .14 }, op: 'fill-opacity' }, { type: 'line', filter: ['!=', ['geometry-type'], 'Point'], paint: { 'line-color': '#2f6fd0', 'line-width': 1.4 } },
       { type: 'circle', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': z(10, 2, 15, 5), 'circle-color': '#2f6fd0', 'circle-stroke-color': '#fff', 'circle-stroke-width': 1 } }, { ...rotulo('nome', t, 14), filter: ['==', ['geometry-type'], 'Point'] }] },
-  trilhos: { grupo: 'Mobilidade', nome: 'Metrô e trem', arquivo: 'camadas/linhas.geojson', ancora: 'PONTOS', fonte: GEO, licenca: CC, chave: 'linhas', texto: 'Linhas em operação, nas cores oficiais.',
+  trilhos: { grupo: 'Mobilidade', nome: 'Metrô e trem', arquivo: 'camadas/linhas.geojson', ancora: 'PONTOS', fonte: GEO, licenca: CC, chave: 'linhas', texto: 'Linhas de metrô e trem em operação.',
     camadas: () => [{ type: 'line', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#fff', 'line-width': z(9, 2.2, 15, 7), 'line-opacity': .8 } }, { type: 'line', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': exLinha, 'line-width': z(9, 1.3, 15, 4.4) }, op: 'line-opacity' }] },
   estacoes: { grupo: 'Mobilidade', nome: 'Estações', arquivo: 'camadas/estacoes.geojson', ancora: 'PONTOS', clique: true, fonte: GEO, licenca: CC, chave: 'estacoes', texto: 'Estações de metrô e trem em operação, inclusive as de municípios vizinhos.',
     camadas: t => [{ type: 'circle', paint: { 'circle-radius': z(9, 1.6, 12, 3.4, 16, 7), 'circle-color': '#fff', 'circle-stroke-color': '#17211d', 'circle-stroke-width': z(9, .8, 14, 2) } }, rotulo('nome', t, 12.5)] },

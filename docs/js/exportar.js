@@ -34,6 +34,29 @@ export function lerCsv(t) {
   const [k, ...r] = ls; return r.filter(x => x.some(Boolean)).map(x => Object.fromEntries(k.map((n, i) => [n.trim(), (x[i] ?? '').replace(/^'(?=[=+\-@])/, '')])));
 }
 
+const VAZIO = { textContent: '' };
+const NIVEL = { Point: 0, MultiPoint: 1, LineString: 1, MultiLineString: 2, Polygon: 2, MultiPolygon: 3 };
+/** Confere todas as geometrias antes de qualquer desenho. */
+function conferir(fs) {
+  const f = fs.filter(x => x?.geometry);
+  if (!f.length) throw new Error('O arquivo não tem nenhuma geometria.');
+  const ok = (c, n) => n ? Array.isArray(c) && c.length > 0 && c.every(x => ok(x, n - 1)) : Array.isArray(c) && Number.isFinite(c[0]) && Number.isFinite(c[1]);
+  const graus = (c, n) => n ? c.every(x => graus(x, n - 1)) : Math.abs(c[0]) <= 180 && Math.abs(c[1]) <= 90;
+  const geos = f.flatMap(x => x.geometry.type === 'GeometryCollection' ? x.geometry.geometries || [] : [x.geometry]);
+  for (const g of geos) {
+    if (!(g?.type in NIVEL) || !ok(g.coordinates, NIVEL[g.type])) throw new Error('O arquivo tem uma geometria incompleta ou com coordenada inválida.');
+    if (!graus(g.coordinates, NIVEL[g.type])) throw new Error('As coordenadas precisam estar em graus (WGS84).');
+  }
+  return { type: 'FeatureCollection', features: f.map(x => ({ type: 'Feature', properties: x.properties || {}, geometry: x.geometry })) };
+}
+/** "R$ 2.500,00", "2.500", "2500.5" -> número; vazio -> null; texto -> NaN */
+export function numeroBr(v) {
+  let s = String(v ?? '').replace(/R\$|\s|m²/gi, '');
+  if (!s) return null;
+  if (s.includes(',')) s = s.replace(/\./g, '').replace(',', '.'); else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
+  return /^\d+(\.\d+)?$/.test(s) ? +s : NaN;
+}
+
 /** GeoJSON ou KML -> FeatureCollection. Lança erro com mensagem para a pessoa. */
 export function lerGeo(nome, texto) {
   if (/\.kml$/i.test(nome) || /^\s*<\?xml|<kml/i.test(texto)) {
@@ -43,16 +66,14 @@ export function lerGeo(nome, texto) {
     for (const m of d.getElementsByTagName('Placemark')) {
       const add = g => f.push({ type: 'Feature', properties: { nome: m.getElementsByTagName('name')[0]?.textContent || '' }, geometry: g });
       for (const p of m.getElementsByTagName('Polygon')) add({ type: 'Polygon', coordinates: [...p.getElementsByTagName('coordinates')].map(cs) });
-      for (const l of m.getElementsByTagName('LineString')) add({ type: 'LineString', coordinates: cs(l.getElementsByTagName('coordinates')[0]) });
-      for (const p of m.getElementsByTagName('Point')) add({ type: 'Point', coordinates: cs(p.getElementsByTagName('coordinates')[0])[0] });
+      for (const l of m.getElementsByTagName('LineString')) add({ type: 'LineString', coordinates: cs(l.getElementsByTagName('coordinates')[0] || VAZIO) });
+      for (const p of m.getElementsByTagName('Point')) add({ type: 'Point', coordinates: cs(p.getElementsByTagName('coordinates')[0] || VAZIO)[0] });
     }
     if (!f.length) throw new Error('O KML não tem pontos, linhas nem áreas.');
-    return { type: 'FeatureCollection', features: f };
+    return conferir(f);
   }
   let j; try { j = JSON.parse(texto); } catch { throw new Error('O arquivo não é um GeoJSON nem um KML válido.'); }
   const fs = j.type === 'FeatureCollection' ? j.features : j.type === 'Feature' ? [j] : j.coordinates ? [{ type: 'Feature', properties: {}, geometry: j }] : null;
   if (!fs?.length) throw new Error('O arquivo não tem nenhuma geometria.');
-  const p = JSON.stringify(fs[0].geometry).match(/-?\d+(\.\d+)?/g)?.slice(0, 2).map(Number);
-  if (!p || Math.abs(p[0]) > 180 || Math.abs(p[1]) > 90) throw new Error('As coordenadas precisam estar em graus (WGS84).');
-  return { type: 'FeatureCollection', features: fs.filter(x => x.geometry) };
+  return conferir(fs);
 }

@@ -4,7 +4,7 @@ import { ico, botao } from './ui.js';
 import { CAMADAS, GRUPOS, CLASSES, DIVERGENCIA, temOpacidade } from './camadas.js';
 import { BASES, CORES, legendaCor } from './estilo.js';
 
-const h2 = n => `<h2 class="${n.length > 24 ? 'longo' : ''}" id="titulo">${esc(n)}</h2>`;
+const h2 = n => `<h2 tabindex="-1" class="${n.length > 24 ? 'longo' : ''}" id="titulo">${esc(n)}</h2>`;
 const elo = (acao, id, t) => `<button data-acao="${acao}" data-id="${id}">${esc(t)}</button>`;
 const chips = (bs, on) => `<div class="chips">${bs.map(b => `<button data-acao="bairro" data-id="${b.id}" ${on === b.id ? 'aria-current="true"' : ''}>${esc(b.nome)}</button>`).join('')}</div>`;
 const fato = (t, v, s) => `<div><dt>${t}</dt><dd>${v}${s ? `<small>${s}</small>` : ''}</dd></div>`;
@@ -134,16 +134,16 @@ export function morar({ pontos, imoveis, raio, resRaio, filtro, ordem }) {
   <h3>Raio no mapa</h3>${raio ? resRaio : '<p class="ajuda">Mostra os bairros a uma certa distância, em linha reta.</p>'}
   <div class="acoes">${botao('marcar-raio', raio ? 'Mudar o centro' : 'Escolher o centro', 'raio')}${raio ? botao('limpar-raio', 'Tirar raio', 'x') : ''}</div>
   <h3>Meus imóveis</h3>${imoveis.length ? `<div class="chips"><button data-acao="filtro-pet" aria-pressed="${!!filtro.pet}">Aceita pets</button><button data-acao="filtro-fav" aria-pressed="${!!filtro.fav}">Favoritos</button><button data-acao="ordem-imovel">Ordem: ${ordem === 'm2' ? 'custo por m²' : ordem === 'trabalho' ? 'distância' : 'custo mensal'}</button></div>` : '<p class="ajuda">Guarde os apartamentos que você está vendo e compare o custo mensal completo.</p>'}
-  ${imoveis.filter(i => (!filtro.pet || i.pets === 'sim') && (!filtro.fav || i.favorito)).map(cartaoImovel).join('')}
+  ${imoveis.filter(i => (!filtro.pet || i.pets === 'sim') && (!filtro.fav || i.favorito)).map(cartaoImovel).join('') || (imoveis.length ? '<p class="ajuda">Nenhum imóvel com esse filtro.</p>' : '')}
   <div class="acoes">${botao('novo-imovel', 'Adicionar imóvel', 'mais')}${botao('importar-imoveis', 'Importar CSV', 'fora')}${imoveis.length ? botao('exportar-imoveis', 'Baixar CSV', 'baixar') : ''}</div>
   ${pontos.length || imoveis.length ? `<div class="acoes">${botao('apagar-tudo', 'Apagar tudo deste navegador', 'lixo', 'perigo')}</div>` : ''}
-  <p class="nota">Links compartilhados nunca levam seus lugares, imóveis nem a sua localização.</p>`;
+  <p class="nota">Links compartilhados nunca levam seus lugares, imóveis nem a sua posição. Se um bairro estiver aberto na ficha, o link leva o nome dele.</p>`;
 }
 function cartaoImovel(i) {
   const c = i.custo, f = c.faltam.length;
   return `<div class="item"><button class="c" data-acao="editar-imovel" data-id="${i.id}"><b>${esc(i.nome)}</b><small>${[i.bairroNome, i.area && `${num(i.area)} m²`, i.quartos && plural(+i.quartos, 'quarto', 'quartos'), i.dist != null && `${metros(i.dist)} de ${i.distNome}`].filter(Boolean).map(esc).join(', ')}</small>
   <small>${c.total == null ? 'Custo desconhecido' : `<strong>${reais(c.total)}</strong> por mês${c.m2 ? `, ${reais(c.m2)} por m²` : ''}`}${f && c.total != null ? `. Falta informar ${esc(lista(c.faltam))}` : ''}</small></button>
-  <button class="ic" data-acao="fav-imovel" data-id="${i.id}" aria-pressed="false" aria-label="${i.favorito ? 'Tirar dos favoritos' : 'Favoritar'}"><span style="color:${i.favorito ? 'var(--ambar)' : 'inherit'}">${ico('estrela').replace('fill="none"', '')}</span></button></div>`;
+  ${/^https?:\/\//.test(i.link || '') ? `<a class="ic" href="${esc(i.link)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir o anúncio de ${esc(i.nome)}">${ico('fora')}</a>` : ''}<button class="ic" data-acao="fav-imovel" data-id="${i.id}" aria-pressed="${!!i.favorito}" aria-label="${i.favorito ? 'Tirar dos favoritos' : 'Favoritar'}"><span style="color:${i.favorito ? 'var(--ambar)' : 'inherit'}">${ico('estrela').replace('fill="none"', '')}</span></button></div>`;
 }
 export function resultadoRaio(r) {
   const T = [500, 1000, 2000, 3000, 5000, 10000];
@@ -172,7 +172,7 @@ export function formImovel(i = {}, bairroNome) {
 }
 
 export function medir({ selecao, areaSel, importado, medida }) {
-  return `<h2>Medir e exportar</h2>${medida || ''}
+  return `<h2>Medir e exportar</h2>${medida ? medida + `<div class="acoes">${botao('limpar-medida', 'Limpar medição', 'x')}</div>` : ''}
   <div class="acoes">${botao('medir-distancia', 'Distância', 'regua', 'p')}${botao('medir-area', 'Área', 'area', 'p')}${botao('marcar-raio', 'Raio', 'raio', 'p')}</div><p class="ajuda">Toque no mapa para marcar cada ponto. As medidas são em linha reta, no plano SIRGAS 2000 / UTM 23S.</p>
   <h3>Juntar bairros</h3>${selecao.length ? `${chips(selecao)}<dl class="fatos">${fato('Área somada', km2(areaSel))}${fato('Bairros', num(selecao.length))}</dl>` : '<p class="ajuda">Selecione vários bairros para somar a área e baixar tudo num arquivo só.</p>'}
   <div class="acoes">${botao('juntar', selecao.length ? 'Escolher mais' : 'Escolher no mapa', 'bairro')}${selecao.length ? botao('limpar-juntar', 'Limpar', 'x') : ''}</div>
@@ -195,7 +195,7 @@ export function pontoDeInteresse(f) {
 
 export function metodo(c, v, f) {
   return `<p class="tipo">Metodologia</p><h2>Como os bairros foram traçados</h2>
-  <p>São Paulo tem distritos e subprefeituras oficiais, mas nenhum bairro com limite definido em lei. Este mapa reconstrói a divisão dos Correios, a mesma que aparece nos sites de imóveis.</p>
+  <p>São Paulo tem distritos e subprefeituras oficiais, mas nenhum bairro com limite definido em lei. Este mapa reconstrói a divisão usada pelos Correios.</p>
   <h3>Passo a passo</h3><p>Cada endereço do Censo 2022 recebe o bairro do seu CEP. Os endereços são agrupados por face de quadra, e cada face puxa para si a área mais próxima. Áreas do mesmo bairro são unidas, e sobras pequenas vão para o vizinho.</p>
   <h3>O que dá para confiar</h3><p>Em área urbana densa, a divisa acompanha as quadras. A divisa costuma cortar o miolo da quadra, porque um CEP vale para os dois lados da rua. ${f ? `${num(f)}% das faces de quadra caem no bairro do próprio CEP; o resto é ajuste do traçado. ` : ''}Por isso, para saber o bairro postal de um endereço exato, use o CEP. Em parques, represas, zonas industriais e na zona rural não há endereços suficientes, e a linha é só uma interpolação. A camada <button class="elo" data-acao="ver-camada" data-id="incerteza">Evidência dos limites</button> mostra onde.</p>
   ${v ? `<h3>Conferência</h3><p>${v}</p>` : ''}

@@ -11,7 +11,7 @@
    "variacao_area_mediana_pct": 0.0,
    "variacao_area_max_pct": 0.0,
    "hausdorff_p95_m": 0.0,
-   "segundos": 3.22
+   "segundos": 2.53
   },
   {
    "modo": "conjunta",
@@ -23,7 +23,7 @@
    "variacao_area_mediana_pct": 0.0,
    "variacao_area_max_pct": 0.026,
    "hausdorff_p95_m": 0.06,
-   "segundos": 2.54
+   "segundos": 2.66
   },
   {
    "modo": "conjunta",
@@ -35,7 +35,7 @@
    "variacao_area_mediana_pct": 0.0002,
    "variacao_area_max_pct": 0.17,
    "hausdorff_p95_m": 0.33,
-   "segundos": 2.85
+   "segundos": 3.33
   },
   {
    "modo": "conjunta",
@@ -47,7 +47,7 @@
    "variacao_area_mediana_pct": 0.0003,
    "variacao_area_max_pct": 0.17,
    "hausdorff_p95_m": 0.45,
-   "segundos": 2.89
+   "segundos": 3.81
   },
   {
    "modo": "conjunta",
@@ -59,7 +59,7 @@
    "variacao_area_mediana_pct": 0.0004,
    "variacao_area_max_pct": 2.041,
    "hausdorff_p95_m": 0.87,
-   "segundos": 2.64
+   "segundos": 3.82
   },
   {
    "modo": "conjunta",
@@ -71,7 +71,7 @@
    "variacao_area_mediana_pct": 0.0007,
    "variacao_area_max_pct": 2.041,
    "hausdorff_p95_m": 2.6,
-   "segundos": 2.63
+   "segundos": 3.77
   },
   {
    "modo": "conjunta",
@@ -83,7 +83,7 @@
    "variacao_area_mediana_pct": 0.0098,
    "variacao_area_max_pct": 23.731,
    "hausdorff_p95_m": 8.49,
-   "segundos": 2.75
+   "segundos": 3.76
   },
   {
    "modo": "individual",
@@ -95,7 +95,7 @@
    "variacao_area_mediana_pct": 0.0011,
    "variacao_area_max_pct": 2.58,
    "hausdorff_p95_m": 2.6,
-   "segundos": 3.08
+   "segundos": 3.73
   },
   {
    "modo": "individual",
@@ -107,7 +107,7 @@
    "variacao_area_mediana_pct": 0.0028,
    "variacao_area_max_pct": 3.47,
    "hausdorff_p95_m": 4.85,
-   "segundos": 2.74
+   "segundos": 3.9
   }
  ]
 }

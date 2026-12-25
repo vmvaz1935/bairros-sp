@@ -1,6 +1,6 @@
 // Mapa reserva para aparelhos sem WebGL (Leaflet com canvas). Mesma API do mapa.js, sem 3D.
 import { TEMAS } from './estilo.js';
-import { CAMADAS } from './camadas.js';
+import { CAMADAS, CLASSES, DIVERGENCIA, corLinha } from './camadas.js';
 import { sobDemanda } from './dados.js';
 import { lerTopo } from './geo.js';
 
@@ -34,14 +34,14 @@ export async function criar({ el, bairros, tema, cor, camera, folga, eventos }) 
   map.on('click', e => eventos.clique([e.latlng.lng, e.latlng.lat], () => null));
   map.on('contextmenu', e => eventos.menu?.([e.latlng.lng, e.latlng.lat], e.containerPoint));
   map.on('moveend', () => eventos.camera?.());
-  let dist, alvoL; const marc = new Map(), des = {}, nada = () => {};
+  let dist, alvoL, subs = []; const quer = { distritos: true }; const marc = new Map(), des = {}, nada = () => {};
   return {
     tipo: 'simples', map, temTres: false,
     camera: () => ({ center: [map.getCenter().lng, map.getCenter().lat], zoom: map.getZoom() - 1, bearing: 0, pitch: 0 }),
     irPara: c => map.setView(ll(c.center), Math.round((c.zoom ?? 14) + 1)),
     enquadrar: (b, z = 15) => map.fitBounds(cx(b), { ...pad(), maxZoom: Math.round(z + 1) }), cidade: () => map.fitBounds(CIDADE, pad()),
     zoom: d => map.setZoom(map.getZoom() + d), norte: nada, redimensionar: () => map.invalidateSize(),
-    limites(l) { dist?.remove(); dist = L.geoJSON([...l.distritos.values()].map(d => ({ type: 'Feature', geometry: d.geometry })), { interactive: false, style: { fill: false, color: '#12342c', weight: 1.4, dashArray: '5 3', opacity: .6 } }).addTo(map); },
+    limites(l) { subs = [...l.subprefeituras.values()].map(d => ({ type: 'Feature', geometry: d.geometry })); dist?.remove(); dist = L.geoJSON([...l.distritos.values()].map(d => ({ type: 'Feature', geometry: d.geometry })), { interactive: false, style: { fill: false, color: '#12342c', weight: 1.4, dashArray: '5 3', opacity: .6 } }); if (quer.distritos) dist.addTo(map); },
     tema(t) { S.tema = t; por.forEach((_, i) => pintar(i)); }, base: nada, cor: nada,
     selecionar(a) {
       const v = S.sel; S.sel = a?.tipo === 'bairro' ? a.id : null; pintar(v); pintar(S.sel);
@@ -49,12 +49,15 @@ export async function criar({ el, bairros, tema, cor, camera, folga, eventos }) 
     },
     comparar(ids) { const v = S.comp; S.comp = new Set(ids); [...v, ...ids].forEach(pintar); },
     async camada(n, ligar) {
+      quer[n] = ligar;
       if (n === 'distritos') { ligar ? dist?.addTo(map) : dist?.remove(); return; }
       camadas.get(n)?.remove(); camadas.delete(n);
-      if (!ligar || n === 'subprefeituras') return;
-      const C = CAMADAS[n], c = C.legenda?.[0]?.[0] || '#333';
+      if (!ligar) return;
+      if (n === 'subprefeituras') { camadas.set(n, L.geoJSON(subs, { interactive: false, style: { fill: false, color: '#12342c', weight: 3.4 } }).addTo(map)); return; }
+      const C = CAMADAS[n], cl = n === 'incerteza' ? CLASSES : n === 'validacao' ? DIVERGENCIA : null, unica = C.legenda?.[0]?.[0] || '#333', c = f => cl?.[f.properties?.classe]?.[1] || (f.properties?.linha ? corLinha(f.properties.linha) : unica);
       const d = C.topo ? [...lerTopo(await sobDemanda(C.topo), 'bairros').values()].map(g => ({ type: 'Feature', geometry: g.geometry })) : await sobDemanda(C.arquivo);
-      camadas.set(n, L.geoJSON(d, { interactive: false, style: { color: c, weight: 2, fillOpacity: .3 }, pointToLayer: (f, p) => L.circleMarker(p, { radius: 5, color: '#fff', weight: 1, fillColor: c, fillOpacity: 1, interactive: false }) }).addTo(map));
+      if (!quer[n] || camadas.has(n)) return;
+      camadas.set(n, L.geoJSON(d, { interactive: false, style: f => ({ color: c(f), weight: n === 'incerteza' ? 0 : 2, fillOpacity: n === 'incerteza' ? .55 : .3 }), pointToLayer: (f, p) => L.circleMarker(p, { radius: 5, color: '#fff', weight: 1, fillColor: c(f), fillOpacity: 1, interactive: false }) }).addTo(map));
     },
     opacidade: (n, v) => camadas.get(n)?.setStyle({ fillOpacity: v, opacity: v }),
     desenhar(k, d) { des[k]?.remove(); des[k] = d?.features.length ? L.geoJSON(d, { interactive: false, style: { color: '#c2410c', weight: 3, fillOpacity: .12 }, pointToLayer: (f, p) => L.circleMarker(p, { radius: 5, color: '#c2410c', fillColor: '#fff', fillOpacity: 1 }) }).addTo(map) : null; },

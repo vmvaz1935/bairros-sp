@@ -11,7 +11,7 @@
   "area_coberta_pct": 99.74,
   "enderecos": 5613332
  },
- "validacao_texto": "454 nomes do OpenStreetMap também existem nos Correios. Desses, 67% caem dentro do bairro de mesmo nome e 88% ficam a até 500 m. Sem contar os 89 rótulos de distrito, são 73% e 92%. Isso mede concordância com outra fonte, não acerto.",
+ "validacao_texto": "454 pontos do OpenStreetMap têm um nome que também existe nos Correios. Desses, 67% caem dentro do bairro de mesmo nome e 88% ficam a até 500 m. Sem contar os 89 rótulos de distrito, são 73% e 92%. Isso mede concordância com outra fonte, não acerto.",
  "faces_no_proprio_bairro_pct": 86,
  "camadas": {
   "distritos": {

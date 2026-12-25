@@ -4,7 +4,7 @@ Atlas dos **1.854 bairros postais** da cidade de São Paulo: um mapa para buscar
 
 ![Mapa com o Jardim Paulista selecionado](docs-tecnicos/sprint/capturas/depois/computador-bairro.jpg)
 
-A capital não tem bairros com limite oficial. A Prefeitura define só as 32 subprefeituras e os 96 distritos (Lei 11.220/1992), e a Malha de Bairros 2022 do IBGE não inclui o município. Sites de imóveis usam a divisão dos Correios, a mesma reconstruída aqui.
+A capital não tem bairros com limite oficial. A Prefeitura define só as 32 subprefeituras e os 96 distritos (Lei 11.220/1992), e a Malha de Bairros 2022 do IBGE não inclui o município. Aqui, a divisão reconstruída é a dos Correios.
 
 > **Os limites não são oficiais.** Eles generalizam a divisão postal. Para saber o bairro postal de um endereço exato, use o CEP: 86% das faces de quadra caem no bairro do próprio CEP, e o resto é ajuste do traçado.
 
@@ -72,7 +72,7 @@ O mapa fica salvo no Google Drive e abre no app Google Maps do celular, em **Voc
 | Faces de quadra acertadas quando o CEP delas é escondido do traçado | 70,2% | 244.290 faces |
 | Idem, escondendo blocos inteiros de 500 m | 64,8% | 244.290 faces |
 
-As duas primeiras medem concordância com outra fonte. As duas últimas medem o quanto o traçado acerta onde não tem dado, e o erro se concentra a menos de 50 m da divisa. Detalhes em [validação](docs-tecnicos/validacao.md) e [V1 x V2](docs-tecnicos/relatorios/v1_x_v2.md).
+As duas primeiras medem concordância com outra fonte. As duas últimas medem o acerto em ruas e blocos escondidos do traçado. O erro se concentra a menos de 50 m da divisa e cresce com a distância até o dado mais próximo: no miolo dos blocos escondidos, a mais de 150 m da borda, o acerto cai para 55%. Detalhes em [validação](docs-tecnicos/validacao.md) e [V1 x V2](docs-tecnicos/relatorios/v1_x_v2.md).
 
 ## Limitações
 

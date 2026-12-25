@@ -11,10 +11,10 @@ import { $, ico, avisar, copiar, baixar, gaveta } from './ui.js';
 import { esc, coord, metros, areaM2, num, km2, pct } from './formato.js';
 
 const html = document.documentElement, painel = $('#conteudo'), q = $('#q'), sug = $('#sugestoes');
-const E = { sel: null, ponto: null, aba: 'explorar', vista: null, comparar: [], camadas: new Set(['distritos']), opac: {}, cor: 'distrito', base: 'mapa', tema: html.dataset.tema, tres: false,
+const E = { sel: null, ponto: null, aba: 'explorar', vista: null, comparar: [], camadas: new Set(['distritos']), opac: {}, cor: 'distrito', base: 'mapa', tema: html.dataset.tema, tres: false, privado: false,
   modo: null, juntar: [], raio: null, rascunho: null, filtro: {}, ordem: 'custo', pesos: pegar('pesos', { estacao: 3, parque: 2 }) };
 const busca = new Busca();
-let bairros, grade, limites, mapa, manifesto, nomes = [], estacoes = [], parques = [], gav, parado = true;
+let bairros, grade, limites, mapa, manifesto, feito = null, focarFicha = false, nomes = [], estacoes = [], parques = [], gav, parado = true;
 
 /* ---------- início ---------- */
 const temWebgl = () => { try { const c = document.createElement('canvas'); return !!c.getContext('webgl2') && !/[?&]simples/.test(location.search); } catch { return false; } };
@@ -80,21 +80,23 @@ async function aplicar(u, inicio) {
   if (!inicio) { if ((u.cor || 'distrito') !== E.cor) { E.cor = u.cor || 'distrito'; mapa.cor(E.cor); } if ((u.base || 'mapa') !== E.base) { E.base = u.base || 'mapa'; mapa.base(E.base); } }
   E.comparar = (u.comparar || []).filter(i => bairros.has(i)); mapa.comparar(E.comparar); contador();
   const quer = new Set(u.camadas || ['distritos']);
-  for (const k of new Set([...E.camadas, ...quer])) if (CAMADAS[k] && E.camadas.has(k) !== quer.has(k)) await trocarCamada(k, quer.has(k), true);
+  for (const k of new Set([...E.camadas, ...quer])) if (Object.hasOwn(CAMADAS, k) && E.camadas.has(k) !== quer.has(k)) await trocarCamada(k, quer.has(k), true);
   let s = u.sel || null;
   if (s && s.tipo !== 'bairro') { try { await pedirLimites(); } catch { s = null; } }
   if (s && !alvo(s)) { s = null; avisar('O bairro deste link não foi encontrado.'); }
   E.aba = E.comparar.length && !s ? 'comparar' : 'explorar'; E.vista = null;
+  E.privado = false;
   if (s) selecionar(s, { ponto: u.ponto, voar: !u.camera, historico: false });
   else if (u.ponto) clicarPonto(u.ponto, { voar: !u.camera, historico: false });
   else { E.sel = null; E.ponto = null; mapa.selecionar(null); mapa.marcador('toque', null); pintar(); gav.ir(E.comparar.length ? 'meio' : 'baixo'); if (E.comparar.length && !u.camera) enquadrarVarios(E.comparar); }
+  if (!inicio && u.camera && !u.tres) mapa.irPara(u.camera, { exato: true, duration: 500 }); // voltar e avançar também movem o mapa
   if (u.tres && mapa.temTres) tres(true, u.camera);
   parado = false; legenda();
 }
 function endereco(completo) {
   const o = alvo(E.sel), c = mapa.camera(), pad = E.camadas.size === 1 && E.camadas.has('distritos');
   return U.escrever({ sel: E.sel && o && { ...E.sel, slug: o.nome.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }, ponto: E.ponto && E.sel ? null : E.ponto,
-    comparar: E.comparar, camadas: pad ? null : [...E.camadas], cor: E.cor !== 'distrito' ? E.cor : null, base: E.base !== 'mapa' ? E.base : null, camera: c, tema: completo ? E.tema : null, tres: E.tres });
+    comparar: E.comparar, camadas: pad ? null : [...E.camadas], cor: E.cor !== 'distrito' ? E.cor : null, base: E.base !== 'mapa' ? E.base : null, camera: E.privado ? null : c, tema: completo ? E.tema : null, tres: E.tres });
 }
 let tUrl;
 function url(novo) {
@@ -103,7 +105,15 @@ function url(novo) {
   const f = () => history[novo ? 'pushState' : 'replaceState'](null, '', location.pathname + location.search + endereco());
   novo ? f() : tUrl = setTimeout(() => { try { f(); } catch { /* limite do navegador para trocas seguidas */ } }, 250);
 }
-addEventListener('popstate', () => { fecharMenu(); sairModo(); aplicar(U.ler(location.hash)); });
+addEventListener('popstate', () => { fecharMenu(); if (!podeSair()) return history.pushState(null, '', location.pathname + location.search + endereco()); sairModo(); aplicar(U.ler(location.hash)); });
+
+/** Formulário de imóvel com algo escrito: pergunta antes de descartar. */
+function podeSair() {
+  const f = painel.querySelector('form[data-form=imovel]'); if (!f || !E.rascunho) return true;
+  const mudou = Object.entries(lerForm(f)).some(([k, v]) => v !== String(E.rascunho[k] ?? ''));
+  if (mudou && !confirm('Descartar o que você escreveu sobre este imóvel?')) return false;
+  E.rascunho = null; return true;
+}
 
 /* ---------- seleção ---------- */
 function selecionar(s, { ponto = null, voar = true, historico = true } = {}) {
@@ -112,14 +122,15 @@ function selecionar(s, { ponto = null, voar = true, historico = true } = {}) {
   mapa.selecionar(o); marcarToque(ponto);
   if (s.tipo === 'bairro') guardar('recentes', [s.id, ...pegar('recentes', []).filter(i => i !== s.id)].slice(0, 8));
   pintar(); if (gav.movel && gav.nivel !== 'meio') gav.ir('meio');
-  if (historico) url(true);
   if (voar) enquadrar(o);
+  if (historico) url(true);
   document.title = `${o.nome} | Bairros SP`;
 }
 function enquadrar(o) {
+  E.privado = false;
   const b = o.caixaFoco || o.caixa; mapa.enquadrar(b, o.tipo === 'bairro' ? 15.4 : 14);
 }
-const enquadrarVarios = ids => mapa.enquadrar(G.unirCaixas(ids.map(i => bairros.get(i).caixaFoco)), 15);
+const enquadrarVarios = ids => { E.privado = false; mapa.enquadrar(G.unirCaixas(ids.map(i => bairros.get(i).caixaFoco)), 15); };
 const marcarToque = p => mapa.marcador('toque', p, Object.assign(document.createElement('div'), { className: 'toque' }), { anchor: 'center' });
 function limparSelecao() {
   E.sel = null; E.ponto = null; E.vista = null; mapa.selecionar(null); marcarToque(null); document.title = 'Bairros SP: atlas dos bairros de São Paulo';
@@ -146,9 +157,11 @@ function contextoPonto(b, p) {
 const ABAS = [['explorar', 'Explorar', 'mapa'], ['camadas', 'Camadas', 'camadas'], ['comparar', 'Comparar', 'comparar'], ['morar', 'Morar', 'casa'], ['medir', 'Medir', 'regua']];
 function contador() { const b = $('#abas [data-id=comparar]'); b.querySelector('.n')?.remove(); if (E.comparar.length) b.insertAdjacentHTML('beforeend', `<span class="n" aria-label="${E.comparar.length} bairros">${E.comparar.length}</span>`); }
 function pintar(manterRolagem) {
-  const r = painel.scrollTop;
+  const r = painel.scrollTop, a = document.activeElement, foco = painel.contains(a) && a.dataset.acao ? `[data-acao="${a.dataset.acao}"]${a.dataset.id ? `[data-id="${a.dataset.id}"]` : ''}` : null;
   document.querySelectorAll('#abas button').forEach(b => b.setAttribute('aria-current', b.dataset.id === E.aba));
   painel.innerHTML = conteudo(); painel.scrollTop = manterRolagem ? r : 0;
+  // o foco não pode se perder quando o conteúdo é trocado
+  if (focarFicha || foco) { const n = !focarFicha && painel.querySelector(foco) || painel.querySelector('h2'); if (n?.tagName === 'H2') n.tabIndex = -1; n?.focus({ preventScroll: true }); focarFicha = false; }
 }
 function conteudo() {
   if (E.vista) return E.vista();
@@ -176,7 +189,7 @@ function parquesPerto(b, n) { // distância até a borda do parque, só nos cand
 let ordemDens;
 function vistaBairro(b) {
   ordemDens ||= [...bairros.values()].map(x => x.densidade).sort((x, y) => x - y);
-  const pos = 100 * ordemDens.findIndex(v => v >= b.densidade) / ordemDens.length;
+  const pos = Math.min(99, Math.max(1, 100 * ordemDens.findIndex(v => v >= b.densidade) / ordemDens.length));
   return V.bairro(b, { idt: D.idTexto(b.id), distritoId: acha(limites?.distritos, b.distrito), subId: subId(b.subprefeitura), comparando: E.comparar.includes(b.id), favorito: pegar('favoritos', []).includes(b.id),
     ponto: contextoPonto(b, E.ponto), vizinhos: b.vizinhos.map(i => bairros.get(i)).filter(Boolean), nomes: nomes.filter(n => n.bairros[0] === b.id && !['grafia', 'absorvido'].includes(n.tipo)).slice(0, 10),
     densidadePos: pos >= 50 ? `mais que ${num(pos)}% dos bairros` : `menos que ${num(100 - pos)}% dos bairros`, perto: estacoes.length ? V.perto(maisPerto(estacoes, b, 3), parquesPerto(b, 2)) : '' });
@@ -237,16 +250,19 @@ function raio(c, r) {
   E.raio = { c, r, tocados, dentro: tocados.filter(t => t.p >= 99.95).length, estacoes: estacoes.map(e => [G.distancia(c, e.ponto), e.nome]).filter(([d]) => d <= r).sort((x, y) => x[0] - y[0]).map(x => x[1]), parques: [...new Set(parques.filter(p => p.nome && G.distancia(c, p.ponto) < r + 6000 && G.ateGeometria(p.geometry, c) <= r).map(p => p.nome))] };
   const g = G.circulo(c, r);
   mapa.desenhar('raio', { type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: g }, { type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: c } }] });
-  irAba('morar'); mapa.enquadrar(G.caixa(g), 16);
+  E.privado = true; // o centro pode ser a casa ou o trabalho da pessoa
+  marcarToque(null); irAba('morar'); mapa.enquadrar(G.caixa(g), 16); url();
 }
 function alfinete(icone, cor, titulo, aoClicar) {
   const d = document.createElement('div'); d.className = 'alf'; d.title = titulo; d.style.setProperty('--ca', cor); d.innerHTML = `<span>${ico(icone)}</span>`;
-  d.onclick = e => { e.stopPropagation(); aoClicar(); }; return d;
+  d.tabIndex = 0; d.setAttribute('role', 'button'); d.setAttribute('aria-label', titulo);
+  d.onclick = e => { if (E.modo) return; e.stopPropagation(); aoClicar(); }; d.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); aoClicar(); } }; return d;
 }
 function desenharPessoais() {
   mapa.limparMarcadores('meu-');
-  for (const p of pegar('pontos', [])) mapa.marcador('meu-p' + p.id, p.ponto, alfinete(V.TIPOS_PONTO[p.tipo]?.[1], '#0b6b5b', p.nome, () => irAba('morar')));
-  for (const i of pegar('imoveis', [])) if (i.ponto) mapa.marcador('meu-i' + i.id, i.ponto, alfinete('casa', '#7a2fb5', i.nome, () => acoes['editar-imovel']({ id: i.id })));
+  const por = (...a) => { try { mapa.marcador(...a); } catch (e) { console.warn('Marcador inválido:', e.message); } };
+  for (const p of pegar('pontos', [])) por('meu-p' + p.id, p.ponto, alfinete(V.TIPOS_PONTO[p.tipo]?.[1], '#0b6b5b', p.nome, () => irAba('morar')));
+  for (const i of pegar('imoveis', [])) if (i.ponto) por('meu-i' + i.id, i.ponto, alfinete('casa', '#7a2fb5', i.nome, () => acoes['editar-imovel']({ id: i.id })));
 }
 const persistir = (k, v) => { if (!guardar(k, v)) avisar('O navegador não deixou gravar. Os dados valem até fechar a página.'); desenharPessoais(); };
 
@@ -255,8 +271,11 @@ function entrarModo(m) {
   sairModo(); E.modo = m; fecharMenu(); barra(); gav.ir('baixo'); mapa.zoomDuplo(false);
   if (mapa.map.getCanvas) mapa.map.getCanvas().style.cursor = 'crosshair';
 }
-function sairModo() {
-  if (!E.modo) return; E.modo = null; $('#barra').hidden = true; setTimeout(() => mapa.zoomDuplo(true), 300);
+function sairModo(manter) {
+  if (!E.modo) return;
+  if (!manter && E.modo.tipo === 'medir') mapa.desenhar('medida', null);
+  if (!manter && E.modo.tipo === 'juntar') { E.juntar = E.modo.antes; mapa.comparar(E.aba === 'medir' ? E.juntar : E.comparar); }
+  E.modo = null; $('#barra').hidden = true; setTimeout(() => mapa.zoomDuplo(true), 300);
   if (mapa.map.getCanvas) mapa.map.getCanvas().style.cursor = '';
 }
 function barra() {
@@ -285,7 +304,8 @@ const eventos = {
     if (m?.tipo === 'medir') { m.pts.push(p); desenharMedida(m); return barra(); }
     if (m?.tipo === 'juntar') { const b = grade.em(p); if (!b) return; E.juntar = E.juntar.includes(b.id) ? E.juntar.filter(i => i !== b.id) : [...E.juntar, b.id]; mapa.comparar(E.juntar); return barra(); }
     const f = poi();
-    if (f) { limparSelecao(); E.aba = 'explorar'; const f2 = prepararPoi(f, p); E.vista = () => V.pontoDeInteresse(f2); if (f.ponto) marcarToque(f.ponto); pintar(); gav.ir('meio'); return; }
+    if (f) { limparSelecao(); E.ponto = f.ponto || p; E.aba = 'explorar'; const f2 = prepararPoi(f, p); E.vista = () => V.pontoDeInteresse(f2); if (f.ponto) marcarToque(f.ponto); pintar(); gav.ir('meio'); url(true); return; }
+    if (!podeSair()) return;
     clicarPonto(p);
   },
   duplo: () => !!E.modo,
@@ -334,7 +354,8 @@ function folga() {
   return { top: 44, bottom: 44, right: 76, left: document.body.classList.contains('recolhido') ? 44 : $('#painel').offsetWidth + 44 };
 }
 function irAba(a, manter) {
-  E.aba = a; E.vista = null; if (a !== 'explorar' || !E.sel) { /* mantém a seleção no mapa */ }
+  if (E.rascunho) { E.rascunho = null; marcarToque(E.ponto); }
+  E.aba = a; E.vista = null; mapa.comparar(a === 'medir' && E.juntar.length ? E.juntar : E.comparar);
   document.body.classList.remove('recolhido'); pintar(manter); if (gav.movel && gav.nivel === 'baixo') gav.ir('meio');
 }
 
@@ -350,7 +371,7 @@ function mostrarSug() {
 }
 function fecharSug() { sug.hidden = true; q.setAttribute('aria-expanded', false); res = []; cur = -1; }
 async function procurar() {
-  const v = q.value, eu = ++pedido; cur = -1;
+  const v = q.value, eu = ++pedido; cur = -1; feito = v;
   if (v.trim().length < 2) { res = pegar('recentes', []).map(i => bairros?.get(i)).filter(Boolean).slice(0, 5).map(b => ({ tipo: 'recente', nome: b.nome, sub: `Visto há pouco, em ${b.distrito}`, dado: b })); return mostrarSug(); }
   const c = lerCoordenada(v), cep = lerCep(v);
   if (c) { res = [{ tipo: 'coord', nome: coord(c), sub: grade.em(c) ? `Coordenadas em ${grade.em(c).nome}` : 'Coordenadas fora da capital', dado: c }]; return mostrarSug(); }
@@ -363,7 +384,7 @@ async function procurar() {
   if (v.trim().length >= 4 && !busca.ruas.length) D.sobDemanda('ruas.json').then(r => { if (!busca.ruas.length) busca.comRuas(r); if (eu === pedido && document.activeElement === q) { res = f(); mostrarSug(); } }).catch(() => {});
 }
 function escolher(r) {
-  if (!r) return; q.blur(); fecharSug(); q.value = r.tipo === 'recente' ? '' : r.nome; $('#limpar').hidden = !q.value; document.body.classList.remove('recolhido');
+  if (!r || !podeSair()) return; q.blur(); E.privado = false; focarFicha = true; fecharSug(); q.value = r.tipo === 'recente' ? '' : r.nome; $('#limpar').hidden = !q.value; document.body.classList.remove('recolhido');
   const d = r.dado;
   switch (r.tipo) {
     case 'bairro': case 'recente': return selecionar({ tipo: 'bairro', id: d.id });
@@ -385,7 +406,7 @@ q.addEventListener('focus', procurar);
 q.addEventListener('input', () => { clearTimeout(tBusca); $('#limpar').hidden = !q.value; tBusca = setTimeout(procurar, 60); });
 q.addEventListener('keydown', e => {
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (res.length) { cur = (cur + (e.key === 'ArrowDown' ? 1 : -1) + res.length) % res.length; mostrarSug(); } }
-  else if (e.key === 'Enter') { e.preventDefault(); clearTimeout(tBusca); (async () => { if (!res.length || res[0].tipo === 'recente' && q.value) await procurar(); escolher(res[Math.max(0, cur)]); })(); }
+  else if (e.key === 'Enter') { e.preventDefault(); clearTimeout(tBusca); (async () => { if (!res.length || feito !== q.value) await procurar(); escolher(res[Math.max(0, cur)]); })(); }
   else if (e.key === 'Escape') { sug.hidden ? (q.value = '', $('#limpar').hidden = true) : fecharSug(); }
 });
 sug.addEventListener('pointerdown', e => e.preventDefault());
@@ -413,12 +434,12 @@ const exportar = (bs, t, n) => { baixar(`${n}.${t}`, t === 'csv' ? X.csvBairros(
 
 const acoes = {
   inicio() { limparSelecao(); q.value = ''; $('#limpar').hidden = true; irAba('explorar'); gav.ir('baixo'); url(true); },
-  aba({ id }) { sairModo(); if (id === E.aba && !E.vista && gav.movel) return gav.ir(gav.nivel === 'baixo' ? 'meio' : 'baixo'); irAba(id); },
-  bairro: ({ id }) => selecionar({ tipo: 'bairro', id: +id }), distrito: ({ id }) => pedirLimites().then(() => id && selecionar({ tipo: 'distrito', id: +id })).catch(() => avisar('Os limites oficiais não carregaram.')),
+  aba({ id }, el) { if (!el.closest('form') && !podeSair()) return; sairModo(); if (id === E.aba && !E.vista && gav.movel) return gav.ir(gav.nivel === 'baixo' ? 'meio' : 'baixo'); irAba(id); },
+  bairro: ({ id }) => podeSair() && selecionar({ tipo: 'bairro', id: +id }), distrito: ({ id }) => pedirLimites().then(() => id && selecionar({ tipo: 'distrito', id: +id })).catch(() => avisar('Os limites oficiais não carregaram.')),
   subprefeitura: ({ id }) => pedirLimites().then(() => id && selecionar({ tipo: 'subprefeitura', id: +id })).catch(() => avisar('Os limites oficiais não carregaram.')),
   buscar({ q: t }) { q.value = t; q.focus(); procurar(); }, 'focar-busca': () => q.focus(), 'limpar-busca'() { q.value = ''; q.focus(); procurar(); },
   mais: () => mapa.zoom(1), menos: () => mapa.zoom(-1), norte: () => mapa.norte(),
-  cidade() { mapa.cidade(); }, centralizar: () => enquadrar(alvo(E.sel)), 'ver-tudo': () => mapa.enquadrar(alvo(E.sel).caixa),
+  cidade() { E.privado = false; mapa.cidade(); }, centralizar: () => enquadrar(alvo(E.sel)), 'ver-tudo': () => mapa.enquadrar(alvo(E.sel).caixa),
   recolher() { const r = document.body.classList.toggle('recolhido'); $('#recolher').setAttribute('aria-expanded', !r); $('#recolher').setAttribute('aria-label', r ? 'Mostrar painel' : 'Recolher painel'); },
   tres() { tres(!E.tres); url(); },
   localizar(_, el) {
@@ -427,6 +448,7 @@ const acoes = {
     navigator.geolocation.getCurrentPosition(r => {
       el.classList.remove('girando'); const p = [r.coords.longitude, r.coords.latitude], b = grade.em(p);
       mapa.marcador('aqui', p, Object.assign(document.createElement('div'), { className: 'aqui' }), { anchor: 'center' });
+      E.privado = true;
       if (b) { selecionar({ tipo: 'bairro', id: b.id }, { voar: false }); mapa.irPara({ center: p, zoom: 15.5 }); avisar(`Você está em ${b.nome}, com margem de ${metros(r.coords.accuracy)}.`); } else avisar('Você está fora da capital.');
     }, e => { el.classList.remove('girando'); avisar(e.code === 1 ? 'A localização está bloqueada. Libere nas permissões do navegador.' : 'Não foi possível achar sua localização. Tente ao ar livre ou com o Wi-Fi ligado.'); }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 30000 });
   },
@@ -447,7 +469,7 @@ const acoes = {
       ['Baixar GeoJSON', 'baixar', () => exportar([b], 'geojson', nomeArq(b))], ['Baixar KML', 'baixar', () => exportar([b], 'kml', nomeArq(b))], ['Baixar CSV', 'baixar', () => exportar([b], 'csv', nomeArq(b))]], { x: r.left, y: r.bottom + 6 });
   },
   metodo() { const c = manifesto || { gerado_em: '—' }; E.aba = 'explorar'; E.vista = () => V.metodo(c, manifesto?.validacao_texto, manifesto?.faces_no_proprio_bairro_pct); pintar(); gav.ir('alto'); },
-  ir({ ponto }) { const p = ponto.split(',').map(Number); marcarToque(p); mapa.irPara({ center: p, zoom: 15.5 }); if (gav.nivel === 'alto') gav.ir('meio'); },
+  ir({ ponto }) { const p = ponto.split(',').map(Number); E.privado = true; marcarToque(p); mapa.irPara({ center: p, zoom: 15.5 }); if (gav.nivel === 'alto') gav.ir('meio'); url(); },
   'ver-camada'({ id }) { trocarCamada(id, true); if (id === 'incerteza') avisar('Camada ligada. Desligue em Camadas.'); if (gav.movel) gav.ir('baixo'); },
   'info-camada'(_, el) { const d = el.closest('.camada').querySelector('.det'); d.hidden = !d.hidden; el.setAttribute('aria-expanded', !d.hidden); },
   base({ id }) { E.base = id; mapa.base(id); if (E.aba === 'camadas') pintar(true); url(); }, cor({ id }) { E.cor = id; mapa.cor(id); legenda(); pintar(true); url(); }, tema({ id }) { trocarTema(id); pintar(true); },
@@ -459,28 +481,29 @@ const acoes = {
   'marcar-raio': () => pedirPonto('Toque no centro do raio', p => raio(p, E.raio?.r || 1000)), raio: ({ id }) => raio(E.raio.c, +id), 'raio-todos'() { E.raio.todos = true; pintar(true); }, 'limpar-raio'() { E.raio = null; mapa.desenhar('raio', null); pintar(true); },
   'novo-imovel'() { E.rascunho = {}; E.aba = 'morar'; E.vista = () => V.formImovel(E.rascunho, E.rascunho.ponto && grade.em(E.rascunho.ponto)?.nome); pintar(); gav.ir('alto'); },
   'editar-imovel'({ id }) { E.rascunho = { ...pegar('imoveis', []).find(i => i.id === id) }; E.aba = 'morar'; E.vista = () => V.formImovel(E.rascunho, E.rascunho.ponto && grade.em(E.rascunho.ponto)?.nome); pintar(); gav.ir('alto'); },
-  'marcar-imovel'() { Object.assign(E.rascunho, lerForm(painel.querySelector('form'))); pedirPonto('Toque onde fica o imóvel', p => { E.rascunho.ponto = p; pintar(); gav.ir('alto'); }); },
+  'marcar-imovel'() { Object.assign(E.rascunho, lerForm(painel.querySelector('form'))); pedirPonto('Toque onde fica o imóvel', p => { const f = painel.querySelector('form'); E.rascunho = { ...E.rascunho, ...(f ? lerForm(f) : {}), ponto: p }; pintar(); gav.ir('alto'); }); },
   'apagar-imovel'({ id }) { const a = pegar('imoveis', []); persistir('imoveis', a.filter(i => i.id !== id)); irAba('morar'); avisar('Imóvel apagado.', ['Desfazer', () => { persistir('imoveis', a); pintar(true); }]); },
   'fav-imovel'({ id }) { persistir('imoveis', pegar('imoveis', []).map(i => i.id === id ? { ...i, favorito: !i.favorito } : i)); pintar(true); },
   'filtro-pet'() { E.filtro.pet = !E.filtro.pet; pintar(true); }, 'filtro-fav'() { E.filtro.fav = !E.filtro.fav; pintar(true); }, 'ordem-imovel'() { E.ordem = { custo: 'm2', m2: 'trabalho', trabalho: 'custo' }[E.ordem]; pintar(true); },
   'exportar-imoveis'() { baixar('meus-imoveis.csv', X.csv(pegar('imoveis', []).map(i => ({ nome: i.nome, link: i.link || '', latitude: i.ponto?.[1] ?? '', longitude: i.ponto?.[0] ?? '', bairro: i.ponto ? grade.em(i.ponto)?.nome || '' : '', ...Object.fromEntries(['aluguel', 'condominio', 'iptu', 'seguro', 'taxas'].map(k => [k, numero(i[k])])), custo_mensal: custo(i).total, area: numero(i.area), quartos: numero(i.quartos), vagas: numero(i.vagas), pets: i.pets || '', visita: i.visita || '', favorito: i.favorito ? 'sim' : '', obs: i.obs || '' }))), TIPO.csv); avisar('Arquivo baixado.'); },
   'importar-imoveis': () => arquivo('.csv,text/csv', (n, t) => {
-    const nb = v => { const s = String(v ?? '').trim(); return s === '' ? '' : String(+(/,\d+$/.test(s) ? s.replace(/\./g, '').replace(',', '.') : s)); };
+    let ruins = 0; const nb = v => { const n = X.numeroBr(v); if (Number.isNaN(n)) ruins++; return n == null || Number.isNaN(n) ? '' : String(n); }, grau = v => +String(v ?? '').trim().replace(',', '.');
     const l = X.lerCsv(t).filter(x => x.nome); if (!l.length) throw new Error('O CSV precisa de uma coluna chamada nome.');
-    const novos = l.map(x => { const la = +nb(x.latitude), lo = +nb(x.longitude), o = { id: novoId(), nome: x.nome.slice(0, 80), link: /^https?:\/\//.test(x.link) ? x.link : '', pets: x.pets, visita: x.visita, obs: x.obs, favorito: x.favorito === 'sim', ponto: la && lo ? [lo, la] : null }; for (const k of ['aluguel', 'condominio', 'iptu', 'seguro', 'taxas', 'area', 'quartos', 'vagas']) { const v = nb(x[k]); o[k] = v === 'NaN' ? '' : v; } return o; });
-    persistir('imoveis', [...pegar('imoveis', []), ...novos]); pintar(true); avisar(`${novos.length} ${novos.length === 1 ? 'imóvel importado' : 'imóveis importados'}.`);
+    const novos = l.map(x => { const la = grau(x.latitude), lo = grau(x.longitude), vale = x.latitude && x.longitude && Math.abs(la) <= 90 && Math.abs(lo) <= 180; if (!vale && (x.latitude || x.longitude)) ruins++; const o = { id: novoId(), nome: x.nome.slice(0, 80), link: /^https?:\/\//.test(x.link) ? x.link : '', pets: x.pets, visita: x.visita, obs: x.obs, favorito: x.favorito === 'sim', ponto: vale ? [lo, la] : null }; for (const k of ['aluguel', 'condominio', 'iptu', 'seguro', 'taxas', 'area', 'quartos', 'vagas']) o[k] = nb(x[k]); return o; });
+    persistir('imoveis', [...pegar('imoveis', []), ...novos]); pintar(true); avisar(`${novos.length} ${novos.length === 1 ? 'imóvel importado' : 'imóveis importados'}.${ruins ? ` ${ruins} ${ruins === 1 ? 'valor não foi entendido e ficou' : 'valores não foram entendidos e ficaram'} em branco.` : ''}`);
   }),
   'apagar-tudo'() { if (!confirm('Apagar lugares, imóveis, favoritos e preferências deste navegador? Não dá para desfazer.')) return; apagarTudo(); E.raio = null; mapa.desenhar('raio', null); desenharPessoais(); pintar(); avisar('Tudo apagado deste navegador.'); },
   // medir
   'medir-distancia'() { E.medida = null; mapa.desenhar('medida', null); entrarModo({ tipo: 'medir', pts: [] }); }, 'medir-area'() { E.medida = null; mapa.desenhar('medida', null); entrarModo({ tipo: 'medir', area: true, pts: [] }); },
-  juntar() { entrarModo({ tipo: 'juntar' }); mapa.comparar(E.juntar); }, 'limpar-juntar'() { E.juntar = []; mapa.comparar(E.comparar); pintar(); },
+  'limpar-medida'() { E.medida = null; mapa.desenhar('medida', null); pintar(true); },
+  juntar() { entrarModo({ tipo: 'juntar', antes: [...E.juntar] }); mapa.comparar(E.juntar); }, 'limpar-juntar'() { E.juntar = []; mapa.comparar(E.comparar); pintar(); },
   desfazer() { E.modo.pts.pop(); desenharMedida(E.modo); barra(); },
   concluir() {
-    const m = E.modo; sairModo();
+    const m = E.modo; sairModo(true);
     if (m.tipo === 'medir') { if (m.pts.length > (m.area ? 2 : 1)) { const an = [...m.pts, m.pts[0]]; E.medida = m.area ? V.medida('Área', areaM2(G.area({ type: 'Polygon', coordinates: [an] })), `Contorno de ${metros(G.comprimento(an))}`) : V.medida('Distância', metros(G.comprimento(m.pts)), m.pts.length > 2 ? `${m.pts.length - 1} trechos em linha reta` : 'em linha reta'); } else mapa.desenhar('medida', null); }
-    if (m.tipo === 'juntar') { mapa.comparar(E.juntar.length ? E.juntar : E.comparar); } irAba('medir');
+    irAba('medir');
   },
-  cancelar() { const m = E.modo; sairModo(); if (m.tipo === 'medir') mapa.desenhar('medida', null); if (m.tipo === 'juntar') { E.juntar = []; mapa.comparar(E.comparar); } if (E.vista) pintar(); },
+  cancelar() { sairModo(); if (!painel.querySelector('form')) pintar(true); },
   'exp-sel': ({ id }) => exportar(E.juntar.map(i => bairros.get(i)), id, 'bairros-selecionados'),
   'importar-geo': () => arquivo('.geojson,.json,.kml', (n, t) => { const f = X.lerGeo(n, t); mapa.desenhar('importado', f); mapa.enquadrar(G.unirCaixas(f.features.map(x => G.caixa(x.geometry)))); E.importado = n; pintar(true); avisar(`${n} aberto, com ${f.features.length} ${f.features.length === 1 ? 'item' : 'itens'}.`); }),
   'limpar-geo'() { mapa.desenhar('importado', null); E.importado = null; pintar(true); },
@@ -504,7 +527,7 @@ document.addEventListener('change', e => {
   if (a === 'raio-livre') { const v = +e.target.value; v >= 50 && v <= 30000 ? raio(E.raio.c, v) : avisar('Use um raio entre 50 e 30.000 metros.'); }
 });
 document.addEventListener('submit', e => {
-  e.preventDefault(); const f = e.target, v = lerForm(f);
+  e.preventDefault(); const f = e.target, v = lerForm(f); sairModo();
   if (f.dataset.form === 'ponto') { persistir('pontos', [...pegar('pontos', []), { id: novoId(), nome: v.nome.trim() || 'Lugar', tipo: E.rascunho.tipo, ponto: E.rascunho.ponto }]); marcarToque(null); avisar('Lugar salvo neste navegador.'); }
   if (f.dataset.form === 'imovel') { const i = { ...E.rascunho, ...v, id: f.dataset.id || novoId() }; if (i.link && !/^https?:\/\//.test(i.link)) i.link = ''; const a = pegar('imoveis', []); persistir('imoveis', f.dataset.id ? a.map(x => x.id === i.id ? i : x) : [...a, i]); avisar('Imóvel salvo neste navegador.'); }
   E.rascunho = null; irAba('morar');
@@ -512,7 +535,7 @@ document.addEventListener('submit', e => {
 addEventListener('keydown', e => {
   if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) { e.preventDefault(); q.focus(); q.select(); }
   if (e.key === 'Enter' && E.modo?.tipo === 'medir' && !/BUTTON|INPUT/.test(e.target.tagName)) acoes.concluir();
-  if (e.key === 'Escape' && !e.target.closest('.busca')) { if (!$('#menu').hidden) fecharMenu(); else if (E.modo) acoes.cancelar(); else if (E.sel || E.vista) { limparSelecao(); pintar(); url(true); } }
+  if (e.key === 'Escape' && !e.target.closest?.('.busca, form')) { if (!$('#menu').hidden) fecharMenu(); else if (E.modo) acoes.cancelar(); else if ((E.sel || E.vista) && !painel.querySelector('form')) { limparSelecao(); pintar(); url(true); } }
 });
 
 function montarFixos() {
